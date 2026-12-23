@@ -40,6 +40,10 @@ We left out each town in turn and asked every method to predict its monitors. Th
 - **The satellite did not clearly help.** Adding two years of Sentinel-5P images made this model a little worse at Defra's background
   monitors and a little better at council-run ones. Its pixels are several kilometres wide.
 
+- **Traffic counts did not help either, in the forms we tried.** We added the Department for Transport's vehicles a day on each main road
+  and ran the same test. The error beside roads was 4.90 with counts and 4.88 without, and the change is between 0.00 and +0.03 (95% range).
+  Away from roads it was 1.73 against 1.73. So the model stays as it was. We show the count for each school's nearest main road as information only.
+
 ## Use it
 
 Not a programmer? The [demo map](https://air-and-flood-consultants.github.io/school-no2-england/) needs nothing installed and has a
@@ -71,6 +75,20 @@ school-no2 place 53.7997 -1.5492
 
 Put `--json` before the command to get every number.
 
+Each answer also gives the vehicles a day in 2024 on the nearest main road, both directions together. It says where that figure comes
+from and how far away the count point is:
+
+| Label | What it means | Schools |
+|---|---|---|
+| measured | counted in 2024 on what the road map shows as the same stretch | 3,937 |
+| estimated | the Department for Transport's own 2024 estimate for what the road map shows as the same stretch. It advises using these with caution | 10,828 |
+| borrowed | taken from elsewhere on the same road, so it may be well off | 1,854 |
+| none | no 2024 figure on that road number within 10 km, mostly B roads. The Department may hold an older one, which we do not show | 5,908 |
+
+The other 2,138 schools have no main road within 1 km. "The same stretch" means that no other A road or motorway joins between the
+school's road and the count point. We work that out from the map, so it can be wrong. Where the nearest main road is a slip road, the figure
+is for the through road, and the answer says so. A high count is a reason to look, not a sign that the estimate is too low.
+
 ### With an AI assistant
 
 The same three questions are available to Claude, ChatGPT and other assistants that can use tools through the Model Context
@@ -96,9 +114,10 @@ If you know of one, please open an issue and we will link to it.
 ## Limits
 
 - **An estimate, not a measurement.** Only a diffusion tube or an analyser at the school can settle it.
-- **It knows where main roads are, not how busy or narrow they are.** At about 1 in 8 roadside monitors the real figure was at least
+- **It does not use traffic counts or know how narrow a street is.** Counts were tested in several forms and did not make it better. Traffic comes in only
+  through Defra's roadside map, on the roads that map covers. At about 1 in 8 roadside monitors the real figure was at least
   40% higher than the model's, and at the worst it was double. Percy Street in Newcastle, narrow and full of buses, measured 41 and
-  the model says 28. Streets that are not motorways, A roads or B roads are not seen at all.
+  the model says 28. It is a B road with no 2023 or 2024 count on its road number within 10 km, so counts could not put it right. Streets that are not motorways, A roads or B roads are not seen at all.
 - **How fast the figure falls away from a road is an assumption.** Nearly all roadside monitors stand within 20 metres of the road, so
   we could not test it further back. Do not set a building line on it.
 - **B roads, motorways and the deep countryside are the least tested.** Only 8 monitors are within 50 metres of a B road and 5 within
@@ -132,10 +151,19 @@ python scripts/build_data.py --raw <folder>
 python scripts/evaluate.py
 ```
 ```bash
+python scripts/fetch_traffic.py --raw <folder>
+```
+```bash
+python scripts/build_traffic.py --raw <folder>
+```
+```bash
+python scripts/evaluate_traffic.py
+```
+```bash
 pytest
 ```
 
-Run the satellite step for 2023 as well.
+Run the satellite step for 2023 as well. Give `<folder>` as a full path, outside the repo.
 
 ## Licence
 

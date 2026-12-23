@@ -246,6 +246,114 @@ def test_the_readme_quotes_the_measured_results():
     assert f"{k['council_all']['in_80pct_range']:.0%} at council-run" in text
 
 
+# --- traffic counts
+
+
+def traffic_results():
+    return json.loads((ROOT / "results/traffic.json").read_text())
+
+
+def test_multiplying_a_road_by_its_traffic():
+    p = [[-20, 0], [290, 0]]
+    plain, twice = road_weight(straight(), p), road_weight(straight(), p, times=[2, 1])
+    a = 2 * len(SCALES)  # the A road's columns, then the B road's
+    assert np.allclose(twice[:, a : a + 3], 2 * plain[:, a : a + 3]) and np.allclose(twice[:, a + 3 :], plain[:, a + 3 :])
+
+
+def test_the_traffic_tables_fit_the_road_map():
+    c, p = tables.road_counts(), tables.traffic_points()
+    n = len(tables.main_roads().first)
+    assert len(c["point"]) == len(c["borrowed"]) == len(c["share"]) == n
+    assert c["point"].min() == -1 and c["point"].max() == len(p) - 1 and not c["borrowed"][c["point"] < 0].any()
+    assert set(np.unique(c["share"])) == {0.5, 1.0}
+    assert p.point.is_unique and (p.vehicles_2024 > 0).all() and p.vehicles_2024.max() < 250_000
+    assert set(p.method_2024) == {"counted", "estimated"} and not [k for k in p.columns if "2025" in k]
+
+
+def test_each_kind_of_count_is_labelled():
+    s = tables.schools().sample(400, random_state=1)
+    seen = {}
+    for r in tool.roads_beside(s[["e", "n"]].to_numpy(float)):
+        if r is None:
+            continue
+        t = r["traffic"]
+        seen[t["how"]] = t
+        assert t["meaning"].startswith(tool.COUNTS[t["how"]]) and ("vehicles_a_day" in t) == (t["how"] != "none")
+        assert r["metres"] <= 1000
+    assert set(seen) == set(tool.COUNTS)
+
+
+def test_a_motorway_count_is_large_and_percy_street_has_none():
+    m1 = tool.place(52.3064, -1.1217)["nearest_main_road"]["traffic"]
+    assert m1["road"] == "M1" and m1["vehicles_a_day"] > 60_000 and m1["vehicles_a_day"] % 100 == 0
+    assert tool.place(424776, 564865)["nearest_main_road"]["traffic"] == {"how": "none", "meaning": tool.COUNTS["none"]}
+
+
+def test_far_from_any_main_road_there_is_no_count():
+    assert tool.roads_beside([[400_000, 30_000]]) == [None]  # at sea
+
+
+def test_the_count_is_shown_as_information(capsys):
+    assert cli.main(["school", "SE1 6HR"]) == 0
+    out = capsys.readouterr().out
+    assert "vehicles a day" in out and "Not part of the estimate" in out
+    assert cli.main(["council", "Leeds", "--top", "3"]) == 0
+    assert "b borrowed from elsewhere on that road" in capsys.readouterr().out
+    assert all("traffic" in s["nearest_main_road"] for s in tool.council("Leeds", 3)["highest"] if s["nearest_main_road"])
+
+
+def test_the_traffic_test_failed_its_rule_and_the_model_did_not_change():
+    t, m = traffic_results(), json.loads((ROOT / "results/metrics.json").read_text())
+    r, b = (t["unseen_towns_2024"][g]["with_traffic_added"] for g in ("defra_roadside", "defra_background"))
+    assert t["passed"] is (r["range_95pct"][1] < 0 and b["change"] < 0.05) is False
+    for g, s in t["unseen_towns_2024"].items():
+        assert s["this_model"] == m["unseen_towns_2024"]["this_model"][g]
+    assert len(tables.model().weights) == len(FEATURES) == 4
+
+
+def signed(v):
+    v = round(v + 0.0, 2)
+    return "0.00" if v == 0 else f"{v:+.2f}"
+
+
+def test_the_words_quote_the_traffic_results():
+    t = traffic_results()
+    road, back = t["unseen_towns_2024"]["defra_roadside"], t["unseen_towns_2024"]["defra_background"]
+    readme, method = (" ".join((ROOT / f).read_text().split()) for f in ("README.md", "docs/METHOD.md"))
+    a, b = road["with_traffic_added"], road["this_model"]
+    assert f"was {a['typical_error']:.2f} with counts and {b['typical_error']:.2f} without" in readme
+    assert "between {} and {} (95% range)".format(*map(signed, a["range_95pct"])) in readme
+    assert f"{back['with_traffic_added']['typical_error']:.2f} against {back['this_model']['typical_error']:.2f}" in readme
+    n = t["schools_by_kind_of_count"]
+    for k in tool.COUNTS:
+        assert any(v.startswith(f"| {k} |") and v.endswith(f"| {n[k]:,} |") for v in (ROOT / "README.md").read_text().splitlines()), k
+    assert f"The other {n['no main road within 1 km']:,} schools" in readme and sum(n.values()) == len(tables.schools())
+    names = {
+        "With traffic added": "with_traffic_added", "Traffic instead of road length": "traffic_instead_of_length",
+        "Square root of traffic instead of road length": "root_of_traffic_instead_of_length",
+        "Best of these four, chosen inside the training towns": "chosen_inside_training_towns",
+    }
+    for label, k in names.items():
+        cells = [f"{g[k]['typical_error']:.2f} | {signed(g[k]['change'])} ({signed(g[k]['range_95pct'][0])} to {signed(g[k]['range_95pct'][1])})" for g in (road, back)]
+        assert f"| {label} | {cells[0]} | {cells[1]} |" in method, (label, cells)
+    c = t["unseen_towns_2024"]["council_all"]
+    assert f"All 77: {c['this_model']['typical_error']:.2f} without and {c['with_traffic_added']['typical_error']:.2f} with (change {signed(c['with_traffic_added']['range_95pct'][0])} to {signed(c['with_traffic_added']['range_95pct'][1])})" in method
+    q = c["root_of_traffic_instead_of_length"]
+    assert f"{q['typical_error']:.2f}, but its range runs from {signed(q['range_95pct'][0])} to {signed(q['range_95pct'][1])}" in method
+    f = road["random_forest_with_traffic"]
+    assert f"from {road['random_forest']['typical_error']:.2f} to {f['typical_error']:.2f} (change {signed(f['range_95pct'][0])} to {signed(f['range_95pct'][1])})" in method
+    assert f"is {t['error_left_against_traffic_rank_correlation']:.2f}. One likely" in method
+    k = t["typical_error_by_kind_of_count"]["measured"]
+    assert f"At the {k['monitors']} roadside monitors beside a road counted in 2024, the error is {k['this_model']:.2f} without and {k['with_traffic_added']:.2f} with" in method
+    others = [v["defra_roadside"] for v in t["change_with_other_settings"].values()]
+    assert f"between {signed(min(others))} and {signed(max(others))} each time" in method and min(others) > -0.005
+    assert "the three added measures get no weight at all" in method and t["weights_with_traffic_added"][4:] == [0, 0, 0]
+    c5 = c["random_forest_with_traffic"]
+    assert f"from {c['random_forest']['typical_error']:.2f} to {c5['typical_error']:.2f} (change {signed(c5['range_95pct'][0])} to {signed(c5['range_95pct'][1])})" in method
+    p = t["percy_street_newcastle"][0]
+    assert p["count"] == "none" and f"measured {p['measured']:.0f} and stays at {p['with_traffic_added']:.0f}" in method
+
+
 def test_the_mcp_server_offers_the_three_questions():
     pytest.importorskip("mcp")
     import asyncio

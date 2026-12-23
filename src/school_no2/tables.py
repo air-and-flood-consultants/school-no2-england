@@ -35,6 +35,20 @@ def modelled_roads(year: int = YEAR) -> Roads:
     return Roads.load(folder() / f"modelled_roads_{year}.npz")
 
 
+@lru_cache(maxsize=1)
+def traffic_points() -> pd.DataFrame:
+    """The Department for Transport's count points: road, position, and vehicles a day in both directions."""
+    return pd.read_csv(folder() / "traffic_points.csv.gz")
+
+
+@lru_cache(maxsize=1)
+def road_counts() -> dict:
+    """For each line of ``main_roads``: the row of its count point (-1 for none), whether that is borrowed from elsewhere on the road,
+    its share, and whether the line is a slip road."""
+    z = np.load(folder() / "road_counts.npz")
+    return {"point": z["point"], "borrowed": z["borrowed"], "share": z["share"] / 2, "slip": z["slip"]}
+
+
 def background(points, year: int = YEAR) -> np.ndarray:
     """Defra's modelled background NO2 in the 1 km square of each point (nan outside the map)."""
     grid = _grid(year)

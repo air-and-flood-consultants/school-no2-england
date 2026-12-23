@@ -19,7 +19,7 @@ main{max-width:1120px;margin:0 auto;padding:28px 20px 56px}h1{font-size:28px;lin
 .lede{color:var(--ink2);max-width:72ch;margin:0 0 20px}.tiles{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 18px}
 .tile{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:12px 16px;flex:1 1 200px}
 .tile b{display:block;font-size:26px;line-height:1.2}.tile span{color:var(--ink2);font-size:14px}
-#map{height:560px;border:1px solid var(--line);border-radius:8px;background:#eef0f2}.leaflet-tile-pane{filter:grayscale(1) opacity(.55)}
+#map{height:560px;border:1px solid var(--line);border-radius:8px;background:#eef0f2}.leaflet-tile-pane{filter:grayscale(1) opacity(.55)}.leaflet-tooltip{white-space:normal;width:max-content;max-width:min(280px,60vw)}
 .legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin:10px 0 0;font-size:14px;color:var(--ink2);align-items:center}
 .legend i{display:inline-block;width:14px;height:14px;border-radius:3px;margin-right:6px;vertical-align:-2px}
 .legend i.dot{border-radius:50%;border:2px solid #191919;background:#fff}

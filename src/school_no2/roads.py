@@ -66,8 +66,11 @@ def _tiles(points):
     return np.split(order, cuts)
 
 
-def road_weight(roads: Roads, points) -> np.ndarray:
-    """Weighted road length around each point: one row per point, one column per (kind, scale), in the order of FEATURES."""
+def road_weight(roads: Roads, points, times=None) -> np.ndarray:
+    """Weighted road length around each point: one row per point, one column per (kind, scale), in the order of FEATURES.
+
+    ``times`` is one number per line, such as its traffic, that every metre of the line is multiplied by.
+    """
     points = np.atleast_2d(np.asarray(points, dtype=float))
     out = np.zeros((len(points), len(KINDS), len(SCALES)))
     for idx in _tiles(points):
@@ -82,6 +85,8 @@ def road_weight(roads: Roads, points) -> np.ndarray:
         k = np.arange(len(rep)) - np.repeat(np.cumsum(n) - n, n)
         spots = p[rep] + (q - p)[rep] * ((k + 0.5) / n[rep])[:, None]
         w, kind = (length / n)[rep], roads.kind[roads.piece_line[i]][rep]
+        if times is not None:
+            w = w * np.asarray(times, dtype=float)[roads.piece_line[i]][rep]
         hits = cKDTree(spots).query_ball_point(pts, REACH)
         count = np.array([len(h) for h in hits])
         if not count.sum():

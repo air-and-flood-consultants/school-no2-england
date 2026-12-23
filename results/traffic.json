@@ -1,0 +1,516 @@
+{
+  "rule": "replace the model only if the 95% range of the change at Defra's roadside monitors is all below zero and the error at its background monitors rises by less than 0.05",
+  "passed": false,
+  "towns": 71,
+  "unseen_towns_2024": {
+    "defra_roadside": {
+      "this_model": {
+        "typical_error": 4.88,
+        "bias": -0.78
+      },
+      "with_traffic_added": {
+        "typical_error": 4.9,
+        "bias": -0.79,
+        "change": 0.023,
+        "range_95pct": [
+          -0.013,
+          0.047
+        ]
+      },
+      "traffic_instead_of_length": {
+        "typical_error": 6.03,
+        "bias": -2.4,
+        "change": 1.148,
+        "range_95pct": [
+          0.332,
+          1.586
+        ]
+      },
+      "root_of_traffic_instead_of_length": {
+        "typical_error": 5.22,
+        "bias": -1.17,
+        "change": 0.337,
+        "range_95pct": [
+          -0.082,
+          0.571
+        ]
+      },
+      "chosen_inside_training_towns": {
+        "typical_error": 4.88,
+        "bias": -0.78,
+        "change": -0.001,
+        "range_95pct": [
+          -0.007,
+          0.005
+        ]
+      },
+      "random_forest": {
+        "typical_error": 4.61,
+        "bias": -0.19
+      },
+      "random_forest_with_traffic": {
+        "typical_error": 4.7,
+        "bias": -0.21,
+        "change": 0.092,
+        "range_95pct": [
+          -0.096,
+          0.275
+        ]
+      }
+    },
+    "defra_background": {
+      "this_model": {
+        "typical_error": 1.73,
+        "bias": -0.05
+      },
+      "with_traffic_added": {
+        "typical_error": 1.72,
+        "bias": -0.08,
+        "change": -0.012,
+        "range_95pct": [
+          -0.026,
+          0.0
+        ]
+      },
+      "traffic_instead_of_length": {
+        "typical_error": 1.76,
+        "bias": -0.31,
+        "change": 0.03,
+        "range_95pct": [
+          -0.326,
+          0.308
+        ]
+      },
+      "root_of_traffic_instead_of_length": {
+        "typical_error": 1.75,
+        "bias": -0.33,
+        "change": 0.02,
+        "range_95pct": [
+          -0.193,
+          0.21
+        ]
+      },
+      "chosen_inside_training_towns": {
+        "typical_error": 1.73,
+        "bias": -0.05,
+        "change": 0.0,
+        "range_95pct": [
+          -0.003,
+          0.005
+        ]
+      },
+      "random_forest": {
+        "typical_error": 2.16,
+        "bias": 1.07
+      },
+      "random_forest_with_traffic": {
+        "typical_error": 2.29,
+        "bias": 1.02,
+        "change": 0.131,
+        "range_95pct": [
+          -0.069,
+          0.327
+        ]
+      }
+    },
+    "council_all": {
+      "this_model": {
+        "typical_error": 5.6,
+        "bias": -1.85
+      },
+      "with_traffic_added": {
+        "typical_error": 5.63,
+        "bias": -1.91,
+        "change": 0.037,
+        "range_95pct": [
+          -0.028,
+          0.117
+        ]
+      },
+      "traffic_instead_of_length": {
+        "typical_error": 5.72,
+        "bias": -3.56,
+        "change": 0.123,
+        "range_95pct": [
+          -0.885,
+          1.482
+        ]
+      },
+      "root_of_traffic_instead_of_length": {
+        "typical_error": 5.37,
+        "bias": -2.27,
+        "change": -0.225,
+        "range_95pct": [
+          -0.819,
+          0.538
+        ]
+      },
+      "chosen_inside_training_towns": {
+        "typical_error": 5.59,
+        "bias": -1.86,
+        "change": -0.003,
+        "range_95pct": [
+          -0.024,
+          0.01
+        ]
+      },
+      "random_forest": {
+        "typical_error": 5.55,
+        "bias": -0.4
+      },
+      "random_forest_with_traffic": {
+        "typical_error": 5.45,
+        "bias": -0.19,
+        "change": -0.097,
+        "range_95pct": [
+          -0.629,
+          0.231
+        ]
+      }
+    },
+    "council_roadside": {
+      "this_model": {
+        "typical_error": 6.24,
+        "bias": -1.84
+      },
+      "with_traffic_added": {
+        "typical_error": 6.27,
+        "bias": -1.91,
+        "change": 0.035,
+        "range_95pct": [
+          -0.038,
+          0.107
+        ]
+      },
+      "traffic_instead_of_length": {
+        "typical_error": 6.47,
+        "bias": -4.6,
+        "change": 0.231,
+        "range_95pct": [
+          -1.006,
+          1.636
+        ]
+      },
+      "root_of_traffic_instead_of_length": {
+        "typical_error": 6.21,
+        "bias": -2.74,
+        "change": -0.025,
+        "range_95pct": [
+          -0.631,
+          0.529
+        ]
+      },
+      "chosen_inside_training_towns": {
+        "typical_error": 6.23,
+        "bias": -1.85,
+        "change": -0.006,
+        "range_95pct": [
+          -0.034,
+          0.011
+        ]
+      },
+      "random_forest": {
+        "typical_error": 5.95,
+        "bias": -1.57
+      },
+      "random_forest_with_traffic": {
+        "typical_error": 5.71,
+        "bias": -1.42,
+        "change": -0.234,
+        "range_95pct": [
+          -0.774,
+          0.278
+        ]
+      }
+    },
+    "council_background": {
+      "this_model": {
+        "typical_error": 3.92,
+        "bias": -1.8
+      },
+      "with_traffic_added": {
+        "typical_error": 3.92,
+        "bias": -1.81,
+        "change": 0.004,
+        "range_95pct": [
+          -0.008,
+          0.058
+        ]
+      },
+      "traffic_instead_of_length": {
+        "typical_error": 3.39,
+        "bias": -0.05,
+        "change": -0.526,
+        "range_95pct": [
+          -0.876,
+          0.47
+        ]
+      },
+      "root_of_traffic_instead_of_length": {
+        "typical_error": 2.8,
+        "bias": -0.53,
+        "change": -1.112,
+        "range_95pct": [
+          -1.712,
+          0.432
+        ]
+      },
+      "chosen_inside_training_towns": {
+        "typical_error": 3.91,
+        "bias": -1.8,
+        "change": -0.0,
+        "range_95pct": [
+          -0.003,
+          0.0
+        ]
+      },
+      "random_forest": {
+        "typical_error": 4.58,
+        "bias": 3.61
+      },
+      "random_forest_with_traffic": {
+        "typical_error": 4.91,
+        "bias": 4.0,
+        "change": 0.326,
+        "range_95pct": [
+          -0.485,
+          0.559
+        ]
+      }
+    }
+  },
+  "options_chosen_inside_training_towns": {
+    "this_model": 40,
+    "with_traffic_added": 31
+  },
+  "weights_with_traffic_added": [
+    3.786,
+    0.0,
+    0.904,
+    0.479,
+    0.146,
+    0.0,
+    0.0
+  ],
+  "error_left_against_traffic_rank_correlation": -0.04,
+  "average_miss_by_traffic_on_nearest_main_road": {
+    "quietest": {
+      "monitors": 103,
+      "vehicles_a_day": [
+        2005,
+        17355
+      ],
+      "this_model": -1.39,
+      "with_traffic_added": -1.6
+    },
+    "middle": {
+      "monitors": 102,
+      "vehicles_a_day": [
+        17426,
+        33697
+      ],
+      "this_model": -0.27,
+      "with_traffic_added": -0.3
+    },
+    "busiest": {
+      "monitors": 102,
+      "vehicles_a_day": [
+        33732,
+        161487
+      ],
+      "this_model": -0.67,
+      "with_traffic_added": -0.46
+    }
+  },
+  "typical_error_by_kind_of_count": {
+    "measured": {
+      "monitors": 73,
+      "this_model": 4.33,
+      "with_traffic_added": 4.4
+    },
+    "estimated": {
+      "monitors": 215,
+      "this_model": 5.06,
+      "with_traffic_added": 5.08
+    },
+    "borrowed": {
+      "monitors": 18,
+      "this_model": 4.52,
+      "with_traffic_added": 4.45
+    },
+    "none": {
+      "monitors": 1,
+      "this_model": 11.95,
+      "with_traffic_added": 12.06
+    }
+  },
+  "change_with_other_settings": {
+    "both directions on each carriageway": {
+      "defra_roadside": 0.004,
+      "defra_background": -0.001
+    },
+    "no scaling in clean places": {
+      "defra_roadside": 0.024,
+      "defra_background": -0.012
+    },
+    "no borrowed counts": {
+      "defra_roadside": 0.023,
+      "defra_background": -0.013
+    },
+    "towns 6 km apart": {
+      "defra_roadside": 0.015,
+      "defra_background": -0.007
+    },
+    "towns 20 km apart": {
+      "defra_roadside": 0.051,
+      "defra_background": -0.006
+    }
+  },
+  "percy_street_newcastle": [
+    {
+      "name": "Newcastle Percy Street",
+      "area": "UK Air Quality",
+      "e": 424776,
+      "n": 564865,
+      "measured": 41.1,
+      "this_model": 28.0,
+      "with_traffic_added": 28.0,
+      "vehicles_a_day": 6422,
+      "count": "none"
+    }
+  ],
+  "most_underestimated_streets": [
+    {
+      "name": "UUNN_MANC_005",
+      "area": "Manchester",
+      "e": 384108,
+      "n": 397525,
+      "measured": 55.0,
+      "this_model": 25.9,
+      "with_traffic_added": 25.2,
+      "vehicles_a_day": 4605,
+      "count": "estimated"
+    },
+    {
+      "name": "UUNN_DERB_005",
+      "area": "Derby",
+      "e": 436670,
+      "n": 336626,
+      "measured": 32.0,
+      "this_model": 16.1,
+      "with_traffic_added": 16.0,
+      "vehicles_a_day": 50962,
+      "count": "estimated"
+    },
+    {
+      "name": "Widnes Milton Road",
+      "area": "Halton",
+      "e": 351409,
+      "n": 385641,
+      "measured": 25.0,
+      "this_model": 13.1,
+      "with_traffic_added": 12.9,
+      "vehicles_a_day": 6422,
+      "count": "none"
+    },
+    {
+      "name": "UUNN_BRIS_009",
+      "area": "Bristol City of",
+      "e": 359435,
+      "n": 173510,
+      "measured": 45.0,
+      "this_model": 24.4,
+      "with_traffic_added": 24.4,
+      "vehicles_a_day": 38923,
+      "count": "measured"
+    },
+    {
+      "name": "UUNN_MANC_029",
+      "area": "Manchester",
+      "e": 384503,
+      "n": 398352,
+      "measured": 50.0,
+      "this_model": 27.3,
+      "with_traffic_added": 26.4,
+      "vehicles_a_day": 2906,
+      "count": "estimated"
+    },
+    {
+      "name": "UUNN_SHEF_016",
+      "area": "Sheffield",
+      "e": 435612,
+      "n": 387117,
+      "measured": 29.0,
+      "this_model": 15.9,
+      "with_traffic_added": 15.9,
+      "vehicles_a_day": 37420,
+      "count": "estimated"
+    },
+    {
+      "name": "Cambridge Roadside",
+      "area": "Cambridge",
+      "e": 545279,
+      "n": 258142,
+      "measured": 20.0,
+      "this_model": 11.1,
+      "with_traffic_added": 11.1,
+      "vehicles_a_day": 11993,
+      "count": "estimated"
+    },
+    {
+      "name": "UUNN_LIVE_013",
+      "area": "Liverpool",
+      "e": 337219,
+      "n": 391017,
+      "measured": 40.0,
+      "this_model": 23.2,
+      "with_traffic_added": 23.0,
+      "vehicles_a_day": 19177,
+      "count": "estimated"
+    },
+    {
+      "name": "UUNN_BRAD_008",
+      "area": "Bradford",
+      "e": 406507,
+      "n": 441307,
+      "measured": 39.0,
+      "this_model": 22.7,
+      "with_traffic_added": 22.6,
+      "vehicles_a_day": 13824,
+      "count": "estimated"
+    },
+    {
+      "name": "UUNN_MANC_027",
+      "area": "Manchester",
+      "e": 384067,
+      "n": 398795,
+      "measured": 39.0,
+      "this_model": 22.8,
+      "with_traffic_added": 22.4,
+      "vehicles_a_day": 3363,
+      "count": "estimated"
+    },
+    {
+      "name": "UUNN_STKR_999",
+      "area": "Stoke-on-Trent",
+      "e": 392584,
+      "n": 342572,
+      "measured": 35.0,
+      "this_model": 20.7,
+      "with_traffic_added": 20.7,
+      "vehicles_a_day": 66435,
+      "count": "measured"
+    },
+    {
+      "name": "UUNN_VOWH_001",
+      "area": "Vale of White Horse",
+      "e": 449019,
+      "n": 205705,
+      "measured": 40.0,
+      "this_model": 23.8,
+      "with_traffic_added": 23.9,
+      "vehicles_a_day": 68241,
+      "count": "estimated"
+    }
+  ]
+}

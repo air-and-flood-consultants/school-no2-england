@@ -16,7 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 sys.path.insert(0, str(ROOT / "scripts"))
 from page import SEQUENTIAL, bars, legend, render, table  # noqa: E402
-from school_no2 import tables  # noqa: E402
+from school_no2 import tables, tool  # noqa: E402
 
 
 def main():
@@ -26,13 +26,21 @@ def main():
     band = np.digitize(s.no2, [5, 10, 15, 20])
     councils = sorted(s.council.unique())
     number = {c: i for i, c in enumerate(councils)}
-    points = [
-        [round(x, 4), round(y, 4), int(b), r.name_, number[r.council], r.no2, r.low, r.high, round(r.no2 - r.background, 1)]
-        for x, y, b, r in zip(lon, lat, band, s.rename(columns={"name": "name_"}).itertuples())
+    how = list(tool.COUNTS)
+    roads = [
+        [] if v is None else [v["metres"], how.index(v["traffic"]["how"]), v["traffic"].get("vehicles_a_day", 0), v["traffic"].get("road", "")]
+        for v in tool.roads_beside(s[["e", "n"]].to_numpy(float))
     ]
+    points = [
+        [round(x, 4), round(y, 4), int(b), r.name_, number[r.council], r.no2, r.low, r.high, round(r.no2 - r.background, 1), road]
+        for x, y, b, r, road in zip(lon, lat, band, s.rename(columns={"name": "name_"}).itertuples(), roads)
+    ]
+    print({k: sum(1 for v in roads if v and v[1] == i) for i, k in enumerate(how)}, "no main road within 1 km:", sum(not v for v in roads))
     js = f"""
 const C={json.dumps(SEQUENTIAL)};
-const say=q=>tip({{'School':q[3],'Council':DATA.councils[q[4]],'NO2, µg/m³':q[5],'Likely range':q[6]+' to '+q[7],'Of which from main roads nearby':q[8]}});
+const HOW={json.dumps(["counted in 2024", "estimated by DfT", "borrowed from another stretch"])};
+const road=r=>!r.length?{{'Nearest main road':'none within 1 km'}}:{{'Nearest main road':r[0]+' m away','Vehicles a day there':r[1]===3?'no count':r[2].toLocaleString('en-GB')+' on the '+r[3]+', '+HOW[r[1]]}};
+const say=q=>tip({{'School':q[3],'Council':DATA.councils[q[4]],'NO2, µg/m³':q[5],'Likely range':q[6]+' to '+q[7],'Of which from main roads nearby':q[8],...road(q[9])}});
 const dots=DATA.points.map(q=>L.circleMarker([q[1],q[0]],{{radius:2,stroke:false,fillColor:C[q[2]],fillOpacity:.9}}).bindTooltip(()=>say(q)).addTo(map));
 map.on('zoomend',()=>{{const z=map.getZoom(),r=z<8?2:z<11?3:z<13?5:8;dots.forEach(d=>d.setRadius(r))}});
 const box=document.getElementById('find'),said=document.getElementById('found');

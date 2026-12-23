@@ -20,10 +20,17 @@ LIMITS = {
 }
 ROAD_NAMES = dict(zip(KINDS, ("motorway", "dual carriageway A road", "A road", "B road")))
 NOTE = (
-    "Modelled annual mean for 2024 at one point per school, not a measurement. The model knows where main roads are but not how busy "
-    "or how narrow they are, and it does not see other streets at all. Beside a very busy street, above all a narrow one with buses, "
+    "Modelled annual mean for 2024 at one point per school, not a measurement. The model does not know how narrow a street is, and it "
+    "does not see streets other than main roads at all. Any traffic count shown is for information and is not part of the estimate: "
+    "adding counts was tested and did not make it better. Beside a very busy street, above all a narrow one with buses, "
     "the real figure can be up to twice as high. A diffusion tube at the school gate is the way to be sure."
 )
+COUNTS = {
+    "measured": "counted on this stretch of road in 2024",
+    "estimated": "estimated for this stretch by the Department for Transport, not counted in 2024",
+    "borrowed": "borrowed from another stretch of the same road, so it may be well off",
+    "none": "no count on this road number within 10 km",
+}
 
 
 DISTANCE = (
@@ -34,6 +41,29 @@ DISTANCE = (
 
 class NotFound(ValueError):
     """No school or place matches."""
+
+
+def roads_beside(points, reach: float = 1000.0) -> list:
+    """The nearest main road to each point and the traffic count that goes with it, or None where no main road is within reach.
+
+    Vehicles a day are all motor vehicles in both directions, a yearly average for 2024, to the nearest 100 (10 below 1,000).
+    """
+    points = np.atleast_2d(np.asarray(points, dtype=float))
+    roads, counts, stations = tables.main_roads(), tables.road_counts(), tables.traffic_points()
+    out = []
+    for (e, n), d, line in zip(points, *nearest(roads, points, reach)[:2]):
+        if line < 0:
+            out.append(None)
+            continue
+        i, traffic = counts["point"][line], {"how": "none"}
+        if i >= 0:
+            c = stations.iloc[i]
+            how = "borrowed" if counts["borrowed"][line] else "measured" if c.method_2024 == "counted" else "estimated"
+            v = int(c.vehicles_2024)
+            traffic = {"how": how, "vehicles_a_day": int(round(v, -2 if v >= 1000 else -1)), "road": c.road, "count_point": int(c.point),
+                       "count_point_metres_away": int(round(np.hypot(c.e - e, c.n - n)))}
+        out.append({"kind": ROAD_NAMES[KINDS[roads.kind[line]]], "metres": int(round(d)), "traffic": {**traffic, "meaning": COUNTS[traffic["how"]]}})
+    return out
 
 
 def _row(r) -> dict:
@@ -77,9 +107,7 @@ def school(query: str, council: str | None = None) -> dict:
         rows = [{"urn": int(r.urn), "school": r["name"], "council": r.council, "postcode": r.postcode, "no2": float(r.no2)} for _, r in hit.head(20).iterrows()]
         return {"matches": len(hit), "choose_one": rows}
     r = hit.iloc[0]
-    d, line, _ = nearest(tables.main_roads(), [[r.e, r.n]])
-    road = {"kind": ROAD_NAMES[KINDS[tables.main_roads().kind[line[0]]]], "metres": int(round(d[0]))} if line[0] >= 0 else None
-    return {**_row(r), "nearest_main_road": road, "limits": LIMITS, "note": NOTE}
+    return {**_row(r), "nearest_main_road": roads_beside([[r.e, r.n]])[0], "limits": LIMITS, "note": NOTE}
 
 
 def _council(name: str) -> str:
@@ -98,13 +126,14 @@ def council(name: str, top: int = 10) -> dict:
     s = tables.schools()
     c = _council(name)
     d = s[s.council == c].sort_values(["no2", "urn"], ascending=[False, True])
+    first = d.head(int(top))
     return {
         "council": c,
         "schools": len(d),
         "pupils": int(d.pupils.sum()),
         "mean_no2": round(float(d.no2.mean()), 1),
         "estimated_above": {k: int((d.no2 > float(k.rsplit("_", 1)[1])).sum()) for k in LIMITS},
-        "highest": [_row(r) for _, r in d.head(int(top)).iterrows()],
+        "highest": [{**_row(r), "nearest_main_road": road} for (_, r), road in zip(first.iterrows(), roads_beside(first[["e", "n"]].to_numpy(float)))],
         "limits": LIMITS,
         "note": NOTE,
     }
@@ -152,7 +181,7 @@ def place(x: float, y: float) -> dict:
         away = (np.array([e, n]) - foot[0]) / d[0]
         steps = np.array([5, 10, 20, 30, 50, 75, 100])
         v = _estimate(foot[0] + steps[:, None] * away)[0]
-        out["nearest_main_road"] = {"kind": ROAD_NAMES[KINDS[tables.main_roads().kind[line[0]]]], "metres": int(round(d[0]))}
+        out["nearest_main_road"] = roads_beside([[e, n]], 300)[0]
         out["no2_by_metres_from_that_road"] = {int(s): round(float(a), 1) for s, a in zip(steps, v)}
     return {**out, "limits": LIMITS, "note": f"{NOTE.replace(' at one point per school', '')} {DISTANCE}"}
 

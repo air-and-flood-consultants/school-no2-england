@@ -24,6 +24,19 @@ def _parts(r):
     print(_chances(r["chance_above"]))
 
 
+def _traffic(road):
+    t = road["traffic"]
+    if t["how"] == "none":
+        return f"Traffic there: {t['meaning']}."
+    return f"Traffic there: about {t['vehicles_a_day']:,} vehicles a day on the {t['road']}, {t['meaning']}. Not part of the estimate."
+
+
+def _short(road):
+    if not road or road["traffic"]["how"] == "none":
+        return "-"
+    return f"{road['traffic']['vehicles_a_day']:,} {road['traffic']['how'][0]}"
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(prog="school-no2", description="Nitrogen dioxide at every school in England, from open data.")
     ap.add_argument("--version", action="version", version=__version__)
@@ -58,16 +71,18 @@ def main(argv=None) -> int:
         above = r["estimated_above"]
         print(f"{r['council']}: {r['schools']} schools, {r['pupils']:,} pupils, average NO2 {r['mean_no2']} ug/m3.")
         print(f"Estimated above 10: {above['who_guideline_10']}. Above 20: {above['who_interim_20']}. Above 40: {above['legal_40']}.")
-        print(f"  {'School':<46}{'NO2':>6}{'Likely range':>16}{'From roads':>12}{'Pupils':>8}")
+        print(f"  {'School':<46}{'NO2':>6}{'Likely range':>16}{'From roads':>12}{'Pupils':>8}{'Vehicles a day':>16}")
         for m in r["highest"]:
             lo, hi = m["likely_range"]
-            print(f"  {m['school'][:45]:<46}{m['no2']:>6}{f'{lo} to {hi}':>16}{m['from_main_roads_nearby']:>12}{m['pupils'] or '':>8}")
+            print(f"  {m['school'][:45]:<46}{m['no2']:>6}{f'{lo} to {hi}':>16}{m['from_main_roads_nearby']:>12}{m['pupils'] or '':>8}{_short(m['nearest_main_road']):>16}")
+        print("Vehicles a day are on the nearest main road within 1 km, both directions: m measured, e estimated, b borrowed from another stretch, - no count.")
     else:
         if a.cmd == "school":
             print(f"{r['school']}, {r['council']}, {r['postcode']} (URN {r['urn']})")
         _parts(r)
         if r.get("nearest_main_road"):
             print(f"Nearest main road: {r['nearest_main_road']['kind']}, {r['nearest_main_road']['metres']} m from the point used.")
+            print(_traffic(r["nearest_main_road"]))
         if "no2_by_metres_from_that_road" in r:
             print("By distance from the middle of that road: " + ", ".join(f"{k} m: {v}" for k, v in r["no2_by_metres_from_that_road"].items()) + ".")
     print(r["note"])

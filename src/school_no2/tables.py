@@ -43,9 +43,10 @@ def traffic_points() -> pd.DataFrame:
 
 @lru_cache(maxsize=1)
 def road_counts() -> dict:
-    """For each line of ``main_roads``: the row of its count point (-1 for none), whether that is on another stretch, and its share."""
+    """For each line of ``main_roads``: the row of its count point (-1 for none), whether that is borrowed from elsewhere on the road,
+    its share, and whether the line is a slip road."""
     z = np.load(folder() / "road_counts.npz")
-    return {"point": z["point"], "borrowed": z["borrowed"], "share": z["share"] / 2}
+    return {"point": z["point"], "borrowed": z["borrowed"], "share": z["share"] / 2, "slip": z["slip"]}
 
 
 def background(points, year: int = YEAR) -> np.ndarray:

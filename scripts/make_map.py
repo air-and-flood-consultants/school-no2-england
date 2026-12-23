@@ -28,7 +28,8 @@ def main():
     number = {c: i for i, c in enumerate(councils)}
     how = list(tool.COUNTS)
     roads = [
-        [] if v is None else [v["metres"], how.index(v["traffic"]["how"]), v["traffic"].get("vehicles_a_day", 0), v["traffic"].get("road", "")]
+        [] if v is None else [v["metres"], 3] if v["traffic"]["how"] == "none" else
+        [v["metres"], how.index(v["traffic"]["how"]), v["traffic"]["vehicles_a_day"], v["traffic"]["road"], v["traffic"]["count_point_metres_away"], int(v["slip_road"])]
         for v in tool.roads_beside(s[["e", "n"]].to_numpy(float))
     ]
     points = [
@@ -38,8 +39,9 @@ def main():
     print({k: sum(1 for v in roads if v and v[1] == i) for i, k in enumerate(how)}, "no main road within 1 km:", sum(not v for v in roads))
     js = f"""
 const C={json.dumps(SEQUENTIAL)};
-const HOW={json.dumps(["counted in 2024", "estimated by DfT", "borrowed from another stretch"])};
-const road=r=>!r.length?{{'Nearest main road':'none within 1 km'}}:{{'Nearest main road':r[0]+' m away','Vehicles a day there':r[1]===3?'no count':r[2].toLocaleString('en-GB')+' on the '+r[3]+', '+HOW[r[1]]}};
+const HOW={json.dumps(["counted in 2024", "estimated by DfT for 2024", "borrowed from elsewhere on that road"])};
+const num=v=>v.toLocaleString('en-GB');
+const road=r=>!r.length?{{'Nearest main road':'none within 1 km'}}:{{'Nearest main road':r[0]+' m away'+(r[5]?' (slip road)':''),'Vehicles a day':r[1]===3?'no 2024 figure on that road number within 10 km':num(r[2])+' on the '+r[3]+(r[5]?' through road':'')+', '+HOW[r[1]]+', count point '+num(r[4])+' m away'}};
 const say=q=>tip({{'School':q[3],'Council':DATA.councils[q[4]],'NO2, µg/m³':q[5],'Likely range':q[6]+' to '+q[7],'Of which from main roads nearby':q[8],...road(q[9])}});
 const dots=DATA.points.map(q=>L.circleMarker([q[1],q[0]],{{radius:2,stroke:false,fillColor:C[q[2]],fillOpacity:.9}}).bindTooltip(()=>say(q)).addTo(map));
 map.on('zoomend',()=>{{const z=map.getZoom(),r=z<8?2:z<11?3:z<13?5:8;dots.forEach(d=>d.setRadius(r))}});
@@ -83,7 +85,7 @@ map.setView([q[1],q[0]],15);L.popup().setLatLng([q[1],q[0]]).setContent(say(q)).
         body="<h2>How far out is each method beside a road?</h2><p class=\"lede\">Typical error in µg/m³ at Defra's roadside monitors, in towns left out of "
         "the fit. Shorter is better.</p>"
         + bars([(n, town[k]["defra_roadside"]["typical_error"], base) for n, k, base in show], top=12, fmt="{:.1f}")
-        + f"<p class=\"lede\" style=\"margin-top:12px\">We also tried adding the number of vehicles on each road. It did not help: the error beside roads was "
+        + f"<p class=\"lede\" style=\"margin-top:12px\">We also tried adding the number of vehicles on each road. In the forms we tried it did not help: the error beside roads was "
         f"{t['with_traffic_added']['typical_error']:.2f} with counts and {t['this_model']['typical_error']:.2f} without. So the counts you see for each school are for "
         "information and are not part of its estimate.</p>"
         "<h2>And away from roads?</h2><p class=\"lede\">The same at Defra's background monitors, which are more like most schools.</p>"

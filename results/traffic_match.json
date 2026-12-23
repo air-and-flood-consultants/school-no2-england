@@ -1,0 +1,13 @@
+{
+  "what": "schools whose nearest main road is an A road or motorway with a count on its own stretch: does every A road or motorway DfT names at the ends of that stretch meet this piece of road on the map?",
+  "matched_along_the_road": {
+    "schools": 11737,
+    "agree": 0.922
+  },
+  "matched_by_distance_alone": {
+    "schools": 11243,
+    "agree": 0.877
+  },
+  "schools_nearest_a_slip_road_with_a_count": 325,
+  "schools_given_another_count_point_than_the_nearest": 1989
+}

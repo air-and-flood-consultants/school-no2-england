@@ -123,36 +123,51 @@ overpass of 2023 and 2024 (about 200 a year at a typical place, quality value ab
 **The question.** A quiet A road counts like a packed one in our road measures. Does the number of vehicles put that right?
 
 **The counts.** The Department for Transport publishes average vehicles a day at count points. We use all motor vehicles, both directions, 2023
-counts for 2023 monitors and 2024 counts for 2024 monitors. Each main road line in OS Open Roads takes the nearest count point with the
-same road number, within 10 km. One side of a dual carriageway, or a slip road, takes half. A count is called borrowed when the count point
-is further away, in a straight line, than its own stretch of road is long (500 m for B roads, where no length is given). Such a point must be on another stretch. A nearer
-one is probably on the same stretch, but not surely. Lines without a count take the middle value for their kind of road, in the test only.
+figures for 2023 monitors and 2024 figures for 2024 monitors. Only points with a 2024 figure are used, and a year without a figure stays blank.
+Older figures exist for many B roads and are left out. In the test only, a line without a figure takes the middle value for its kind of road.
+One side of a dual carriageway, or a slip road, takes half.
+
+**Which count belongs to which road.** A count holds for a stretch of road, normally from one junction with another main road to the next. So we cut
+the roads in OS Open Roads wherever a motorway or an A road of another number joins, at a roundabout and through slip roads too. The two sides of a
+dual carriageway are put back together where they run side by side. Each road line then takes the nearest count point on its own piece of road,
+if that is no further away than the stretch is long (500 m for B roads, where no length is given). Otherwise it borrows the nearest point with
+the same road number within 10 km. Slip roads always borrow, because their own traffic is not counted.
+
+**How good that match is.** The Department names the roads at both ends of most stretches, and we did not use those names to match. For 11,737 schools
+beside an A road or motorway with a count on its own stretch, every A road and motorway named there meets the same piece of road on our map 92% of the time.
+With the nearest point by distance alone it is 88%. In the misses we read, some names were out of date or mistyped and some matches may be wrong. That is
+why the tool says "what the road map shows as the same stretch".
 
 **The rule, fixed before the test.** Counts go into the model only if the 95% range of the change in error at Defra's roadside monitors is all below
 zero, and the error at its background monitors does not rise by 0.05 or more. The range comes from drawing the 71 towns again 10,000 times.
+
+We first ran the test with counts matched by distance alone, and it failed the rule. A review then found wrong matches near junctions. We changed the match
+as described above and ran the test again under the same rule. It failed again. The table shows the second run.
 
 **The result.** Typical error in unseen towns, 2024:
 
 | Method | Defra roadside (307) | Change (95% range) | Defra background (65) | Change (95% range) |
 |---|---|---|---|---|
 | This model | 4.88 | | 1.73 | |
-| With traffic added | 4.90 | +0.02 (-0.01 to +0.05) | 1.72 | -0.01 (-0.03 to 0.00) |
-| Traffic instead of road length | 6.03 | +1.15 (+0.33 to +1.59) | 1.76 | +0.03 (-0.33 to +0.31) |
-| Square root of traffic instead of road length | 5.22 | +0.34 (-0.08 to +0.57) | 1.75 | +0.02 (-0.19 to +0.21) |
-| Best of these four, chosen inside the training towns | 4.88 | 0.00 (-0.01 to +0.01) | 1.73 | 0.00 (0.00 to +0.01) |
+| With traffic added | 4.90 | +0.02 (0.00 to +0.03) | 1.73 | -0.01 (-0.02 to 0.00) |
+| Traffic instead of road length | 6.07 | +1.19 (+0.36 to +1.62) | 1.75 | +0.02 (-0.33 to +0.29) |
+| Square root of traffic instead of road length | 5.26 | +0.38 (-0.02 to +0.60) | 1.75 | +0.01 (-0.19 to +0.20) |
+| Best of these four, chosen inside the training towns | 4.88 | 0.00 (0.00 to 0.00) | 1.73 | 0.00 (0.00 to 0.00) |
 
 "With traffic added" was the main candidate. It keeps the present measures and adds the same three with each metre multiplied by vehicles a day.
-It fails the rule, so the model, the school estimates and their ranges are unchanged.
+It fails the rule, so the model, the school estimates and their ranges are unchanged. Fitted to every town, the three added measures get no weight at all.
 
-- **Other settings give the same answer.** We tried whole counts on each carriageway, no scaling in clean places, no borrowed counts, and towns
-  6 km or 20 km apart. The change beside roads was between 0.00 and +0.05 each time, never a gain.
-- **Council-run monitors agree.** All 77: 5.60 without and 5.63 with (change -0.03 to +0.12). The square root version did better there, 5.37, but its range
-  runs from -0.82 to +0.54.
-- **A Random Forest gains nothing either.** Beside roads it goes from 4.61 to 4.70 (change -0.10 to +0.28). This is the average of two smaller forests, so it
-  differs a little from the table in section 3.
+- **Other settings give the same answer.** We tried whole counts on each carriageway, no scaling in clean places, no borrowed counts, counts matched by distance
+  alone, and towns 6 km or 20 km apart. The change beside roads was between 0.00 and +0.04 each time.
+- **Council-run monitors agree.** All 77: 5.60 without and 5.62 with (change 0.00 to +0.09). The square root version did better there, 5.38, but its range
+  runs from -0.82 to +0.56.
+- **A Random Forest shows no clear gain.** Beside roads it goes from 4.61 to 4.68 (change -0.10 to +0.24), and at council-run monitors from 5.55 to 5.33
+  (change -0.62 to +0.04). This is the average of two smaller forests, so it differs a little from the table in section 3.
 - **What the model misses is hardly linked to traffic.** The rank correlation between its error at roadside monitors and the vehicles on the nearest main road
-  is -0.04. One likely reason is that Defra's roadside map, which the model already uses, has traffic in it. We did not test that.
-- **Better counts would not obviously help.** At the 73 roadside monitors beside a road counted in 2024, the error is 4.33 without and 4.40 with.
-- **Percy Street, Newcastle** measured 41 and stays at 28. It has no count on its road number within 10 km.
+  is -0.06. One likely reason is that Defra's roadside map, which the model already uses, has traffic in it. We did not test that.
+- **Better counts would not obviously help.** At the 68 roadside monitors beside a road counted in 2024, the error is 4.38 without and 4.36 with.
+- **Percy Street, Newcastle** measured 41 and stays at 28. It has no 2023 or 2024 count on its road number within 10 km.
+- **This holds for the forms tried.** Another way of using the counts could still help.
 
-We did not go on to lorries and buses, because total vehicles gave nothing to build on. The full figures are in `results/traffic.json`.
+We did not go on to lorries and buses, because total vehicles gave nothing to build on. The full figures are in `results/traffic.json`,
+and the check of the match is in `results/traffic_match.json`.

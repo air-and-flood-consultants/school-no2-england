@@ -9,5 +9,8 @@ dist/
 # used to test the model, not ours to republish; scripts/build_data.py writes it
 not_published/
 
+# scratch programs
+scripts/_*.py
+
 # raw downloads, if a relative --raw folder put them inside data/
 data/*/

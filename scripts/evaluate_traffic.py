@@ -35,11 +35,16 @@ DRAWS = 10_000
 HOW = ("measured", "estimated", "borrowed", "none")
 
 
-def line_traffic(year, borrow=True):
-    """Vehicles a day on each line, and where the figure comes from. A line without a count gets the middle value for its kind."""
+def line_traffic(year, borrow=True, by_distance=False):
+    """Vehicles a day on each line, and where the figure comes from. A line without a figure for that year gets the middle value for its kind."""
     p, c, kind = tables.traffic_points(), tables.road_counts(), tables.main_roads().kind
-    has = (c["point"] >= 0) & (borrow | ~c["borrowed"])
-    v = np.where(has, p[f"vehicles_{year}"].to_numpy(float)[c["point"]], np.nan)
+    if by_distance:  # the plainer match: the nearest count point on the road number, whatever lies between
+        z = np.load(ROOT / "not_published/straight_line_match.npz")
+        v, has = z[f"v{year}"], z["has"]
+    else:
+        v, has = p[f"vehicles_{year}"].to_numpy(float)[c["point"]], (c["point"] >= 0) & (borrow | ~c["borrowed"])
+    has = has & np.isfinite(v)
+    v = np.where(has, v, np.nan)
     for k in range(len(KINDS)):
         v[(kind == k) & ~has] = np.median(v[(kind == k) & has])
     counted = (p[f"method_{year}"] == "counted").to_numpy()[c["point"]]
@@ -47,9 +52,9 @@ def line_traffic(year, borrow=True):
     return v, how, c["share"]
 
 
-def traffic_measures(points, year, power, halve=True, scale_clean=True, borrow=True):
+def traffic_measures(points, year, power, halve=True, scale_clean=True, **match):
     """The model's three road measures with each metre multiplied by (vehicles a day / 20,000) to the given power."""
-    v, _, share = line_traffic(year, borrow)
+    v, _, share = line_traffic(year, **match)
     w = road_weight(tables.main_roads(), points, (v * (share if halve else 1) / UNIT) ** power).reshape(len(points), len(KINDS), len(SCALES))
     if scale_clean:
         ordinary = [KINDS.index("a_single"), KINDS.index("b_road")]
@@ -70,7 +75,8 @@ def main():
         x[s], b[s] = tables.inputs(pts[s], year)
         full[s], root[s] = traffic_measures(pts[s], year, 1), traffic_measures(pts[s], year, 0.5)
         v, how, _ = line_traffic(year)
-        beside_v[s], beside_how[s] = np.where(line[s] >= 0, v[line[s]], np.nan), np.where(line[s] >= 0, how[line[s]], 3)
+        beside_how[s] = np.where(line[s] >= 0, how[line[s]], 3)
+        beside_v[s] = np.where(beside_how[s] < 3, v[line[s]], np.nan)  # the middle value stands in for a count in the test, but it is not one
     fit_on, now = (m.network == "Defra").to_numpy(), (m.year == 2024).to_numpy()
     back, road = (m.setting == "background").to_numpy(), (m.setting == "roadside").to_numpy()
     town = fcluster(linkage(pts, "single"), TOWN, "distance")
@@ -142,7 +148,8 @@ def main():
         with np.errstate(invalid="ignore"):
             q = total[draw].sum(axis=1) / n[draw].sum(axis=1)
         lo, hi = np.nanquantile(q, [0.025, 0.975])
-        return {"change": round(float(gain[s].mean()), 3), "range_95pct": [round(float(lo), 3), round(float(hi), 3)]}
+        change, lo, hi = (round(float(v), 3) + 0.0 for v in (gain[s].mean(), lo, hi))  # + 0.0 turns -0.0 into 0.0
+        return {"change": change, "range_95pct": [lo, hi]}
 
     def score(s):
         out = {k: {"typical_error": round(float(np.abs(p - y)[s].mean()), 2), "bias": round(float((p - y)[s].mean()), 2)} for k, p in preds.items()}
@@ -180,6 +187,7 @@ def main():
         "both directions on each carriageway": rerun(measures(halve=False), town),
         "no scaling in clean places": rerun(measures(scale_clean=False), town),
         "no borrowed counts": rerun(measures(borrow=False), town),
+        "counts matched by distance alone": rerun(measures(by_distance=True), town),
         "towns 6 km apart": rerun(full, fcluster(linkage(pts, "single"), 6_000, "distance")),
         "towns 20 km apart": rerun(full, fcluster(linkage(pts, "single"), 20_000, "distance")),
     }

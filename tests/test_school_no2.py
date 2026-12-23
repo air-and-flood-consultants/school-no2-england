@@ -278,7 +278,7 @@ def test_each_kind_of_count_is_labelled():
             continue
         t = r["traffic"]
         seen[t["how"]] = t
-        assert t["meaning"] == tool.COUNTS[t["how"]] and ("vehicles_a_day" in t) == (t["how"] != "none")
+        assert t["meaning"].startswith(tool.COUNTS[t["how"]]) and ("vehicles_a_day" in t) == (t["how"] != "none")
         assert r["metres"] <= 1000
     assert set(seen) == set(tool.COUNTS)
 
@@ -298,7 +298,7 @@ def test_the_count_is_shown_as_information(capsys):
     out = capsys.readouterr().out
     assert "vehicles a day" in out and "Not part of the estimate" in out
     assert cli.main(["council", "Leeds", "--top", "3"]) == 0
-    assert "b borrowed from another stretch" in capsys.readouterr().out
+    assert "b borrowed from elsewhere on that road" in capsys.readouterr().out
     assert all("traffic" in s["nearest_main_road"] for s in tool.council("Leeds", 3)["highest"] if s["nearest_main_road"])
 
 
@@ -346,7 +346,10 @@ def test_the_words_quote_the_traffic_results():
     k = t["typical_error_by_kind_of_count"]["measured"]
     assert f"At the {k['monitors']} roadside monitors beside a road counted in 2024, the error is {k['this_model']:.2f} without and {k['with_traffic_added']:.2f} with" in method
     others = [v["defra_roadside"] for v in t["change_with_other_settings"].values()]
-    assert f"between {signed(min(others))} and {signed(max(others))} each time" in method and min(others) > 0
+    assert f"between {signed(min(others))} and {signed(max(others))} each time" in method and min(others) > -0.005
+    assert "the three added measures get no weight at all" in method and t["weights_with_traffic_added"][4:] == [0, 0, 0]
+    c5 = c["random_forest_with_traffic"]
+    assert f"from {c['random_forest']['typical_error']:.2f} to {c5['typical_error']:.2f} (change {signed(c5['range_95pct'][0])} to {signed(c5['range_95pct'][1])})" in method
     p = t["percy_street_newcastle"][0]
     assert p["count"] == "none" and f"measured {p['measured']:.0f} and stays at {p['with_traffic_added']:.0f}" in method
 

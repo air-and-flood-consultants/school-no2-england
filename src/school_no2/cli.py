@@ -28,7 +28,10 @@ def _traffic(road):
     t = road["traffic"]
     if t["how"] == "none":
         return f"Traffic there: {t['meaning']}."
-    return f"Traffic there: about {t['vehicles_a_day']:,} vehicles a day on the {t['road']}, {t['meaning']}. Not part of the estimate."
+    return (
+        f"Traffic there: about {t['vehicles_a_day']:,} vehicles a day on the {t['road']}, {t['meaning']}. "
+        f"The count point is {t['count_point_metres_away']:,} m away. Not part of the estimate."
+    )
 
 
 def _short(road):
@@ -75,13 +78,13 @@ def main(argv=None) -> int:
         for m in r["highest"]:
             lo, hi = m["likely_range"]
             print(f"  {m['school'][:45]:<46}{m['no2']:>6}{f'{lo} to {hi}':>16}{m['from_main_roads_nearby']:>12}{m['pupils'] or '':>8}{_short(m['nearest_main_road']):>16}")
-        print("Vehicles a day are on the nearest main road within 1 km, both directions: m measured, e estimated, b borrowed from another stretch, - no count.")
+        print("Vehicles a day are on the nearest main road within 1 km, both directions: m measured, e estimated, b borrowed from elsewhere on that road, - no 2024 figure.")
     else:
         if a.cmd == "school":
             print(f"{r['school']}, {r['council']}, {r['postcode']} (URN {r['urn']})")
         _parts(r)
         if r.get("nearest_main_road"):
-            print(f"Nearest main road: {r['nearest_main_road']['kind']}, {r['nearest_main_road']['metres']} m from the point used.")
+            print(f"Nearest main road: {r['nearest_main_road']['kind']}{' (slip road)' if r['nearest_main_road']['slip_road'] else ''}, {r['nearest_main_road']['metres']} m from the point used.")
             print(_traffic(r["nearest_main_road"]))
         if "no2_by_metres_from_that_road" in r:
             print("By distance from the middle of that road: " + ", ".join(f"{k} m: {v}" for k, v in r["no2_by_metres_from_that_road"].items()) + ".")

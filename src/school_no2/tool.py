@@ -22,15 +22,16 @@ ROAD_NAMES = dict(zip(KINDS, ("motorway", "dual carriageway A road", "A road", "
 NOTE = (
     "Modelled annual mean for 2024 at one point per school, not a measurement. The model does not know how narrow a street is, and it "
     "does not see streets other than main roads at all. Any traffic count shown is for information and is not part of the estimate: "
-    "adding counts was tested and did not make it better. Beside a very busy street, above all a narrow one with buses, "
+    "adding counts was tested in several ways and did not make it better. Beside a very busy street, above all a narrow one with buses, "
     "the real figure can be up to twice as high. A diffusion tube at the school gate is the way to be sure."
 )
 COUNTS = {
-    "measured": "counted on this stretch of road in 2024",
-    "estimated": "estimated for this stretch by the Department for Transport, not counted in 2024",
-    "borrowed": "borrowed from another stretch of the same road, so it may be well off",
-    "none": "no count on this road number within 10 km",
+    "measured": "counted in 2024 on what the road map shows as the same stretch",
+    "estimated": "estimated for 2024 by the Department for Transport, not counted that year, on what the road map shows as the same stretch",
+    "borrowed": "borrowed from elsewhere on the same road, so it may be well off",
+    "none": "no 2024 figure on this road number within 10 km. The Department for Transport may hold an older one",
 }
+SLIP = "The nearest main road is a slip road. This figure is for the through road, not the slip road"
 
 
 DISTANCE = (
@@ -62,7 +63,9 @@ def roads_beside(points, reach: float = 1000.0) -> list:
             v = int(c.vehicles_2024)
             traffic = {"how": how, "vehicles_a_day": int(round(v, -2 if v >= 1000 else -1)), "road": c.road, "count_point": int(c.point),
                        "count_point_metres_away": int(round(np.hypot(c.e - e, c.n - n)))}
-        out.append({"kind": ROAD_NAMES[KINDS[roads.kind[line]]], "metres": int(round(d)), "traffic": {**traffic, "meaning": COUNTS[traffic["how"]]}})
+        slip = bool(counts["slip"][line])
+        meaning = COUNTS[traffic["how"]] + (f". {SLIP}" if slip and i >= 0 else "")
+        out.append({"kind": ROAD_NAMES[KINDS[roads.kind[line]]], "slip_road": slip, "metres": int(round(d)), "traffic": {**traffic, "meaning": meaning}})
     return out
 
 

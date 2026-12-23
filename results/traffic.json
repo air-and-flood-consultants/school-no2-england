@@ -11,37 +11,37 @@
       "with_traffic_added": {
         "typical_error": 4.9,
         "bias": -0.79,
-        "change": 0.023,
+        "change": 0.016,
         "range_95pct": [
-          -0.013,
-          0.047
+          0.0,
+          0.031
         ]
       },
       "traffic_instead_of_length": {
-        "typical_error": 6.03,
-        "bias": -2.4,
-        "change": 1.148,
+        "typical_error": 6.07,
+        "bias": -2.44,
+        "change": 1.19,
         "range_95pct": [
-          0.332,
-          1.586
+          0.365,
+          1.625
         ]
       },
       "root_of_traffic_instead_of_length": {
-        "typical_error": 5.22,
-        "bias": -1.17,
-        "change": 0.337,
+        "typical_error": 5.26,
+        "bias": -1.18,
+        "change": 0.382,
         "range_95pct": [
-          -0.082,
-          0.571
+          -0.016,
+          0.601
         ]
       },
       "chosen_inside_training_towns": {
         "typical_error": 4.88,
         "bias": -0.78,
-        "change": -0.001,
+        "change": 0.0,
         "range_95pct": [
-          -0.007,
-          0.005
+          0.0,
+          0.0
         ]
       },
       "random_forest": {
@@ -49,12 +49,12 @@
         "bias": -0.19
       },
       "random_forest_with_traffic": {
-        "typical_error": 4.7,
-        "bias": -0.21,
-        "change": 0.092,
+        "typical_error": 4.68,
+        "bias": -0.28,
+        "change": 0.074,
         "range_95pct": [
-          -0.096,
-          0.275
+          -0.103,
+          0.243
         ]
       }
     },
@@ -64,30 +64,30 @@
         "bias": -0.05
       },
       "with_traffic_added": {
-        "typical_error": 1.72,
-        "bias": -0.08,
-        "change": -0.012,
+        "typical_error": 1.73,
+        "bias": -0.06,
+        "change": -0.006,
         "range_95pct": [
-          -0.026,
+          -0.017,
           0.0
         ]
       },
       "traffic_instead_of_length": {
-        "typical_error": 1.76,
-        "bias": -0.31,
-        "change": 0.03,
+        "typical_error": 1.75,
+        "bias": -0.29,
+        "change": 0.017,
         "range_95pct": [
-          -0.326,
-          0.308
+          -0.334,
+          0.293
         ]
       },
       "root_of_traffic_instead_of_length": {
         "typical_error": 1.75,
-        "bias": -0.33,
-        "change": 0.02,
+        "bias": -0.32,
+        "change": 0.015,
         "range_95pct": [
-          -0.193,
-          0.21
+          -0.189,
+          0.2
         ]
       },
       "chosen_inside_training_towns": {
@@ -95,8 +95,8 @@
         "bias": -0.05,
         "change": 0.0,
         "range_95pct": [
-          -0.003,
-          0.005
+          0.0,
+          0.0
         ]
       },
       "random_forest": {
@@ -104,12 +104,12 @@
         "bias": 1.07
       },
       "random_forest_with_traffic": {
-        "typical_error": 2.29,
-        "bias": 1.02,
-        "change": 0.131,
+        "typical_error": 2.22,
+        "bias": 0.97,
+        "change": 0.065,
         "range_95pct": [
-          -0.069,
-          0.327
+          -0.143,
+          0.254
         ]
       }
     },
@@ -119,39 +119,39 @@
         "bias": -1.85
       },
       "with_traffic_added": {
-        "typical_error": 5.63,
-        "bias": -1.91,
-        "change": 0.037,
+        "typical_error": 5.62,
+        "bias": -1.88,
+        "change": 0.027,
         "range_95pct": [
-          -0.028,
-          0.117
+          0.0,
+          0.085
         ]
       },
       "traffic_instead_of_length": {
-        "typical_error": 5.72,
-        "bias": -3.56,
-        "change": 0.123,
+        "typical_error": 5.76,
+        "bias": -3.64,
+        "change": 0.163,
         "range_95pct": [
-          -0.885,
-          1.482
+          -0.828,
+          1.512
         ]
       },
       "root_of_traffic_instead_of_length": {
-        "typical_error": 5.37,
-        "bias": -2.27,
-        "change": -0.225,
+        "typical_error": 5.38,
+        "bias": -2.32,
+        "change": -0.212,
         "range_95pct": [
-          -0.819,
-          0.538
+          -0.82,
+          0.562
         ]
       },
       "chosen_inside_training_towns": {
-        "typical_error": 5.59,
-        "bias": -1.86,
-        "change": -0.003,
+        "typical_error": 5.6,
+        "bias": -1.85,
+        "change": 0.0,
         "range_95pct": [
-          -0.024,
-          0.01
+          0.0,
+          0.0
         ]
       },
       "random_forest": {
@@ -159,12 +159,12 @@
         "bias": -0.4
       },
       "random_forest_with_traffic": {
-        "typical_error": 5.45,
-        "bias": -0.19,
-        "change": -0.097,
+        "typical_error": 5.33,
+        "bias": -0.14,
+        "change": -0.214,
         "range_95pct": [
-          -0.629,
-          0.231
+          -0.619,
+          0.045
         ]
       }
     },
@@ -174,39 +174,39 @@
         "bias": -1.84
       },
       "with_traffic_added": {
-        "typical_error": 6.27,
-        "bias": -1.91,
-        "change": 0.035,
+        "typical_error": 6.26,
+        "bias": -1.88,
+        "change": 0.026,
         "range_95pct": [
-          -0.038,
-          0.107
+          0.0,
+          0.076
         ]
       },
       "traffic_instead_of_length": {
-        "typical_error": 6.47,
-        "bias": -4.6,
-        "change": 0.231,
+        "typical_error": 6.53,
+        "bias": -4.68,
+        "change": 0.288,
         "range_95pct": [
-          -1.006,
-          1.636
+          -0.935,
+          1.665
         ]
       },
       "root_of_traffic_instead_of_length": {
         "typical_error": 6.21,
-        "bias": -2.74,
-        "change": -0.025,
+        "bias": -2.79,
+        "change": -0.024,
         "range_95pct": [
-          -0.631,
-          0.529
+          -0.626,
+          0.552
         ]
       },
       "chosen_inside_training_towns": {
-        "typical_error": 6.23,
-        "bias": -1.85,
-        "change": -0.006,
+        "typical_error": 6.24,
+        "bias": -1.84,
+        "change": 0.0,
         "range_95pct": [
-          -0.034,
-          0.011
+          0.0,
+          0.0
         ]
       },
       "random_forest": {
@@ -214,12 +214,12 @@
         "bias": -1.57
       },
       "random_forest_with_traffic": {
-        "typical_error": 5.71,
-        "bias": -1.42,
-        "change": -0.234,
+        "typical_error": 5.57,
+        "bias": -1.37,
+        "change": -0.374,
         "range_95pct": [
-          -0.774,
-          0.278
+          -0.753,
+          0.031
         ]
       }
     },
@@ -230,37 +230,37 @@
       },
       "with_traffic_added": {
         "typical_error": 3.92,
-        "bias": -1.81,
-        "change": 0.004,
+        "bias": -1.8,
+        "change": 0.007,
         "range_95pct": [
-          -0.008,
-          0.058
+          0.0,
+          0.039
         ]
       },
       "traffic_instead_of_length": {
         "typical_error": 3.39,
-        "bias": -0.05,
-        "change": -0.526,
+        "bias": -0.18,
+        "change": -0.52,
         "range_95pct": [
-          -0.876,
-          0.47
+          -0.868,
+          0.467
         ]
       },
       "root_of_traffic_instead_of_length": {
-        "typical_error": 2.8,
-        "bias": -0.53,
-        "change": -1.112,
+        "typical_error": 2.85,
+        "bias": -0.58,
+        "change": -1.061,
         "range_95pct": [
-          -1.712,
-          0.432
+          -1.636,
+          0.427
         ]
       },
       "chosen_inside_training_towns": {
-        "typical_error": 3.91,
+        "typical_error": 3.92,
         "bias": -1.8,
-        "change": -0.0,
+        "change": 0.0,
         "range_95pct": [
-          -0.003,
+          0.0,
           0.0
         ]
       },
@@ -270,107 +270,111 @@
       },
       "random_forest_with_traffic": {
         "typical_error": 4.91,
-        "bias": 4.0,
-        "change": 0.326,
+        "bias": 4.03,
+        "change": 0.321,
         "range_95pct": [
-          -0.485,
-          0.559
+          -0.549,
+          0.542
         ]
       }
     }
   },
   "options_chosen_inside_training_towns": {
-    "this_model": 40,
-    "with_traffic_added": 31
+    "with_traffic_added": 59,
+    "this_model": 12
   },
   "weights_with_traffic_added": [
-    3.786,
+    3.84,
     0.0,
-    0.904,
-    0.479,
-    0.146,
+    0.921,
+    0.508,
+    0.0,
     0.0,
     0.0
   ],
-  "error_left_against_traffic_rank_correlation": -0.04,
+  "error_left_against_traffic_rank_correlation": -0.06,
   "average_miss_by_traffic_on_nearest_main_road": {
     "quietest": {
-      "monitors": 103,
+      "monitors": 102,
       "vehicles_a_day": [
         2005,
-        17355
+        17426
       ],
-      "this_model": -1.39,
-      "with_traffic_added": -1.6
+      "this_model": -1.82,
+      "with_traffic_added": -1.93
     },
     "middle": {
-      "monitors": 102,
+      "monitors": 103,
       "vehicles_a_day": [
-        17426,
-        33697
+        17721,
+        34290
       ],
-      "this_model": -0.27,
-      "with_traffic_added": -0.3
+      "this_model": 0.31,
+      "with_traffic_added": 0.29
     },
     "busiest": {
-      "monitors": 102,
+      "monitors": 101,
       "vehicles_a_day": [
-        33732,
+        34636,
         161487
       ],
-      "this_model": -0.67,
-      "with_traffic_added": -0.46
+      "this_model": -0.72,
+      "with_traffic_added": -0.63
     }
   },
   "typical_error_by_kind_of_count": {
     "measured": {
-      "monitors": 73,
-      "this_model": 4.33,
-      "with_traffic_added": 4.4
+      "monitors": 68,
+      "this_model": 4.38,
+      "with_traffic_added": 4.36
     },
     "estimated": {
-      "monitors": 215,
-      "this_model": 5.06,
-      "with_traffic_added": 5.08
+      "monitors": 222,
+      "this_model": 4.97,
+      "with_traffic_added": 4.97
     },
     "borrowed": {
-      "monitors": 18,
-      "this_model": 4.52,
-      "with_traffic_added": 4.45
+      "monitors": 16,
+      "this_model": 5.38,
+      "with_traffic_added": 5.69
     },
     "none": {
       "monitors": 1,
       "this_model": 11.95,
-      "with_traffic_added": 12.06
+      "with_traffic_added": 12.03
     }
   },
   "change_with_other_settings": {
     "both directions on each carriageway": {
-      "defra_roadside": 0.004,
-      "defra_background": -0.001
+      "defra_roadside": 0.0,
+      "defra_background": 0.0
     },
     "no scaling in clean places": {
-      "defra_roadside": 0.024,
-      "defra_background": -0.012
+      "defra_roadside": 0.016,
+      "defra_background": -0.006
     },
     "no borrowed counts": {
-      "defra_roadside": 0.023,
-      "defra_background": -0.013
+      "defra_roadside": -0.003,
+      "defra_background": -0.016
+    },
+    "counts matched by distance alone": {
+      "defra_roadside": 0.025,
+      "defra_background": -0.012
     },
     "towns 6 km apart": {
-      "defra_roadside": 0.015,
-      "defra_background": -0.007
+      "defra_roadside": 0.006,
+      "defra_background": -0.003
     },
     "towns 20 km apart": {
-      "defra_roadside": 0.051,
-      "defra_background": -0.006
+      "defra_roadside": 0.045,
+      "defra_background": 0.011
     }
   },
   "schools_by_kind_of_count": {
-    "measured": 3775,
-    "estimated": 10309,
-    "borrowed": 2497,
-    "none": 5946,
+    "measured": 3937,
+    "estimated": 10828,
+    "borrowed": 1854,
+    "none": 5908,
     "no main road within 1 km": 2138
   },
   "percy_street_newcastle": [
@@ -382,7 +386,7 @@
       "measured": 41.1,
       "this_model": 28.0,
       "with_traffic_added": 28.0,
-      "vehicles_a_day": 6422,
+      "vehicles_a_day": null,
       "count": "none"
     }
   ],
@@ -394,7 +398,7 @@
       "n": 397525,
       "measured": 55.0,
       "this_model": 25.9,
-      "with_traffic_added": 25.2,
+      "with_traffic_added": 25.4,
       "vehicles_a_day": 4605,
       "count": "estimated"
     },
@@ -405,7 +409,7 @@
       "n": 336626,
       "measured": 32.0,
       "this_model": 16.1,
-      "with_traffic_added": 16.0,
+      "with_traffic_added": 16.1,
       "vehicles_a_day": 50962,
       "count": "estimated"
     },
@@ -416,8 +420,8 @@
       "n": 385641,
       "measured": 25.0,
       "this_model": 13.1,
-      "with_traffic_added": 12.9,
-      "vehicles_a_day": 6422,
+      "with_traffic_added": 13.0,
+      "vehicles_a_day": null,
       "count": "none"
     },
     {
@@ -438,7 +442,7 @@
       "n": 398352,
       "measured": 50.0,
       "this_model": 27.3,
-      "with_traffic_added": 26.4,
+      "with_traffic_added": 26.7,
       "vehicles_a_day": 2906,
       "count": "estimated"
     },
@@ -482,7 +486,7 @@
       "n": 441307,
       "measured": 39.0,
       "this_model": 22.7,
-      "with_traffic_added": 22.6,
+      "with_traffic_added": 22.7,
       "vehicles_a_day": 13824,
       "count": "estimated"
     },
@@ -493,7 +497,7 @@
       "n": 398795,
       "measured": 39.0,
       "this_model": 22.8,
-      "with_traffic_added": 22.4,
+      "with_traffic_added": 22.5,
       "vehicles_a_day": 3363,
       "count": "estimated"
     },
@@ -515,7 +519,7 @@
       "n": 205705,
       "measured": 40.0,
       "this_model": 23.8,
-      "with_traffic_added": 23.9,
+      "with_traffic_added": 23.8,
       "vehicles_a_day": 68241,
       "count": "estimated"
     }

@@ -44,13 +44,15 @@ const num=v=>v.toLocaleString('en-GB');
 const road=r=>!r.length?{{'Nearest main road':'none within 1 km'}}:{{'Nearest main road':r[0]+' m away'+(r[5]?' (slip road)':''),'Vehicles a day':r[1]===3?'no 2024 figure on that road number within 10 km':num(r[2])+' on the '+r[3]+(r[5]?' through road':'')+', '+HOW[r[1]]+', count point '+num(r[4])+' m away'}};
 const say=q=>tip({{'School':q[3],'Council':DATA.councils[q[4]],'NO2, µg/m³':q[5],'Likely range':q[6]+' to '+q[7],'Of which from main roads nearby':q[8],...road(q[9])}});
 const dots=DATA.points.map(q=>L.circleMarker([q[1],q[0]],{{radius:2,stroke:false,fillColor:C[q[2]],fillOpacity:.9}}).bindTooltip(()=>say(q)).addTo(map));
+const open=q=>L.popup().setLatLng([q[1],q[0]]).setContent(say(q)).openOn(map);
+dots.forEach((d,i)=>d.on('click',()=>{{d.closeTooltip();open(DATA.points[i])}}));
 map.on('zoomend',()=>{{const z=map.getZoom(),r=z<8?2:z<11?3:z<13?5:8;dots.forEach(d=>d.setRadius(r))}});
 const box=document.getElementById('find'),said=document.getElementById('found');
 box.addEventListener('change',()=>{{const w=box.value.toLowerCase().split(/[\\s,]+/).filter(Boolean);if(!w.length)return;
 const hit=DATA.points.filter(q=>{{const t=(q[3]+' '+DATA.councils[q[4]]).toLowerCase();return w.every(v=>t.includes(v))}});
 if(!hit.length){{said.textContent='No school matches.';return}}
 const q=hit[hit.length-1];said.textContent=hit.length>1?hit.length+' match. Showing the one with the highest NO2. Add the council to narrow it down.':'';
-map.setView([q[1],q[0]],15);L.popup().setLatLng([q[1],q[0]]).setContent(say(q)).openOn(map)}});
+map.setView([q[1],q[0]],15);open(q)}});
 """
     town, spot = m["unseen_towns_2024"], m["unseen_spots_2024"]
     t = json.loads((ROOT / "results/traffic.json").read_text())["unseen_towns_2024"]["defra_roadside"]

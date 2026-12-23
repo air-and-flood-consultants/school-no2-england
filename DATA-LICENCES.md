@@ -12,7 +12,7 @@ see the note on council-run monitors.
 | [OS Open Roads](https://www.ordnancesurvey.co.uk/products/os-open-roads), October 2026 | Ordnance Survey | Open Government Licence v3.0 | distance to main roads |
 | [Get Information about Schools](https://get-information-schools.service.gov.uk/), 22 December 2026 | Department for Education | Open Government Licence v3.0 | schools, pupils and free meals. No names of staff are kept |
 | [Country outlines](https://geoportal.statistics.gov.uk/), December 2025 | Office for National Statistics | Open Government Licence v3.0 | keeping answers to England |
-| [Sentinel-5P NO2](https://registry.opendata.aws/sentinel5p/), 2023 and 2024 | European Union, Copernicus | [Copernicus Sentinel data terms](https://sentinel.esa.int/documents/247904/690755/Sentinel_Data_Legal_Notice) | a test that found no benefit |
+| [Sentinel-5P NO2](https://registry.opendata.aws/sentinel5p/), 2023 and 2024 | European Union, Copernicus | [Copernicus Sentinel data terms](https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice) | a test that found no benefit |
 
 **Council-run monitors.** UK-AIR says these readings belong to many custodians. We use them to test the model and to set the size of its
 range, and publish only the summary. `scripts/build_data.py` writes them to `not_published/` on your own computer.

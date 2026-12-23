@@ -1,0 +1,160 @@
+"""The three questions this tool answers, as plain functions that return plain dictionaries.
+
+``school``   what is the NO2 at this school, how sure are we, and how much of it comes from the roads beside it?
+``council``  which schools in this council area should be looked at first?
+``place``    what would it be at this spot, and how far back from the road should a new building go?
+"""
+
+from __future__ import annotations
+
+import numpy as np
+from pyproj import Transformer
+
+from . import tables
+from .roads import KINDS, nearest
+
+LIMITS = {
+    "who_guideline_10": "World Health Organization guideline (2021), annual mean 10 ug/m3",
+    "who_interim_20": "WHO interim target 3, 20 ug/m3",
+    "legal_40": "legal limit in England, 40 ug/m3",
+}
+ROAD_NAMES = dict(zip(KINDS, ("motorway", "dual carriageway A road", "A road", "B road")))
+NOTE = (
+    "Modelled annual mean for 2024 at one point per school, not a measurement. The model knows where main roads are but not how busy "
+    "or how narrow they are, and it does not see other streets at all. Beside a very busy street, above all a narrow one with buses, "
+    "the real figure can be up to twice as high. A diffusion tube at the school gate is the way to be sure."
+)
+
+
+DISTANCE = (
+    "Nearly all roadside monitors stand within 20 metres of the road, so how fast the figure falls further back is an assumption, not a "
+    "tested result. Do not set a building line on it."
+)
+
+
+class NotFound(ValueError):
+    """No school or place matches."""
+
+
+def _row(r) -> dict:
+    part = round(float(r.no2 - r.background), 1)
+    return {
+        "urn": int(r.urn),
+        "school": r["name"],
+        "phase": None if r.phase == "Not applicable" else r.phase,
+        "council": r.council,
+        "postcode": r.postcode if isinstance(r.postcode, str) else None,
+        "pupils": None if np.isnan(r.pupils) else int(r.pupils),
+        "no2": float(r.no2),
+        "likely_range": [float(r.low), float(r.high)],
+        "from_background": float(r.background),
+        "from_main_roads_nearby": part,
+        "chance_above": {k: round(float(r[k]), 2) for k in LIMITS},
+    }
+
+
+def school(query: str, council: str | None = None) -> dict:
+    """One school by its number (URN), postcode or name. Several matches come back as a short list to choose from."""
+    s = tables.schools()
+    q = " ".join(str(query).replace("\u2019", "'").split())
+    if len(q) < 3:
+        raise NotFound("Give a school's name, postcode or number (URN).")
+    if q.isdigit():
+        hit = s[s.urn == int(q)]
+    else:
+        pc = q.replace(" ", "").upper()
+        hit = s[s.postcode.fillna("").str.replace(" ", "") == pc]
+        if hit.empty:
+            names = s.name.str.replace("\u2019", "'")
+            hit = s[names.str.lower() == q.lower()]
+        if hit.empty:
+            hit = s[names.str.contains(q, case=False, regex=False)]
+    if council:
+        hit = hit[hit.council.str.lower() == council.strip().lower()]
+    if hit.empty:
+        raise NotFound(f"no school in the table matches {q}. It covers schools open in England in December 2026 that have a position in the register.")
+    if len(hit) > 1:
+        rows = [{"urn": int(r.urn), "school": r["name"], "council": r.council, "postcode": r.postcode, "no2": float(r.no2)} for _, r in hit.head(20).iterrows()]
+        return {"matches": len(hit), "choose_one": rows}
+    r = hit.iloc[0]
+    d, line, _ = nearest(tables.main_roads(), [[r.e, r.n]])
+    road = {"kind": ROAD_NAMES[KINDS[tables.main_roads().kind[line[0]]]], "metres": int(round(d[0]))} if line[0] >= 0 else None
+    return {**_row(r), "nearest_main_road": road, "limits": LIMITS, "note": NOTE}
+
+
+def _council(name: str) -> str:
+    names = tables.schools().council.unique()
+    for c in names:
+        if c.lower() == name.strip().lower():
+            return c
+    near = [c for c in names if name.strip().lower() in c.lower()]
+    raise NotFound(f"{name} is not a council area in the schools register." + (f" Did you mean {', '.join(sorted(near)[:5])}?" if near else ""))
+
+
+def council(name: str, top: int = 10) -> dict:
+    """A council area's schools, those with the highest NO2 first. ``top`` is how many to list, 1 to 200."""
+    if not 1 <= int(top) <= 200:
+        raise NotFound("top must be between 1 and 200")
+    s = tables.schools()
+    c = _council(name)
+    d = s[s.council == c].sort_values(["no2", "urn"], ascending=[False, True])
+    return {
+        "council": c,
+        "schools": len(d),
+        "pupils": int(d.pupils.sum()),
+        "mean_no2": round(float(d.no2.mean()), 1),
+        "estimated_above": {k: int((d.no2 > float(k.rsplit("_", 1)[1])).sum()) for k in LIMITS},
+        "highest": [_row(r) for _, r in d.head(int(top)).iterrows()],
+        "limits": LIMITS,
+        "note": NOTE,
+    }
+
+
+def _to_grid(x: float, y: float) -> tuple[float, float]:
+    """Accept easting and northing, or latitude and longitude."""
+    if 49 <= x <= 56 and -7 <= y <= 2.5:
+        return Transformer.from_crs(4326, 27700, always_xy=True).transform(y, x)
+    return float(x), float(y)
+
+
+def _estimate(points):
+    m = tables.model()
+    x, b = tables.inputs(points)
+    part = m.road_part(x)
+    b = m.corrected(b)
+    est = b + part
+    lo, hi = m.range(est, part)
+    return est, b, lo, hi, {k: m.chance_above(float(k.rsplit("_", 1)[1]), est, part) for k in LIMITS}
+
+
+def place(x: float, y: float) -> dict:
+    """NO2 at any spot in England, and how it falls with distance from the nearest main road.
+
+    ``x, y`` are easting and northing in metres, or latitude and longitude in degrees.
+    """
+    e, n = _to_grid(x, y)
+    if not tables.in_england([[e, n]])[0]:
+        raise NotFound(f"{x}, {y} is not in England. Give easting and northing in metres, or latitude then longitude.")
+    est, b, lo, hi, chance = _estimate([[e, n]])
+    if not np.isfinite(est[0]):
+        raise NotFound(f"Defra's background map has no value at {x}, {y}")
+    out = {
+        "easting": int(round(e)),
+        "northing": int(round(n)),
+        "no2": round(float(est[0]), 1),
+        "likely_range": [round(float(lo[0]), 1), round(float(hi[0]), 1)],
+        "from_background": round(float(b[0]), 1),
+        "from_main_roads_nearby": round(float(est[0] - b[0]), 1),
+        "chance_above": {k: round(float(v[0]), 2) for k, v in chance.items()},
+    }
+    d, line, foot = nearest(tables.main_roads(), [[e, n]], 300)
+    if line[0] >= 0 and d[0] > 0.5:
+        away = (np.array([e, n]) - foot[0]) / d[0]
+        steps = np.array([5, 10, 20, 30, 50, 75, 100])
+        v = _estimate(foot[0] + steps[:, None] * away)[0]
+        out["nearest_main_road"] = {"kind": ROAD_NAMES[KINDS[tables.main_roads().kind[line[0]]]], "metres": int(round(d[0]))}
+        out["no2_by_metres_from_that_road"] = {int(s): round(float(a), 1) for s, a in zip(steps, v)}
+    return {**out, "limits": LIMITS, "note": f"{NOTE.replace(' at one point per school', '')} {DISTANCE}"}
+
+
+__all__ = ["school", "council", "place", "NotFound", "LIMITS"]

@@ -1,0 +1,591 @@
+{
+  "monitors": {
+    "defra_2024": 372,
+    "council_2024": 77,
+    "towns": 71
+  },
+  "unseen_towns_2024": {
+    "defra_background_map": {
+      "defra_roadside": {
+        "typical_error": 11.11,
+        "bias": -11.07
+      },
+      "defra_background": {
+        "typical_error": 2.14,
+        "bias": -0.47
+      },
+      "council_all": {
+        "typical_error": 9.53,
+        "bias": -8.09
+      },
+      "council_roadside": {
+        "typical_error": 11.06,
+        "bias": -11.0
+      },
+      "council_background": {
+        "typical_error": 4.53,
+        "bias": 1.43
+      },
+      "clean_background_under_6": {
+        "typical_error": 2.08,
+        "bias": -1.99
+      },
+      "within_50m_of_a_b_road": {
+        "typical_error": 9.55,
+        "bias": -7.92
+      },
+      "within_150m_of_a_motorway": {
+        "typical_error": 8.59,
+        "bias": -8.59
+      }
+    },
+    "defra_background_and_roadside_maps": {
+      "defra_roadside": {
+        "typical_error": 6.69,
+        "bias": -5.85
+      },
+      "defra_background": {
+        "typical_error": 2.02,
+        "bias": -0.31
+      },
+      "council_all": {
+        "typical_error": 6.97,
+        "bias": -5.21
+      },
+      "council_roadside": {
+        "typical_error": 7.78,
+        "bias": -7.37
+      },
+      "council_background": {
+        "typical_error": 4.46,
+        "bias": 1.77
+      },
+      "clean_background_under_6": {
+        "typical_error": 1.9,
+        "bias": -0.81
+      },
+      "within_50m_of_a_b_road": {
+        "typical_error": 9.55,
+        "bias": -7.92
+      },
+      "within_150m_of_a_motorway": {
+        "typical_error": 6.73,
+        "bias": -6.73
+      }
+    },
+    "defra_maps_with_kriging": {
+      "defra_roadside": {
+        "typical_error": 4.7,
+        "bias": -1.24
+      },
+      "defra_background": {
+        "typical_error": 3.89,
+        "bias": 3.85
+      },
+      "council_all": {
+        "typical_error": 5.63,
+        "bias": -1.71
+      },
+      "council_roadside": {
+        "typical_error": 5.71,
+        "bias": -3.79
+      },
+      "council_background": {
+        "typical_error": 5.75,
+        "bias": 4.94
+      },
+      "clean_background_under_6": {
+        "typical_error": 4.46,
+        "bias": 3.13
+      },
+      "within_50m_of_a_b_road": {
+        "typical_error": 8.39,
+        "bias": -4.46
+      },
+      "within_150m_of_a_motorway": {
+        "typical_error": 4.61,
+        "bias": -2.91
+      }
+    },
+    "random_forest": {
+      "defra_roadside": {
+        "typical_error": 4.63,
+        "bias": -0.25
+      },
+      "defra_background": {
+        "typical_error": 2.17,
+        "bias": 1.06
+      },
+      "council_all": {
+        "typical_error": 5.5,
+        "bias": -0.4
+      },
+      "council_roadside": {
+        "typical_error": 5.88,
+        "bias": -1.57
+      },
+      "council_background": {
+        "typical_error": 4.59,
+        "bias": 3.59
+      },
+      "clean_background_under_6": {
+        "typical_error": 1.28,
+        "bias": -0.12
+      },
+      "within_50m_of_a_b_road": {
+        "typical_error": 6.51,
+        "bias": -0.52
+      },
+      "within_150m_of_a_motorway": {
+        "typical_error": 2.0,
+        "bias": -1.9
+      }
+    },
+    "random_forest_with_satellite": {
+      "defra_roadside": {
+        "typical_error": 4.66,
+        "bias": -0.22
+      },
+      "defra_background": {
+        "typical_error": 2.27,
+        "bias": 1.17
+      },
+      "council_all": {
+        "typical_error": 5.52,
+        "bias": -0.15
+      },
+      "council_roadside": {
+        "typical_error": 5.73,
+        "bias": -1.42
+      },
+      "council_background": {
+        "typical_error": 5.18,
+        "bias": 4.13
+      },
+      "clean_background_under_6": {
+        "typical_error": 1.37,
+        "bias": -0.07
+      },
+      "within_50m_of_a_b_road": {
+        "typical_error": 6.93,
+        "bias": -0.08
+      },
+      "within_150m_of_a_motorway": {
+        "typical_error": 1.57,
+        "bias": -1.57
+      }
+    },
+    "this_model": {
+      "defra_roadside": {
+        "typical_error": 4.88,
+        "bias": -0.78
+      },
+      "defra_background": {
+        "typical_error": 1.73,
+        "bias": -0.05
+      },
+      "council_all": {
+        "typical_error": 5.6,
+        "bias": -1.85
+      },
+      "council_roadside": {
+        "typical_error": 6.24,
+        "bias": -1.84
+      },
+      "council_background": {
+        "typical_error": 3.92,
+        "bias": -1.8
+      },
+      "clean_background_under_6": {
+        "typical_error": 1.6,
+        "bias": -0.07
+      },
+      "within_50m_of_a_b_road": {
+        "typical_error": 5.58,
+        "bias": -1.41
+      },
+      "within_150m_of_a_motorway": {
+        "typical_error": 1.96,
+        "bias": -0.52
+      }
+    },
+    "this_model_with_satellite": {
+      "defra_roadside": {
+        "typical_error": 4.86,
+        "bias": -0.79
+      },
+      "defra_background": {
+        "typical_error": 1.98,
+        "bias": 1.17
+      },
+      "council_all": {
+        "typical_error": 5.22,
+        "bias": -0.99
+      },
+      "council_roadside": {
+        "typical_error": 5.92,
+        "bias": -1.37
+      },
+      "council_background": {
+        "typical_error": 3.37,
+        "bias": 0.32
+      },
+      "clean_background_under_6": {
+        "typical_error": 1.84,
+        "bias": 1.01
+      },
+      "within_50m_of_a_b_road": {
+        "typical_error": 5.92,
+        "bias": -0.91
+      },
+      "within_150m_of_a_motorway": {
+        "typical_error": 1.11,
+        "bias": -0.46
+      }
+    }
+  },
+  "unseen_spots_2024": {
+    "defra_background_map": {
+      "defra_roadside": {
+        "typical_error": 11.11,
+        "bias": -11.07
+      },
+      "defra_background": {
+        "typical_error": 2.14,
+        "bias": -0.47
+      },
+      "council_all": {
+        "typical_error": 9.53,
+        "bias": -8.09
+      },
+      "council_roadside": {
+        "typical_error": 11.06,
+        "bias": -11.0
+      },
+      "council_background": {
+        "typical_error": 4.53,
+        "bias": 1.43
+      },
+      "london_roadside": {
+        "typical_error": 9.59,
+        "bias": -9.02
+      },
+      "london_background": {
+        "typical_error": 5.02,
+        "bias": 2.54
+      },
+      "inner_london_background": {
+        "typical_error": 6.97,
+        "bias": 6.97
+      }
+    },
+    "defra_background_and_roadside_maps": {
+      "defra_roadside": {
+        "typical_error": 6.69,
+        "bias": -5.85
+      },
+      "defra_background": {
+        "typical_error": 2.02,
+        "bias": -0.31
+      },
+      "council_all": {
+        "typical_error": 6.97,
+        "bias": -5.21
+      },
+      "council_roadside": {
+        "typical_error": 7.78,
+        "bias": -7.37
+      },
+      "council_background": {
+        "typical_error": 4.46,
+        "bias": 1.77
+      },
+      "london_roadside": {
+        "typical_error": 6.48,
+        "bias": -5.64
+      },
+      "london_background": {
+        "typical_error": 4.88,
+        "bias": 2.93
+      },
+      "inner_london_background": {
+        "typical_error": 7.01,
+        "bias": 7.01
+      }
+    },
+    "defra_maps_with_kriging": {
+      "defra_roadside": {
+        "typical_error": 4.69,
+        "bias": -0.76
+      },
+      "defra_background": {
+        "typical_error": 4.08,
+        "bias": 3.97
+      },
+      "council_all": {
+        "typical_error": 5.67,
+        "bias": -1.65
+      },
+      "council_roadside": {
+        "typical_error": 5.76,
+        "bias": -3.67
+      },
+      "council_background": {
+        "typical_error": 5.63,
+        "bias": 4.75
+      },
+      "london_roadside": {
+        "typical_error": 4.76,
+        "bias": -3.19
+      },
+      "london_background": {
+        "typical_error": 6.28,
+        "bias": 5.42
+      },
+      "inner_london_background": {
+        "typical_error": 9.41,
+        "bias": 9.41
+      }
+    },
+    "random_forest": {
+      "defra_roadside": {
+        "typical_error": 4.55,
+        "bias": -0.14
+      },
+      "defra_background": {
+        "typical_error": 2.16,
+        "bias": 0.9
+      },
+      "council_all": {
+        "typical_error": 5.16,
+        "bias": -0.94
+      },
+      "council_roadside": {
+        "typical_error": 5.76,
+        "bias": -1.86
+      },
+      "council_background": {
+        "typical_error": 3.41,
+        "bias": 2.27
+      },
+      "london_roadside": {
+        "typical_error": 4.4,
+        "bias": 1.31
+      },
+      "london_background": {
+        "typical_error": 4.16,
+        "bias": 3.8
+      },
+      "inner_london_background": {
+        "typical_error": 8.51,
+        "bias": 8.51
+      }
+    },
+    "this_model": {
+      "defra_roadside": {
+        "typical_error": 4.95,
+        "bias": -0.56
+      },
+      "defra_background": {
+        "typical_error": 1.75,
+        "bias": 0.02
+      },
+      "council_all": {
+        "typical_error": 5.44,
+        "bias": -1.72
+      },
+      "council_roadside": {
+        "typical_error": 6.26,
+        "bias": -1.81
+      },
+      "council_background": {
+        "typical_error": 3.17,
+        "bias": -1.33
+      },
+      "london_roadside": {
+        "typical_error": 4.03,
+        "bias": -1.68
+      },
+      "london_background": {
+        "typical_error": 2.74,
+        "bias": -0.94
+      },
+      "inner_london_background": {
+        "typical_error": 1.57,
+        "bias": 1.57
+      }
+    }
+  },
+  "shave_of_background_above_15": 0.88,
+  "monitors_beside": {
+    "clean_background_under_6": 12,
+    "within_50m_of_a_b_road": 8,
+    "within_150m_of_a_motorway": 5
+  },
+  "trim_starting_at": {
+    "10": {
+      "defra_roadside": 5.01,
+      "defra_background": 1.83,
+      "council_all": 5.19,
+      "schools_above_10": 0.472
+    },
+    "12": {
+      "defra_roadside": 5.04,
+      "defra_background": 1.75,
+      "council_all": 5.4,
+      "schools_above_10": 0.471
+    },
+    "15": {
+      "defra_roadside": 4.88,
+      "defra_background": 1.73,
+      "council_all": 5.6,
+      "schools_above_10": 0.46
+    },
+    "18": {
+      "defra_roadside": 4.67,
+      "defra_background": 1.86,
+      "council_all": 5.31,
+      "schools_above_10": 0.446
+    }
+  },
+  "schools_estimated_above_20_by_trim": {
+    "none": {
+      "shave": 0.0,
+      "london": 1015,
+      "rest_of_england": 113
+    },
+    "this_model": {
+      "shave": 0.88,
+      "london": 285,
+      "rest_of_england": 159
+    },
+    "everything_above_15": {
+      "shave": 1.0,
+      "london": 236,
+      "rest_of_england": 176
+    }
+  },
+  "how_sure": {
+    "defra_roadside": {
+      "in_80pct_range": 0.805,
+      "median_width": 16.6
+    },
+    "defra_background": {
+      "in_80pct_range": 0.938,
+      "median_width": 6.9
+    },
+    "council_all": {
+      "in_80pct_range": 0.779,
+      "median_width": 16.5
+    },
+    "council_roadside": {
+      "in_80pct_range": 0.754,
+      "median_width": 16.5
+    },
+    "council_background": {
+      "in_80pct_range": 0.833,
+      "median_width": 7.0
+    },
+    "roadside_reading_over_estimate": {
+      "at_least_40pct_higher": 0.118,
+      "highest_ratio": 2.12
+    },
+    "roadside_monitors_within_20m_of_a_main_road": 0.934,
+    "chance_above_20": [
+      {
+        "said": 0.05,
+        "happened": 0.12,
+        "monitors": 74
+      },
+      {
+        "said": 0.31,
+        "happened": 0.38,
+        "monitors": 16
+      },
+      {
+        "said": 0.49,
+        "happened": 0.47,
+        "monitors": 38
+      },
+      {
+        "said": 0.73,
+        "happened": 0.65,
+        "monitors": 91
+      },
+      {
+        "said": 0.88,
+        "happened": 0.91,
+        "monitors": 230
+      }
+    ]
+  },
+  "schools": {
+    "england": {
+      "schools": 24665,
+      "pupils": 8816860,
+      "mean_no2": 10.2,
+      "estimated_above": {
+        "who_guideline_10": 11337,
+        "who_interim_20": 444,
+        "legal_40": 0
+      }
+    },
+    "london": {
+      "schools": 3095,
+      "pupils": 1397573,
+      "mean_no2": 16.6,
+      "estimated_above": {
+        "who_guideline_10": 3079,
+        "who_interim_20": 285,
+        "legal_40": 0
+      }
+    },
+    "rest_of_england": {
+      "schools": 21570,
+      "pupils": 7419287,
+      "mean_no2": 9.3,
+      "estimated_above": {
+        "who_guideline_10": 8258,
+        "who_interim_20": 159,
+        "legal_40": 0
+      }
+    }
+  },
+  "free_meals": [
+    {
+      "fifth": 1,
+      "free_meals_pct": 6.3,
+      "mean_no2": 8.8,
+      "mean_no2_outside_london": 8.2,
+      "chance_above_20": 0.045
+    },
+    {
+      "fifth": 2,
+      "free_meals_pct": 14.2,
+      "mean_no2": 8.7,
+      "mean_no2_outside_london": 8.1,
+      "chance_above_20": 0.039
+    },
+    {
+      "fifth": 3,
+      "free_meals_pct": 22.0,
+      "mean_no2": 9.3,
+      "mean_no2_outside_london": 8.6,
+      "chance_above_20": 0.047
+    },
+    {
+      "fifth": 4,
+      "free_meals_pct": 32.8,
+      "mean_no2": 10.8,
+      "mean_no2_outside_london": 9.8,
+      "chance_above_20": 0.071
+    },
+    {
+      "fifth": 5,
+      "free_meals_pct": 52.4,
+      "mean_no2": 12.2,
+      "mean_no2_outside_london": 11.2,
+      "chance_above_20": 0.098
+    }
+  ]
+}

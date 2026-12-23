@@ -1,0 +1,747 @@
+site,name,type,area,network,method,year,no2,e,n,setting
+BAR3,Barnsley Gawber,Urban Background,Barnsley,Defra,analyser,2023,12.0,432524.0,407478.0,background
+BAR3,Barnsley Gawber,Urban Background,Barnsley,Defra,analyser,2024,11.0,432524.0,407478.0,background
+BBRD,Birkenhead Borough Road,Urban Traffic,Wirral,Defra,analyser,2023,18.0,331931.0,388466.0,roadside
+BBRD,Birkenhead Borough Road,Urban Traffic,Wirral,Defra,analyser,2024,17.0,331931.0,388466.0,roadside
+BDMA,Bradford Mayo Avenue,Urban Traffic,Bradford,Defra,analyser,2023,32.0,415931.0,430572.0,roadside
+BDMA,Bradford Mayo Avenue,Urban Traffic,Bradford,Defra,analyser,2024,29.0,415931.0,430572.0,roadside
+BDMP,Borehamwood Meadow Park,Urban Background,Hertsmere,Defra,analyser,2023,12.0,519753.0,197367.0,background
+BDMP,Borehamwood Meadow Park,Urban Background,Hertsmere,Defra,analyser,2024,11.0,519753.0,197367.0,background
+BEX,London Bexley,Suburban Background,Bexley,Defra,analyser,2023,17.0,551859.0,176381.0,background
+BEX,London Bexley,Suburban Background,Bexley,Defra,analyser,2024,15.0,551859.0,176381.0,background
+BHA4,Bath A4 Roadside,Urban Traffic,Bath and North East Somerset,Defra,analyser,2024,20.0,375394.0,165825.0,roadside
+BIL,Billingham,Urban Industrial,Stockton-on-Tees,Defra,analyser,2023,12.0,446928.0,523597.0,background
+BIRR,Birmingham A4540 Roadside,Urban Traffic,Birmingham,Defra,analyser,2023,30.0,408589.0,286476.0,roadside
+BIRR,Birmingham A4540 Roadside,Urban Traffic,Birmingham,Defra,analyser,2024,29.0,408589.0,286476.0,roadside
+BLAR,Blackburn Accrington Road,Urban Traffic,Blackburn with Darwen,Defra,analyser,2023,16.0,370245.0,428027.0,roadside
+BLAR,Blackburn Accrington Road,Urban Traffic,Blackburn with Darwen,Defra,analyser,2024,17.0,370245.0,428027.0,roadside
+BLC2,Blackpool Marton,Urban Background,Blackpool,Defra,analyser,2023,8.0,333768.0,434759.0,background
+BLC2,Blackpool Marton,Urban Background,Blackpool,Defra,analyser,2024,8.0,333768.0,434759.0,background
+BMLD,Birmingham Ladywood,Urban Background,Birmingham,Defra,analyser,2023,15.0,405650.0,287050.0,background
+BMLD,Birmingham Ladywood,Urban Background,Birmingham,Defra,analyser,2024,14.0,405650.0,287050.0,background
+BOLD,Oldbury Birmingham Road,Urban Traffic,Sandwell,Defra,analyser,2023,26.0,399860.0,289393.0,roadside
+BOLD,Oldbury Birmingham Road,Urban Traffic,Sandwell,Defra,analyser,2024,24.0,399860.0,289393.0,roadside
+BORN,Bournemouth,Urban Background,Bournemouth Christchurch and Poole,Defra,analyser,2023,8.0,412322.0,93343.0,background
+BORN,Bournemouth,Urban Background,Bournemouth Christchurch and Poole,Defra,analyser,2024,8.0,412322.0,93343.0,background
+BOTR,Burton-on-Trent Horninglow,Urban Background,East Staffordshire,Defra,analyser,2023,15.0,424646.0,324897.0,background
+BOTR,Burton-on-Trent Horninglow,Urban Background,East Staffordshire,Defra,analyser,2024,15.0,424646.0,324897.0,background
+BR11,Bristol Temple Way,Urban Traffic,Bristol City of,Defra,analyser,2023,26.0,359523.0,173383.0,roadside
+BR11,Bristol Temple Way,Urban Traffic,Bristol City of,Defra,analyser,2024,24.0,359523.0,173383.0,roadside
+BRS8,Bristol St Pauls,Urban Background,Bristol City of,Defra,analyser,2023,17.0,359492.0,173925.0,background
+BRS8,Bristol St Pauls,Urban Background,Bristol City of,Defra,analyser,2024,16.0,359492.0,173925.0,background
+BRT3,Brighton Preston Park,Urban Background,Brighton and Hove,Defra,analyser,2023,11.0,530524.0,106225.0,background
+BRT3,Brighton Preston Park,Urban Background,Brighton and Hove,Defra,analyser,2024,10.0,530524.0,106225.0,background
+BURW,Bury Whitefield Roadside,Urban Traffic,Bury,Defra,analyser,2023,20.0,380637.0,406974.0,roadside
+BURW,Bury Whitefield Roadside,Urban Traffic,Bury,Defra,analyser,2024,19.0,380637.0,406974.0,roadside
+CA1,Camden Kerbside,Urban Traffic,Camden,Defra,analyser,2023,33.0,526633.0,184390.0,roadside
+CA1,Camden Kerbside,Urban Traffic,Camden,Defra,analyser,2024,30.0,526633.0,184390.0,roadside
+CAM,Cambridge Roadside,Urban Traffic,Cambridge,Defra,analyser,2023,20.0,545279.0,258142.0,roadside
+CAM,Cambridge Roadside,Urban Traffic,Cambridge,Defra,analyser,2024,20.0,545279.0,258142.0,roadside
+CANK,Cannock A5190 Roadside,Urban Traffic,Cannock Chase,Defra,analyser,2023,15.0,401394.0,309957.0,roadside
+CANK,Cannock A5190 Roadside,Urban Traffic,Cannock Chase,Defra,analyser,2024,14.0,401394.0,309957.0,roadside
+CANT,Canterbury,Urban Background,Canterbury,Defra,analyser,2023,10.0,616187.0,157319.0,background
+CANT,Canterbury,Urban Background,Canterbury,Defra,analyser,2024,8.0,616187.0,157319.0,background
+CARM,Carlisle Morton A595,Urban Traffic,Cumberland,Defra,analyser,2023,9.0,338195.0,554990.0,roadside
+CARM,Carlisle Morton A595,Urban Traffic,Cumberland,Defra,analyser,2024,9.0,338195.0,554990.0,roadside
+CHAT,Chatham Roadside,Urban Traffic,Medway,Defra,analyser,2023,17.0,577437.0,166993.0,roadside
+CHAT,Chatham Roadside,Urban Traffic,Medway,Defra,analyser,2024,15.0,577437.0,166993.0,roadside
+CHBO,Chilbolton Observatory,Rural Background,Test Valley,Defra,analyser,2024,5.0,439390.0,139078.0,background
+CHBR,Christchurch Barrack Road,Urban Traffic,Bournemouth Christchurch and Poole,Defra,analyser,2023,13.0,415559.0,92894.0,roadside
+CHBR,Christchurch Barrack Road,Urban Traffic,Bournemouth Christchurch and Poole,Defra,analyser,2024,12.0,415559.0,92894.0,roadside
+CHLG,Chesterfield Loundsley Green,Urban Background,Chesterfield,Defra,analyser,2023,8.0,436470.0,372039.0,background
+CHLG,Chesterfield Loundsley Green,Urban Background,Chesterfield,Defra,analyser,2024,8.0,436470.0,372039.0,background
+CHS7,Chesterfield Roadside,Urban Traffic,Chesterfield,Defra,analyser,2023,14.0,436349.0,370661.0,roadside
+CHS7,Chesterfield Roadside,Urban Traffic,Chesterfield,Defra,analyser,2024,14.0,436349.0,370661.0,roadside
+CLL2,London Bloomsbury,Urban Background,Camden,Defra,analyser,2023,24.0,530119.0,182039.0,background
+CLL2,London Bloomsbury,Urban Background,Camden,Defra,analyser,2024,23.0,530119.0,182039.0,background
+COAL,Coventry Allesley,Urban Background,Coventry,Defra,analyser,2023,13.0,430013.0,279383.0,background
+COAL,Coventry Allesley,Urban Background,Coventry,Defra,analyser,2024,12.0,430013.0,279383.0,background
+COBR,Coventry Binley Road,Urban Traffic,Coventry,Defra,analyser,2023,22.0,434785.0,278978.0,roadside
+COBR,Coventry Binley Road,Urban Traffic,Coventry,Defra,analyser,2024,21.0,434785.0,278978.0,roadside
+COPP,Crewe Coppenhall,Urban Background,Cheshire East,Defra,analyser,2023,11.0,369744.0,357736.0,background
+COPP,Crewe Coppenhall,Urban Background,Cheshire East,Defra,analyser,2024,10.0,369744.0,357736.0,background
+CW,Shaw Crompton Way,Urban Traffic,Oldham,Defra,analyser,2023,21.0,393884.0,409185.0,roadside
+CW,Shaw Crompton Way,Urban Traffic,Oldham,Defra,analyser,2024,20.0,393884.0,409185.0,roadside
+DCST,Doncaster A630 Cleveland Street,Urban Traffic,Doncaster,Defra,analyser,2023,23.0,457248.0,402758.0,roadside
+DCST,Doncaster A630 Cleveland Street,Urban Traffic,Doncaster,Defra,analyser,2024,24.0,457248.0,402758.0,roadside
+DESA,Derby St Alkmunds Way,Urban Traffic,Derby,Defra,analyser,2024,25.0,435763.0,336306.0,roadside
+DYAG,Dewsbury Ashworth Grange,Urban Background,Kirklees,Defra,analyser,2023,16.0,424060.0,421912.0,background
+DYAG,Dewsbury Ashworth Grange,Urban Background,Kirklees,Defra,analyser,2024,15.0,424060.0,421912.0,background
+EAGL,Stockton-on-Tees Eaglescliffe,Urban Traffic,Stockton-on-Tees,Defra,analyser,2023,10.0,441623.0,513674.0,roadside
+EAGL,Stockton-on-Tees Eaglescliffe,Urban Traffic,Stockton-on-Tees,Defra,analyser,2024,10.0,441623.0,513674.0,roadside
+ECCL,Salford Eccles,Urban Background,Salford,Defra,analyser,2023,20.0,377925.0,398729.0,background
+ECCL,Salford Eccles,Urban Background,Salford,Defra,analyser,2024,18.0,377925.0,398729.0,background
+EX,Exeter Roadside,Urban Traffic,Exeter,Defra,analyser,2023,16.0,291929.0,92838.0,roadside
+GLAZ,Glazebury,Rural Background,Salford,Defra,analyser,2023,12.0,368755.0,396030.0,background
+GLAZ,Glazebury,Rural Background,Salford,Defra,analyser,2024,11.0,368755.0,396030.0,background
+HG1,Haringey Roadside,Urban Traffic,Haringey,Defra,analyser,2023,27.0,533894.0,190707.0,roadside
+HG1,Haringey Roadside,Urban Traffic,Haringey,Defra,analyser,2024,25.0,533894.0,190707.0,roadside
+HG4,London Haringey Priory Park South,Urban Background,Haringey,Defra,analyser,2023,16.0,529987.0,188917.0,background
+HG4,London Haringey Priory Park South,Urban Background,Haringey,Defra,analyser,2024,14.0,529987.0,188917.0,background
+HIL,London Hillingdon,Urban Background,Hillingdon,Defra,analyser,2023,25.0,506941.0,178610.0,background
+HIL,London Hillingdon,Urban Background,Hillingdon,Defra,analyser,2024,23.0,506941.0,178610.0,background
+HM,High Muffles,Rural Background,North Yorkshire,Defra,analyser,2023,3.0,477552.0,493869.0,background
+HM,High Muffles,Rural Background,North Yorkshire,Defra,analyser,2024,3.0,477552.0,493869.0,background
+HOPE,Stanford-le-Hope Roadside,Urban Traffic,Thurrock,Defra,analyser,2023,19.0,569358.0,182737.0,roadside
+HORE,Horley,Suburban Industrial,Reigate and Banstead,Defra,analyser,2023,16.0,528206.0,142331.0,background
+HORE,Horley,Suburban Industrial,Reigate and Banstead,Defra,analyser,2024,14.0,528206.0,142331.0,background
+HORS,London Westminster,Urban Background,Westminster,Defra,analyser,2023,22.0,529778.0,178957.0,background
+HORS,London Westminster,Urban Background,Westminster,Defra,analyser,2024,20.0,529778.0,178957.0,background
+HRL,London Harlington,Urban Industrial,Hillingdon,Defra,analyser,2023,22.0,508295.0,177800.0,background
+HRL,London Harlington,Urban Industrial,Hillingdon,Defra,analyser,2024,19.0,508295.0,177800.0,background
+HSAW,Hartlepool St Abbs Walk,Urban Background,Hartlepool,Defra,analyser,2023,9.0,451429.0,532312.0,background
+HSAW,Hartlepool St Abbs Walk,Urban Background,Hartlepool,Defra,analyser,2024,9.0,451429.0,532312.0,background
+HUL2,Hull Freetown,Urban Background,Kingston upon Hull City of,Defra,analyser,2023,17.0,509482.0,429322.0,background
+HUL2,Hull Freetown,Urban Background,Kingston upon Hull City of,Defra,analyser,2024,17.0,509482.0,429322.0,background
+HULR,Hull Holderness Road,Urban Traffic,Kingston upon Hull City of,Defra,analyser,2024,20.0,511798.0,430516.0,roadside
+IMGM,Immingham Woodlands Avenue,Urban Background,North East Lincolnshire,Defra,analyser,2023,10.0,518277.0,415116.0,background
+IMGM,Immingham Woodlands Avenue,Urban Background,North East Lincolnshire,Defra,analyser,2024,10.0,518277.0,415116.0,background
+KC1,London N. Kensington,Urban Background,Kensington and Chelsea,Defra,analyser,2023,18.0,524045.0,181749.0,background
+KC1,London N. Kensington,Urban Background,Kensington and Chelsea,Defra,analyser,2024,15.0,524045.0,181749.0,background
+LB,Ladybower,Rural Background,High Peak,Defra,analyser,2023,4.0,416585.0,389645.0,background
+LEAM,Leamington Spa,Urban Background,Warwick,Defra,analyser,2023,14.0,431943.0,265733.0,background
+LEAM,Leamington Spa,Urban Background,Warwick,Defra,analyser,2024,13.0,431943.0,265733.0,background
+LEAR,Leamington Spa Rugby Road,Urban Traffic,Warwick,Defra,analyser,2023,13.0,431271.0,266404.0,roadside
+LEAR,Leamington Spa Rugby Road,Urban Traffic,Warwick,Defra,analyser,2024,11.0,431271.0,266404.0,roadside
+LECU,Leicester University,Urban Background,Leicester,Defra,analyser,2023,18.0,459186.0,302817.0,background
+LECU,Leicester University,Urban Background,Leicester,Defra,analyser,2024,17.0,459186.0,302817.0,background
+LED6,Leeds Headingley Kerbside,Urban Traffic,Leeds,Defra,analyser,2023,21.0,427987.0,436049.0,roadside
+LED6,Leeds Headingley Kerbside,Urban Traffic,Leeds,Defra,analyser,2024,20.0,427987.0,436049.0,roadside
+LEED,Leeds Centre,Urban Background,Leeds,Defra,analyser,2023,19.0,429967.0,434260.0,background
+LEED,Leeds Centre,Urban Background,Leeds,Defra,analyser,2024,19.0,429967.0,434260.0,background
+LEIR,Leicester A594 Roadside,Urban Traffic,Leicester,Defra,analyser,2023,28.0,459358.0,304915.0,roadside
+LEIR,Leicester A594 Roadside,Urban Traffic,Leicester,Defra,analyser,2024,26.0,459358.0,304915.0,roadside
+LEOM,Leominster,Suburban Background,Herefordshire County of,Defra,analyser,2023,6.0,349761.0,258410.0,background
+LEOM,Leominster,Suburban Background,Herefordshire County of,Defra,analyser,2024,6.0,349761.0,258410.0,background
+LH,Lullington Heath,Rural Background,Wealden,Defra,analyser,2023,5.0,553829.0,101616.0,background
+LH,Lullington Heath,Rural Background,Wealden,Defra,analyser,2024,5.0,553829.0,101616.0,background
+LIN3,Lincoln Canwick Road,Urban Traffic,Lincoln,Defra,analyser,2023,18.0,497963.0,370378.0,roadside
+LIN3,Lincoln Canwick Road,Urban Traffic,Lincoln,Defra,analyser,2024,18.0,497963.0,370378.0,roadside
+LUTR,Luton A505 Roadside,Urban Traffic,Luton,Defra,analyser,2023,28.0,505927.0,222644.0,roadside
+LUTR,Luton A505 Roadside,Urban Traffic,Luton,Defra,analyser,2024,25.0,505927.0,222644.0,roadside
+LVP,Liverpool Speke,Urban Industrial,Liverpool,Defra,analyser,2023,14.0,343887.0,383603.0,background
+LVP,Liverpool Speke,Urban Industrial,Liverpool,Defra,analyser,2024,13.0,343887.0,383603.0,background
+MACK,Charlton Mackrell,Rural Background,Somerset,Defra,analyser,2023,4.0,352196.0,128768.0,background
+MACK,Charlton Mackrell,Rural Background,Somerset,Defra,analyser,2024,4.0,352196.0,128768.0,background
+MAHG,Manchester Sharston,Suburban Industrial,Manchester,Defra,analyser,2023,15.0,384201.0,386122.0,background
+MAHG,Manchester Sharston,Suburban Industrial,Manchester,Defra,analyser,2024,14.0,384201.0,386122.0,background
+MAN3,Manchester Piccadilly,Urban Background,Manchester,Defra,analyser,2023,27.0,384311.0,398337.0,background
+MAN3,Manchester Piccadilly,Urban Background,Manchester,Defra,analyser,2024,27.0,384311.0,398337.0,background
+MID,Middlesbrough,Urban Background,Middlesbrough,Defra,analyser,2023,13.0,450471.0,519621.0,background
+MID,Middlesbrough,Urban Background,Middlesbrough,Defra,analyser,2024,12.0,450471.0,519621.0,background
+MY1,London Marylebone Road,Urban Traffic,Westminster,Defra,analyser,2023,42.0,528126.0,182015.0,roadside
+MY1,London Marylebone Road,Urban Traffic,Westminster,Defra,analyser,2024,36.0,528126.0,182015.0,roadside
+NCA3,Newcastle Cradlewell Roadside,Urban Traffic,Newcastle upon Tyne,Defra,analyser,2023,32.0,425992.0,565831.0,roadside
+NCA3,Newcastle Cradlewell Roadside,Urban Traffic,Newcastle upon Tyne,Defra,analyser,2024,27.0,425992.0,565831.0,roadside
+NEWC,Newcastle Centre,Urban Background,Newcastle upon Tyne,Defra,analyser,2023,19.0,425026.0,564918.0,background
+NEWC,Newcastle Centre,Urban Background,Newcastle upon Tyne,Defra,analyser,2024,17.0,425026.0,564918.0,background
+NO12,Norwich Lakenfields,Urban Background,Norwich,Defra,analyser,2023,9.0,623683.0,307016.0,background
+NOTK,Nottingham Kenmore Gardens,Urban Background,Nottingham,Defra,analyser,2024,14.0,457958.0,340577.0,background
+NOTT,Nottingham Centre,Urban Background,Nottingham,Defra,analyser,2023,19.0,457440.0,340047.0,background
+NTN4,Northampton Spring Park,Urban Background,West Northamptonshire,Defra,analyser,2023,10.0,474022.0,264342.0,background
+NTN4,Northampton Spring Park,Urban Background,West Northamptonshire,Defra,analyser,2024,9.0,474022.0,264342.0,background
+NWBV,Nottingham Western Boulevard,Urban Traffic,Nottingham,Defra,analyser,2023,25.0,454573.0,341643.0,roadside
+NWBV,Nottingham Western Boulevard,Urban Traffic,Nottingham,Defra,analyser,2024,23.0,454573.0,341643.0,roadside
+OSY,St Osyth,Rural Background,Tendring,Defra,analyser,2023,7.0,610430.0,213198.0,background
+OSY,St Osyth,Rural Background,Tendring,Defra,analyser,2024,7.0,610430.0,213198.0,background
+OX,Oxford Centre Roadside,Urban Traffic,Oxford,Defra,analyser,2023,30.0,451355.0,206155.0,roadside
+OX,Oxford Centre Roadside,Urban Traffic,Oxford,Defra,analyser,2024,23.0,451355.0,206155.0,roadside
+OX8,Oxford St Ebbes,Urban Background,Oxford,Defra,analyser,2023,9.0,451168.0,205382.0,background
+OX8,Oxford St Ebbes,Urban Background,Oxford,Defra,analyser,2024,9.0,451168.0,205382.0,background
+PLYM,Plymouth Centre,Urban Background,Plymouth,Defra,analyser,2023,15.0,247748.0,54614.0,background
+PLYM,Plymouth Centre,Urban Background,Plymouth,Defra,analyser,2024,14.0,247748.0,54614.0,background
+PLYR,Plymouth Tavistock Road,Urban Traffic,Plymouth,Defra,analyser,2024,14.0,248732.0,58968.0,roadside
+PMTH,Portsmouth,Urban Background,Portsmouth,Defra,analyser,2023,13.0,465695.0,103666.0,background
+PMTH,Portsmouth,Urban Background,Portsmouth,Defra,analyser,2024,13.0,465695.0,103666.0,background
+POAR,Portsmouth Anglesea Road,Urban Traffic,Portsmouth,Defra,analyser,2023,21.0,463837.0,100254.0,roadside
+POAR,Portsmouth Anglesea Road,Urban Traffic,Portsmouth,Defra,analyser,2024,21.0,463837.0,100254.0,roadside
+PRES,Preston,Urban Background,Preston,Defra,analyser,2023,16.0,355250.0,430131.0,background
+PRES,Preston,Urban Background,Preston,Defra,analyser,2024,16.0,355250.0,430131.0,background
+REA1,Reading New Town,Urban Background,Reading,Defra,analyser,2023,13.0,473468.0,173207.0,background
+REA1,Reading New Town,Urban Background,Reading,Defra,analyser,2024,11.0,473468.0,173207.0,background
+REA5,Reading London Road,Urban Traffic,Reading,Defra,analyser,2023,19.0,473721.0,173412.0,roadside
+REA5,Reading London Road,Urban Traffic,Reading,Defra,analyser,2024,18.0,473721.0,173412.0,roadside
+ROCH,Rochester Stoke,Rural Background,Medway,Defra,analyser,2023,9.0,583158.0,176314.0,background
+ROCH,Rochester Stoke,Rural Background,Medway,Defra,analyser,2024,9.0,583158.0,176314.0,background
+SA33,Southampton A33,Urban Traffic,Southampton,Defra,analyser,2023,25.0,437809.0,113560.0,roadside
+SA33,Southampton A33,Urban Traffic,Southampton,Defra,analyser,2024,23.0,437809.0,113560.0,roadside
+SCN2,Scunthorpe Town,Urban Industrial,North Lincolnshire,Defra,analyser,2023,12.0,490338.0,410836.0,background
+SCN2,Scunthorpe Town,Urban Industrial,North Lincolnshire,Defra,analyser,2024,11.0,490338.0,410836.0,background
+SDY,Sandy Roadside,Urban Traffic,Central Bedfordshire,Defra,analyser,2023,17.0,516436.0,249597.0,roadside
+SDY,Sandy Roadside,Urban Traffic,Central Bedfordshire,Defra,analyser,2024,16.0,516436.0,249597.0,roadside
+SEND,Southend-on-Sea,Urban Background,Southend-on-Sea,Defra,analyser,2023,13.0,585817.0,186207.0,background
+SEND,Southend-on-Sea,Urban Background,Southend-on-Sea,Defra,analyser,2024,12.0,585817.0,186207.0,background
+SHBR,Sheffield Barnsley Road,Urban Traffic,Sheffield,Defra,analyser,2023,34.0,436276.0,389930.0,roadside
+SHBR,Sheffield Barnsley Road,Urban Traffic,Sheffield,Defra,analyser,2024,31.0,436276.0,389930.0,roadside
+SHDG,Sheffield Devonshire Green,Urban Background,Sheffield,Defra,analyser,2023,16.0,434816.0,386990.0,background
+SHE,Sheffield Tinsley,Urban Industrial,Sheffield,Defra,analyser,2023,20.0,440238.0,390588.0,background
+SHE,Sheffield Tinsley,Urban Industrial,Sheffield,Defra,analyser,2024,17.0,440238.0,390588.0,background
+SHLW,St Helens Linkway,Urban Traffic,St. Helens,Defra,analyser,2023,23.0,350813.0,395264.0,roadside
+SHLW,St Helens Linkway,Urban Traffic,St. Helens,Defra,analyser,2024,22.0,350813.0,395264.0,roadside
+SK5,Southwark A2 Old Kent Road,Urban Traffic,Southwark,Defra,analyser,2023,24.0,534844.0,177512.0,roadside
+SK5,Southwark A2 Old Kent Road,Urban Traffic,Southwark,Defra,analyser,2024,20.0,534844.0,177512.0,roadside
+SOTR,Stockton-on-Tees A1305 Roadside,Urban Traffic,Stockton-on-Tees,Defra,analyser,2023,15.0,444331.0,519170.0,roadside
+SOTR,Stockton-on-Tees A1305 Roadside,Urban Traffic,Stockton-on-Tees,Defra,analyser,2024,14.0,444331.0,519170.0,roadside
+SOUT,Southampton Centre,Urban Background,Southampton,Defra,analyser,2023,23.0,442581.0,112252.0,background
+SOUT,Southampton Centre,Urban Background,Southampton,Defra,analyser,2024,20.0,442581.0,112252.0,background
+STKR,Stoke-on-Trent A50 Roadside,Urban Traffic,Stoke-on-Trent,Defra,analyser,2023,36.0,392584.0,342572.0,roadside
+STKR,Stoke-on-Trent A50 Roadside,Urban Traffic,Stoke-on-Trent,Defra,analyser,2024,34.0,392584.0,342572.0,roadside
+STOK,Stoke-on-Trent Centre,Urban Background,Stoke-on-Trent,Defra,analyser,2023,18.0,388351.0,347895.0,background
+STOK,Stoke-on-Trent Centre,Urban Background,Stoke-on-Trent,Defra,analyser,2024,17.0,388351.0,347895.0,background
+STOR,Storrington Roadside,Urban Traffic,Horsham,Defra,analyser,2023,17.0,509086.0,114197.0,roadside
+STOR,Storrington Roadside,Urban Traffic,Horsham,Defra,analyser,2024,17.0,509086.0,114197.0,roadside
+SUN2,Sunderland Silksworth,Urban Background,Sunderland,Defra,analyser,2023,11.0,438150.0,554479.0,background
+SUN2,Sunderland Silksworth,Urban Background,Sunderland,Defra,analyser,2024,10.0,438150.0,554479.0,background
+SUNR,Sunderland Wessington Way,Urban Traffic,Sunderland,Defra,analyser,2023,13.0,438020.0,558348.0,roadside
+SUNR,Sunderland Wessington Way,Urban Traffic,Sunderland,Defra,analyser,2024,12.0,438020.0,558348.0,roadside
+SWHO,Swindon Walcot,Urban Background,Swindon,Defra,analyser,2023,9.0,416341.0,184379.0,background
+SWHO,Swindon Walcot,Urban Background,Swindon,Defra,analyser,2024,8.0,416341.0,184379.0,background
+TDHD,Telford Hollinswood,Urban Background,Telford and Wrekin,Defra,analyser,2023,11.0,370569.0,308508.0,background
+TDHD,Telford Hollinswood,Urban Background,Telford and Wrekin,Defra,analyser,2024,10.0,370569.0,308508.0,background
+TH2,Tower Hamlets Roadside,Urban Traffic,Tower Hamlets,Defra,analyser,2023,24.0,535927.0,182218.0,roadside
+TH2,Tower Hamlets Roadside,Urban Traffic,Tower Hamlets,Defra,analyser,2024,21.0,535927.0,182218.0,roadside
+THUR,Thurrock,Urban Background,Thurrock,Defra,analyser,2023,19.0,561069.0,177893.0,background
+THUR,Thurrock,Urban Background,Thurrock,Defra,analyser,2024,18.0,561069.0,177893.0,background
+TOFT,Toft Newton,Rural Background,West Lindsey,Defra,analyser,2024,5.0,503231.0,387483.0,background
+TRAN,Wirral Tranmere,Urban Background,Wirral,Defra,analyser,2023,13.0,332054.0,386711.0,background
+TRAN,Wirral Tranmere,Urban Background,Wirral,Defra,analyser,2024,11.0,332054.0,386711.0,background
+UUNN_UKA00258,UUNN_OXCR_999,Urban Traffic,Oxford,Defra,diffusion tube,2023,30.0,451355.0,206155.0,roadside
+UUNN_UKA00315,UUNN_LOND_999,Urban Traffic,Westminster,Defra,diffusion tube,2023,37.0,528125.0,182015.0,roadside
+UUNN_UKA00315,UUNN_LOND_999,Urban Traffic,Westminster,Defra,diffusion tube,2024,35.0,528125.0,182015.0,roadside
+UUNN_UKA00525,UUNN_HOPE_999,Urban Traffic,Thurrock,Defra,diffusion tube,2023,19.0,569358.0,182737.0,roadside
+UUNN_UKA00525,UUNN_HOPE_999,Urban Traffic,Thurrock,Defra,diffusion tube,2024,17.0,569358.0,182737.0,roadside
+UUNN_UKA00527,UUNN_LED6_999,Urban Traffic,Leeds,Defra,diffusion tube,2023,24.0,427987.0,436049.0,roadside
+UUNN_UKA00527,UUNN_LED6_999,Urban Traffic,Leeds,Defra,diffusion tube,2024,23.0,427987.0,436049.0,roadside
+UUNN_UKA00528,UUNN_NCA3_999,Urban Traffic,Newcastle upon Tyne,Defra,diffusion tube,2023,30.0,425991.0,565831.0,roadside
+UUNN_UKA00528,UUNN_NCA3_999,Urban Traffic,Newcastle upon Tyne,Defra,diffusion tube,2024,26.0,425991.0,565831.0,roadside
+UUNN_UKA00529,UUNN_CHS7_999,Urban Traffic,Chesterfield,Defra,diffusion tube,2023,13.0,436347.0,370657.0,roadside
+UUNN_UKA00529,UUNN_CHS7_999,Urban Traffic,Chesterfield,Defra,diffusion tube,2024,13.0,436347.0,370657.0,roadside
+UUNN_UKA00553,UUNN_CHAT_999,Urban Traffic,Medway,Defra,diffusion tube,2024,18.0,577436.0,166992.0,roadside
+UUNN_UKA00564,UUNN_LEAR_999,Urban Traffic,Warwick,Defra,diffusion tube,2023,10.0,431270.0,266404.0,roadside
+UUNN_UKA00564,UUNN_LEAR_999,Urban Traffic,Warwick,Defra,diffusion tube,2024,10.0,431270.0,266404.0,roadside
+UUNN_UKA00579,UUNN_SHAW_999,Urban Traffic,Oldham,Defra,diffusion tube,2023,23.0,393887.0,409191.0,roadside
+UUNN_UKA00579,UUNN_SHAW_999,Urban Traffic,Oldham,Defra,diffusion tube,2024,20.0,393887.0,409191.0,roadside
+UUNN_UKA00590,UUNN_BLAR_999,Urban Traffic,Blackburn with Darwen,Defra,diffusion tube,2023,16.0,370241.0,428026.0,roadside
+UUNN_UKA00590,UUNN_BLAR_999,Urban Traffic,Blackburn with Darwen,Defra,diffusion tube,2024,17.0,370241.0,428026.0,roadside
+UUNN_UKA00595,UUNN_BOLD_999,Urban Traffic,Sandwell,Defra,diffusion tube,2023,26.0,399859.0,289392.0,roadside
+UUNN_UKA00595,UUNN_BOLD_999,Urban Traffic,Sandwell,Defra,diffusion tube,2024,24.0,399859.0,289392.0,roadside
+UUNN_UKA00598,UUNN_BURW_999,Urban Traffic,Bury,Defra,diffusion tube,2023,18.0,380637.0,406974.0,roadside
+UUNN_UKA00601,UUNN_SUNR_999,Urban Traffic,Sunderland,Defra,diffusion tube,2023,13.0,438020.0,558348.0,roadside
+UUNN_UKA00601,UUNN_SUNR_999,Urban Traffic,Sunderland,Defra,diffusion tube,2024,12.0,438020.0,558348.0,roadside
+UUNN_UKA00603,UUNN_WSMR_999,Urban Traffic,Halton,Defra,diffusion tube,2023,26.0,351408.0,385640.0,roadside
+UUNN_UKA00609,UUNN_LEIR_999,Urban Traffic,Leicester,Defra,diffusion tube,2023,28.0,459361.0,304908.0,roadside
+UUNN_UKA00609,UUNN_LEIR_999,Urban Traffic,Leicester,Defra,diffusion tube,2024,25.0,459361.0,304908.0,roadside
+UUNN_UKA00610,UUNN_STKR_999,Urban Traffic,Stoke-on-Trent,Defra,diffusion tube,2023,38.0,392584.0,342572.0,roadside
+UUNN_UKA00610,UUNN_STKR_999,Urban Traffic,Stoke-on-Trent,Defra,diffusion tube,2024,35.0,392584.0,342572.0,roadside
+UUNN_UKA00611,UUNN_BDMA_999,Urban Traffic,Bradford,Defra,diffusion tube,2023,32.0,415931.0,430572.0,roadside
+UUNN_UKA00611,UUNN_BDMA_999,Urban Traffic,Bradford,Defra,diffusion tube,2024,29.0,415931.0,430572.0,roadside
+UUNN_UKA00612,UUNN_DCST_999,Urban Traffic,Doncaster,Defra,diffusion tube,2023,24.0,457248.0,402746.0,roadside
+UUNN_UKA00613,UUNN_SA33_999,Urban Traffic,Southampton,Defra,diffusion tube,2023,26.0,437808.0,113559.0,roadside
+UUNN_UKA00613,UUNN_SA33_999,Urban Traffic,Southampton,Defra,diffusion tube,2024,24.0,437808.0,113559.0,roadside
+UUNN_UKA00618,UUNN_NWBV_999,Urban Traffic,Nottingham,Defra,diffusion tube,2023,25.0,454573.0,341643.0,roadside
+UUNN_UKA00618,UUNN_NWBV_999,Urban Traffic,Nottingham,Defra,diffusion tube,2024,23.0,454573.0,341643.0,roadside
+UUNN_UKA00620,UUNN_RDG5_999,Urban Traffic,Reading,Defra,diffusion tube,2023,19.0,473721.0,173412.0,roadside
+UUNN_UKA00620,UUNN_RDG5_999,Urban Traffic,Reading,Defra,diffusion tube,2024,17.0,473721.0,173412.0,roadside
+UUNN_UKA00622,UUNN_SHBR_999,Urban Traffic,Sheffield,Defra,diffusion tube,2023,34.0,436276.0,389930.0,roadside
+UUNN_UKA00622,UUNN_SHBR_999,Urban Traffic,Sheffield,Defra,diffusion tube,2024,31.0,436276.0,389930.0,roadside
+UUNN_UKA00624,UUNN_CHBR_999,Urban Traffic,Bournemouth Christchurch and Poole,Defra,diffusion tube,2023,12.0,415559.0,92894.0,roadside
+UUNN_UKA00624,UUNN_CHBR_999,Urban Traffic,Bournemouth Christchurch and Poole,Defra,diffusion tube,2024,11.0,415559.0,92894.0,roadside
+UUNN_UKA00625,UUNN_BBRD_999,Urban Traffic,Wirral,Defra,diffusion tube,2023,16.0,331926.0,388453.0,roadside
+UUNN_UKA00625,UUNN_BBRD_999,Urban Traffic,Wirral,Defra,diffusion tube,2024,16.0,331926.0,388453.0,roadside
+UUNN_UKA00626,UUNN_BIRR_999,Urban Traffic,Birmingham,Defra,diffusion tube,2023,29.0,408585.0,286469.0,roadside
+UUNN_UKA00626,UUNN_BIRR_999,Urban Traffic,Birmingham,Defra,diffusion tube,2024,28.0,408585.0,286469.0,roadside
+UUNN_UKA00627,UUNN_SHLW_999,Urban Traffic,St. Helens,Defra,diffusion tube,2023,24.0,350813.0,395264.0,roadside
+UUNN_UKA00627,UUNN_SHLW_999,Urban Traffic,St. Helens,Defra,diffusion tube,2024,23.0,350813.0,395264.0,roadside
+UUNN_UKA00629,UUNN_PLYR_999,Urban Traffic,Plymouth,Defra,diffusion tube,2023,16.0,248732.0,58968.0,roadside
+UUNN_UKA00629,UUNN_PLYR_999,Urban Traffic,Plymouth,Defra,diffusion tube,2024,15.0,248732.0,58968.0,roadside
+UUNN_UKA00630,UUNN_DESA_999,Urban Traffic,Derby,Defra,diffusion tube,2023,28.0,435763.0,336305.0,roadside
+UUNN_UKA00630,UUNN_DESA_999,Urban Traffic,Derby,Defra,diffusion tube,2024,25.0,435763.0,336305.0,roadside
+UUNN_UKA00631,UUNN_BR11_999,Urban Traffic,Bristol City of,Defra,diffusion tube,2023,29.0,359523.0,173383.0,roadside
+UUNN_UKA00631,UUNN_BR11_999,Urban Traffic,Bristol City of,Defra,diffusion tube,2024,24.0,359523.0,173383.0,roadside
+UUNN_UKA00634,UUNN_COBR_999,Urban Traffic,Coventry,Defra,diffusion tube,2023,23.0,434785.0,278978.0,roadside
+UUNN_UKA00634,UUNN_COBR_999,Urban Traffic,Coventry,Defra,diffusion tube,2024,22.0,434785.0,278978.0,roadside
+UUNN_UKA00651,UUNN_POAR_999,Urban Traffic,Portsmouth,Defra,diffusion tube,2024,21.0,463837.0,100254.0,roadside
+UUNN_UKA00660,UUNN_BHA4_999,Urban Traffic,Bath and North East Somerset,Defra,diffusion tube,2023,23.0,375394.0,165825.0,roadside
+UUNN_UKA00660,UUNN_BHA4_999,Urban Traffic,Bath and North East Somerset,Defra,diffusion tube,2024,21.0,375394.0,165825.0,roadside
+UUNN_UKA00663,UUNN_BASI_001,Urban Traffic,Basildon,Defra,diffusion tube,2023,24.0,573199.0,190650.0,roadside
+UUNN_UKA00663,UUNN_BASI_001,Urban Traffic,Basildon,Defra,diffusion tube,2024,22.0,573199.0,190650.0,roadside
+UUNN_UKA00664,UUNN_BATH_001,Urban Traffic,Bath and North East Somerset,Defra,diffusion tube,2023,28.0,373280.0,164778.0,roadside
+UUNN_UKA00664,UUNN_BATH_001,Urban Traffic,Bath and North East Somerset,Defra,diffusion tube,2024,24.0,373280.0,164778.0,roadside
+UUNN_UKA00665,UUNN_BATH_002,Urban Traffic,Bath and North East Somerset,Defra,diffusion tube,2023,15.0,373386.0,165094.0,roadside
+UUNN_UKA00665,UUNN_BATH_002,Urban Traffic,Bath and North East Somerset,Defra,diffusion tube,2024,13.0,373386.0,165094.0,roadside
+UUNN_UKA00667,UUNN_BATH_004,Urban Traffic,Bath and North East Somerset,Defra,diffusion tube,2023,25.0,374813.0,165126.0,roadside
+UUNN_UKA00667,UUNN_BATH_004,Urban Traffic,Bath and North East Somerset,Defra,diffusion tube,2024,23.0,374813.0,165126.0,roadside
+UUNN_UKA00669,UUNN_BATH_006,Urban Traffic,Bath and North East Somerset,Defra,diffusion tube,2023,26.0,374454.0,164202.0,roadside
+UUNN_UKA00669,UUNN_BATH_006,Urban Traffic,Bath and North East Somerset,Defra,diffusion tube,2024,24.0,374454.0,164202.0,roadside
+UUNN_UKA00670,UUNN_BATH_007,Urban Traffic,Bath and North East Somerset,Defra,diffusion tube,2023,25.0,375242.0,164485.0,roadside
+UUNN_UKA00670,UUNN_BATH_007,Urban Traffic,Bath and North East Somerset,Defra,diffusion tube,2024,24.0,375242.0,164485.0,roadside
+UUNN_UKA00672,UUNN_BATH_009,Urban Traffic,Bath and North East Somerset,Defra,diffusion tube,2024,25.0,375222.0,165717.0,roadside
+UUNN_UKA00673,UUNN_BIRM_001,Urban Traffic,Birmingham,Defra,diffusion tube,2023,31.0,406752.0,286515.0,roadside
+UUNN_UKA00673,UUNN_BIRM_001,Urban Traffic,Birmingham,Defra,diffusion tube,2024,28.0,406752.0,286515.0,roadside
+UUNN_UKA00674,UUNN_BIRM_002,Urban Traffic,Birmingham,Defra,diffusion tube,2023,29.0,413780.0,290875.0,roadside
+UUNN_UKA00674,UUNN_BIRM_002,Urban Traffic,Birmingham,Defra,diffusion tube,2024,27.0,413780.0,290875.0,roadside
+UUNN_UKA00675,UUNN_BIRM_003,Urban Traffic,Birmingham,Defra,diffusion tube,2023,46.0,406737.0,287244.0,roadside
+UUNN_UKA00675,UUNN_BIRM_003,Urban Traffic,Birmingham,Defra,diffusion tube,2024,42.0,406737.0,287244.0,roadside
+UUNN_UKA00676,UUNN_BIRM_004,Urban Traffic,Birmingham,Defra,diffusion tube,2023,31.0,410311.0,290109.0,roadside
+UUNN_UKA00676,UUNN_BIRM_004,Urban Traffic,Birmingham,Defra,diffusion tube,2024,28.0,410311.0,290109.0,roadside
+UUNN_UKA00677,UUNN_BIRM_005,Urban Traffic,Birmingham,Defra,diffusion tube,2023,31.0,413893.0,290257.0,roadside
+UUNN_UKA00677,UUNN_BIRM_005,Urban Traffic,Birmingham,Defra,diffusion tube,2024,28.0,413893.0,290257.0,roadside
+UUNN_UKA00678,UUNN_BOLT_001,Urban Traffic,Bolton,Defra,diffusion tube,2023,29.0,375227.0,405271.0,roadside
+UUNN_UKA00678,UUNN_BOLT_001,Urban Traffic,Bolton,Defra,diffusion tube,2024,28.0,375227.0,405271.0,roadside
+UUNN_UKA00681,UUNN_BOLT_004,Urban Traffic,Bolton,Defra,diffusion tube,2023,23.0,371679.0,408683.0,roadside
+UUNN_UKA00681,UUNN_BOLT_004,Urban Traffic,Bolton,Defra,diffusion tube,2024,22.0,371679.0,408683.0,roadside
+UUNN_UKA00682,UUNN_BOLT_005,Urban Traffic,Bolton,Defra,diffusion tube,2023,25.0,371930.0,408960.0,roadside
+UUNN_UKA00682,UUNN_BOLT_005,Urban Traffic,Bolton,Defra,diffusion tube,2024,23.0,371930.0,408960.0,roadside
+UUNN_UKA00683,UUNN_BOLT_006,Urban Traffic,Bolton,Defra,diffusion tube,2023,27.0,372471.0,409013.0,roadside
+UUNN_UKA00683,UUNN_BOLT_006,Urban Traffic,Bolton,Defra,diffusion tube,2024,24.0,372471.0,409013.0,roadside
+UUNN_UKA00685,UUNN_BOLT_008,Urban Traffic,Bolton,Defra,diffusion tube,2023,27.0,371944.0,409879.0,roadside
+UUNN_UKA00685,UUNN_BOLT_008,Urban Traffic,Bolton,Defra,diffusion tube,2024,25.0,371944.0,409879.0,roadside
+UUNN_UKA00686,UUNN_BOLT_009,Urban Traffic,Bolton,Defra,diffusion tube,2023,26.0,370662.0,408554.0,roadside
+UUNN_UKA00686,UUNN_BOLT_009,Urban Traffic,Bolton,Defra,diffusion tube,2024,24.0,370662.0,408554.0,roadside
+UUNN_UKA00689,UUNN_BRIS_003,Urban Traffic,Bristol City of,Defra,diffusion tube,2023,18.0,360051.0,171741.0,roadside
+UUNN_UKA00690,UUNN_BRIS_004,Urban Traffic,Bristol City of,Defra,diffusion tube,2023,34.0,358996.0,173440.0,roadside
+UUNN_UKA00690,UUNN_BRIS_004,Urban Traffic,Bristol City of,Defra,diffusion tube,2024,34.0,358996.0,173440.0,roadside
+UUNN_UKA00691,UUNN_BRIS_005,Urban Traffic,Bristol City of,Defra,diffusion tube,2023,34.0,359450.0,172615.0,roadside
+UUNN_UKA00691,UUNN_BRIS_005,Urban Traffic,Bristol City of,Defra,diffusion tube,2024,28.0,359450.0,172615.0,roadside
+UUNN_UKA00692,UUNN_BRIS_006,Urban Traffic,Bristol City of,Defra,diffusion tube,2023,30.0,352449.0,177522.0,roadside
+UUNN_UKA00694,UUNN_BRIS_008,Urban Traffic,Bristol City of,Defra,diffusion tube,2023,31.0,360005.0,173308.0,roadside
+UUNN_UKA00694,UUNN_BRIS_008,Urban Traffic,Bristol City of,Defra,diffusion tube,2024,30.0,360005.0,173308.0,roadside
+UUNN_UKA00695,UUNN_BRIS_009,Urban Traffic,Bristol City of,Defra,diffusion tube,2024,45.0,359435.0,173510.0,roadside
+UUNN_UKA00696,UUNN_BURY_001,Urban Traffic,Bury,Defra,diffusion tube,2023,38.0,380901.0,404972.0,roadside
+UUNN_UKA00696,UUNN_BURY_001,Urban Traffic,Bury,Defra,diffusion tube,2024,33.0,380901.0,404972.0,roadside
+UUNN_UKA00697,UUNN_BURY_002,Urban Traffic,Bury,Defra,diffusion tube,2023,25.0,381248.0,403934.0,roadside
+UUNN_UKA00697,UUNN_BURY_002,Urban Traffic,Bury,Defra,diffusion tube,2024,23.0,381248.0,403934.0,roadside
+UUNN_UKA00699,UUNN_BURY_004,Urban Traffic,Bury,Defra,diffusion tube,2023,27.0,380430.0,410957.0,roadside
+UUNN_UKA00701,UUNN_BURY_006,Urban Traffic,Bury,Defra,diffusion tube,2023,27.0,381480.0,410708.0,roadside
+UUNN_UKA00701,UUNN_BURY_006,Urban Traffic,Bury,Defra,diffusion tube,2024,27.0,381480.0,410708.0,roadside
+UUNN_UKA00702,UUNN_BURY_007,Urban Traffic,Rochdale,Defra,diffusion tube,2023,16.0,383474.0,410739.0,roadside
+UUNN_UKA00702,UUNN_BURY_007,Urban Traffic,Rochdale,Defra,diffusion tube,2024,15.0,383474.0,410739.0,roadside
+UUNN_UKA00704,UUNN_CAST_001,Urban Traffic,Castle Point,Defra,diffusion tube,2023,30.0,576689.0,188463.0,roadside
+UUNN_UKA00704,UUNN_CAST_001,Urban Traffic,Castle Point,Defra,diffusion tube,2024,26.0,576689.0,188463.0,roadside
+UUNN_UKA00707,UUNN_CVTR_002,Urban Traffic,Coventry,Defra,diffusion tube,2023,27.0,432988.0,277844.0,roadside
+UUNN_UKA00707,UUNN_CVTR_002,Urban Traffic,Coventry,Defra,diffusion tube,2024,24.0,432988.0,277844.0,roadside
+UUNN_UKA00708,UUNN_CVTR_003,Urban Traffic,Coventry,Defra,diffusion tube,2023,23.0,432938.0,278622.0,roadside
+UUNN_UKA00708,UUNN_CVTR_003,Urban Traffic,Coventry,Defra,diffusion tube,2024,22.0,432938.0,278622.0,roadside
+UUNN_UKA00709,UUNN_CVTR_004,Urban Traffic,Coventry,Defra,diffusion tube,2023,23.0,434183.0,278262.0,roadside
+UUNN_UKA00712,UUNN_CVTR_007,Urban Traffic,Coventry,Defra,diffusion tube,2024,26.0,435067.0,279259.0,roadside
+UUNN_UKA00713,UUNN_CVTR_008,Urban Traffic,Coventry,Defra,diffusion tube,2023,33.0,434462.0,279071.0,roadside
+UUNN_UKA00713,UUNN_CVTR_008,Urban Traffic,Coventry,Defra,diffusion tube,2024,30.0,434462.0,279071.0,roadside
+UUNN_UKA00714,UUNN_DERB_001,Urban Traffic,Derby,Defra,diffusion tube,2023,26.0,435651.0,335781.0,roadside
+UUNN_UKA00714,UUNN_DERB_001,Urban Traffic,Derby,Defra,diffusion tube,2024,25.0,435651.0,335781.0,roadside
+UUNN_UKA00715,UUNN_DERB_002,Urban Traffic,Derby,Defra,diffusion tube,2023,29.0,434715.0,336209.0,roadside
+UUNN_UKA00715,UUNN_DERB_002,Urban Traffic,Derby,Defra,diffusion tube,2024,27.0,434715.0,336209.0,roadside
+UUNN_UKA00717,UUNN_LEED_001,Urban Traffic,Leeds,Defra,diffusion tube,2023,29.0,428631.0,432612.0,roadside
+UUNN_UKA00717,UUNN_LEED_001,Urban Traffic,Leeds,Defra,diffusion tube,2024,28.0,428631.0,432612.0,roadside
+UUNN_UKA00720,UUNN_MANC_002,Urban Traffic,Manchester,Defra,diffusion tube,2023,33.0,383844.0,394934.0,roadside
+UUNN_UKA00720,UUNN_MANC_002,Urban Traffic,Manchester,Defra,diffusion tube,2024,30.0,383844.0,394934.0,roadside
+UUNN_UKA00721,UUNN_MANC_003,Urban Traffic,Manchester,Defra,diffusion tube,2023,27.0,382747.0,397157.0,roadside
+UUNN_UKA00721,UUNN_MANC_003,Urban Traffic,Manchester,Defra,diffusion tube,2024,25.0,382747.0,397157.0,roadside
+UUNN_UKA00722,UUNN_MANC_004,Urban Traffic,Manchester,Defra,diffusion tube,2023,38.0,384543.0,398772.0,roadside
+UUNN_UKA00722,UUNN_MANC_004,Urban Traffic,Manchester,Defra,diffusion tube,2024,35.0,384543.0,398772.0,roadside
+UUNN_UKA00723,UUNN_MANC_005,Urban Traffic,Manchester,Defra,diffusion tube,2023,55.0,384104.0,397537.0,roadside
+UUNN_UKA00723,UUNN_MANC_005,Urban Traffic,Manchester,Defra,diffusion tube,2024,55.0,384108.0,397525.0,roadside
+UUNN_UKA00724,UUNN_MANC_006,Urban Traffic,Manchester,Defra,diffusion tube,2023,29.0,385204.0,397186.0,roadside
+UUNN_UKA00724,UUNN_MANC_006,Urban Traffic,Manchester,Defra,diffusion tube,2024,28.0,385204.0,397186.0,roadside
+UUNN_UKA00725,UUNN_MANC_007,Urban Traffic,Manchester,Defra,diffusion tube,2023,45.0,384104.0,397828.0,roadside
+UUNN_UKA00725,UUNN_MANC_007,Urban Traffic,Manchester,Defra,diffusion tube,2024,44.0,384104.0,397828.0,roadside
+UUNN_UKA00727,UUNN_MANC_009,Urban Traffic,Manchester,Defra,diffusion tube,2023,34.0,384313.0,398502.0,roadside
+UUNN_UKA00727,UUNN_MANC_009,Urban Traffic,Manchester,Defra,diffusion tube,2024,33.0,384313.0,398502.0,roadside
+UUNN_UKA00728,UUNN_MANC_010,Urban Traffic,Manchester,Defra,diffusion tube,2023,31.0,387379.0,394395.0,roadside
+UUNN_UKA00728,UUNN_MANC_010,Urban Traffic,Manchester,Defra,diffusion tube,2024,30.0,387379.0,394395.0,roadside
+UUNN_UKA00729,UUNN_MANC_011,Urban Traffic,Manchester,Defra,diffusion tube,2023,30.0,384825.0,397654.0,roadside
+UUNN_UKA00731,UUNN_MANC_013,Urban Traffic,Manchester,Defra,diffusion tube,2023,41.0,384133.0,399119.0,roadside
+UUNN_UKA00731,UUNN_MANC_013,Urban Traffic,Manchester,Defra,diffusion tube,2024,39.0,384133.0,399119.0,roadside
+UUNN_UKA00732,UUNN_MANC_014,Urban Traffic,Manchester,Defra,diffusion tube,2023,43.0,383571.0,398286.0,roadside
+UUNN_UKA00732,UUNN_MANC_014,Urban Traffic,Manchester,Defra,diffusion tube,2024,40.0,383571.0,398286.0,roadside
+UUNN_UKA00733,UUNN_MANC_015,Urban Traffic,Manchester,Defra,diffusion tube,2024,35.0,383707.0,398241.0,roadside
+UUNN_UKA00734,UUNN_MANC_016,Urban Traffic,Manchester,Defra,diffusion tube,2023,36.0,384077.0,397960.0,roadside
+UUNN_UKA00734,UUNN_MANC_016,Urban Traffic,Manchester,Defra,diffusion tube,2024,36.0,384077.0,397960.0,roadside
+UUNN_UKA00735,UUNN_MANC_017,Urban Traffic,Manchester,Defra,diffusion tube,2023,30.0,383402.0,398027.0,roadside
+UUNN_UKA00735,UUNN_MANC_017,Urban Traffic,Manchester,Defra,diffusion tube,2024,27.0,383402.0,398027.0,roadside
+UUNN_UKA00736,UUNN_MANC_018,Urban Traffic,Manchester,Defra,diffusion tube,2023,29.0,384990.0,398408.0,roadside
+UUNN_UKA00736,UUNN_MANC_018,Urban Traffic,Manchester,Defra,diffusion tube,2024,29.0,384990.0,398408.0,roadside
+UUNN_UKA00737,UUNN_MANC_019,Urban Traffic,Manchester,Defra,diffusion tube,2023,25.0,386038.0,396349.0,roadside
+UUNN_UKA00737,UUNN_MANC_019,Urban Traffic,Manchester,Defra,diffusion tube,2024,24.0,386038.0,396349.0,roadside
+UUNN_UKA00738,UUNN_MANC_020,Urban Traffic,Manchester,Defra,diffusion tube,2023,28.0,384788.0,399142.0,roadside
+UUNN_UKA00738,UUNN_MANC_020,Urban Traffic,Manchester,Defra,diffusion tube,2024,28.0,384788.0,399142.0,roadside
+UUNN_UKA00739,UUNN_MANC_021,Urban Traffic,Manchester,Defra,diffusion tube,2023,29.0,383573.0,399567.0,roadside
+UUNN_UKA00739,UUNN_MANC_021,Urban Traffic,Manchester,Defra,diffusion tube,2024,26.0,383573.0,399567.0,roadside
+UUNN_UKA00740,UUNN_MANC_022,Urban Traffic,Manchester,Defra,diffusion tube,2023,34.0,385950.0,397629.0,roadside
+UUNN_UKA00740,UUNN_MANC_022,Urban Traffic,Manchester,Defra,diffusion tube,2024,31.0,385950.0,397629.0,roadside
+UUNN_UKA00741,UUNN_MIDD_002,Urban Traffic,Middlesbrough,Defra,diffusion tube,2024,24.0,451181.0,520211.0,roadside
+UUNN_UKA00743,UUNN_NEWC_002,Urban Traffic,Newcastle upon Tyne,Defra,diffusion tube,2023,28.0,425185.0,563986.0,roadside
+UUNN_UKA00745,UUNN_NOTT_001,Urban Traffic,Nottingham,Defra,diffusion tube,2023,41.0,457280.0,340079.0,roadside
+UUNN_UKA00745,UUNN_NOTT_001,Urban Traffic,Nottingham,Defra,diffusion tube,2024,36.0,457280.0,340079.0,roadside
+UUNN_UKA00746,UUNN_NTYN_001,Urban Traffic,North Tyneside,Defra,diffusion tube,2023,28.0,428474.0,567026.0,roadside
+UUNN_UKA00746,UUNN_NTYN_001,Urban Traffic,North Tyneside,Defra,diffusion tube,2024,25.0,428474.0,567026.0,roadside
+UUNN_UKA00747,UUNN_OLDH_001,Urban Traffic,Oldham,Defra,diffusion tube,2023,27.0,393319.0,405049.0,roadside
+UUNN_UKA00747,UUNN_OLDH_001,Urban Traffic,Oldham,Defra,diffusion tube,2024,26.0,393319.0,405049.0,roadside
+UUNN_UKA00748,UUNN_OLDH_002,Urban Traffic,Oldham,Defra,diffusion tube,2023,34.0,391039.0,402646.0,roadside
+UUNN_UKA00748,UUNN_OLDH_002,Urban Traffic,Oldham,Defra,diffusion tube,2024,30.0,391039.0,402646.0,roadside
+UUNN_UKA00749,UUNN_OLDH_003,Urban Traffic,Oldham,Defra,diffusion tube,2023,29.0,390737.0,402953.0,roadside
+UUNN_UKA00749,UUNN_OLDH_003,Urban Traffic,Oldham,Defra,diffusion tube,2024,28.0,390737.0,402953.0,roadside
+UUNN_UKA00750,UUNN_RCHF_001,Urban Traffic,Rochford,Defra,diffusion tube,2023,24.0,580860.0,189580.0,roadside
+UUNN_UKA00750,UUNN_RCHF_001,Urban Traffic,Rochford,Defra,diffusion tube,2024,22.0,580860.0,189580.0,roadside
+UUNN_UKA00751,UUNN_ROCH_001,Urban Traffic,Rochdale,Defra,diffusion tube,2023,23.0,389008.0,413761.0,roadside
+UUNN_UKA00751,UUNN_ROCH_001,Urban Traffic,Rochdale,Defra,diffusion tube,2024,21.0,389008.0,413761.0,roadside
+UUNN_UKA00753,UUNN_ROCH_003,Urban Traffic,Rochdale,Defra,diffusion tube,2023,29.0,389026.0,411663.0,roadside
+UUNN_UKA00753,UUNN_ROCH_003,Urban Traffic,Rochdale,Defra,diffusion tube,2024,27.0,389026.0,411663.0,roadside
+UUNN_UKA00754,UUNN_ROCH_004,Urban Traffic,Rochdale,Defra,diffusion tube,2023,34.0,389178.0,412374.0,roadside
+UUNN_UKA00754,UUNN_ROCH_004,Urban Traffic,Rochdale,Defra,diffusion tube,2024,30.0,389178.0,412374.0,roadside
+UUNN_UKA00755,UUNN_ROCH_005,Urban Traffic,Rochdale,Defra,diffusion tube,2023,31.0,389365.0,413353.0,roadside
+UUNN_UKA00755,UUNN_ROCH_005,Urban Traffic,Rochdale,Defra,diffusion tube,2024,29.0,389365.0,413353.0,roadside
+UUNN_UKA00756,UUNN_ROCH_006,Urban Traffic,Rochdale,Defra,diffusion tube,2023,25.0,390212.0,413135.0,roadside
+UUNN_UKA00756,UUNN_ROCH_006,Urban Traffic,Rochdale,Defra,diffusion tube,2024,23.0,390212.0,413135.0,roadside
+UUNN_UKA00757,UUNN_ROCH_007,Urban Traffic,Rochdale,Defra,diffusion tube,2023,31.0,388550.0,411828.0,roadside
+UUNN_UKA00757,UUNN_ROCH_007,Urban Traffic,Rochdale,Defra,diffusion tube,2024,27.0,388550.0,411828.0,roadside
+UUNN_UKA00758,UUNN_ROTH_001,Urban Traffic,Rotherham,Defra,diffusion tube,2023,24.0,443650.0,395142.0,roadside
+UUNN_UKA00759,UUNN_ROTH_002,Urban Traffic,Rotherham,Defra,diffusion tube,2023,30.0,443404.0,393433.0,roadside
+UUNN_UKA00760,UUNN_ROTH_003,Urban Traffic,Rotherham,Defra,diffusion tube,2023,23.0,441101.0,393322.0,roadside
+UUNN_UKA00760,UUNN_ROTH_003,Urban Traffic,Rotherham,Defra,diffusion tube,2024,24.0,441101.0,393322.0,roadside
+UUNN_UKA00761,UUNN_SALF_001,Urban Traffic,Salford,Defra,diffusion tube,2023,24.0,381389.0,399310.0,roadside
+UUNN_UKA00761,UUNN_SALF_001,Urban Traffic,Salford,Defra,diffusion tube,2024,23.0,381389.0,399310.0,roadside
+UUNN_UKA00763,UUNN_SALF_003,Urban Traffic,Salford,Defra,diffusion tube,2023,26.0,381701.0,398461.0,roadside
+UUNN_UKA00763,UUNN_SALF_003,Urban Traffic,Salford,Defra,diffusion tube,2024,25.0,381701.0,398461.0,roadside
+UUNN_UKA00765,UUNN_SALF_005,Urban Traffic,Salford,Defra,diffusion tube,2023,27.0,380539.0,398476.0,roadside
+UUNN_UKA00765,UUNN_SALF_005,Urban Traffic,Salford,Defra,diffusion tube,2024,25.0,380539.0,398476.0,roadside
+UUNN_UKA00767,UUNN_SALF_007,Urban Traffic,Salford,Defra,diffusion tube,2023,29.0,381653.0,397961.0,roadside
+UUNN_UKA00767,UUNN_SALF_007,Urban Traffic,Salford,Defra,diffusion tube,2024,27.0,381653.0,397961.0,roadside
+UUNN_UKA00768,UUNN_SALF_008,Urban Traffic,Salford,Defra,diffusion tube,2023,32.0,382381.0,397772.0,roadside
+UUNN_UKA00768,UUNN_SALF_008,Urban Traffic,Salford,Defra,diffusion tube,2024,30.0,382381.0,397772.0,roadside
+UUNN_UKA00770,UUNN_SALF_010,Urban Traffic,Salford,Defra,diffusion tube,2023,25.0,382284.0,398514.0,roadside
+UUNN_UKA00770,UUNN_SALF_010,Urban Traffic,Salford,Defra,diffusion tube,2024,24.0,382284.0,398514.0,roadside
+UUNN_UKA00771,UUNN_SALF_011,Urban Traffic,Salford,Defra,diffusion tube,2023,28.0,381504.0,399865.0,roadside
+UUNN_UKA00771,UUNN_SALF_011,Urban Traffic,Salford,Defra,diffusion tube,2024,25.0,381504.0,399865.0,roadside
+UUNN_UKA00772,UUNN_SALF_012,Urban Traffic,Salford,Defra,diffusion tube,2023,37.0,383066.0,398649.0,roadside
+UUNN_UKA00772,UUNN_SALF_012,Urban Traffic,Salford,Defra,diffusion tube,2024,34.0,383066.0,398649.0,roadside
+UUNN_UKA00773,UUNN_SHEF_001,Urban Traffic,Sheffield,Defra,diffusion tube,2023,26.0,439002.0,390074.0,roadside
+UUNN_UKA00773,UUNN_SHEF_001,Urban Traffic,Sheffield,Defra,diffusion tube,2024,24.0,439002.0,390074.0,roadside
+UUNN_UKA00774,UUNN_SHEF_002,Urban Traffic,Sheffield,Defra,diffusion tube,2023,32.0,436162.0,387649.0,roadside
+UUNN_UKA00774,UUNN_SHEF_002,Urban Traffic,Sheffield,Defra,diffusion tube,2024,29.0,436162.0,387649.0,roadside
+UUNN_UKA00775,UUNN_SHEF_003,Urban Traffic,Sheffield,Defra,diffusion tube,2023,38.0,435896.0,387185.0,roadside
+UUNN_UKA00775,UUNN_SHEF_003,Urban Traffic,Sheffield,Defra,diffusion tube,2024,35.0,435896.0,387185.0,roadside
+UUNN_UKA00776,UUNN_SHEF_004,Urban Traffic,Sheffield,Defra,diffusion tube,2023,29.0,435356.0,386380.0,roadside
+UUNN_UKA00776,UUNN_SHEF_004,Urban Traffic,Sheffield,Defra,diffusion tube,2024,26.0,435356.0,386380.0,roadside
+UUNN_UKA00777,UUNN_SHEF_005,Urban Traffic,Sheffield,Defra,diffusion tube,2023,32.0,435037.0,386374.0,roadside
+UUNN_UKA00777,UUNN_SHEF_005,Urban Traffic,Sheffield,Defra,diffusion tube,2024,30.0,435037.0,386374.0,roadside
+UUNN_UKA00778,UUNN_SHEF_006,Urban Traffic,Sheffield,Defra,diffusion tube,2023,23.0,435712.0,386622.0,roadside
+UUNN_UKA00779,UUNN_SHEF_007,Urban Traffic,Sheffield,Defra,diffusion tube,2023,29.0,435019.0,387998.0,roadside
+UUNN_UKA00779,UUNN_SHEF_007,Urban Traffic,Sheffield,Defra,diffusion tube,2024,27.0,435019.0,387998.0,roadside
+UUNN_UKA00781,UUNN_SHEF_009,Urban Traffic,Sheffield,Defra,diffusion tube,2023,30.0,435796.0,386364.0,roadside
+UUNN_UKA00781,UUNN_SHEF_009,Urban Traffic,Sheffield,Defra,diffusion tube,2024,29.0,435796.0,386364.0,roadside
+UUNN_UKA00783,UUNN_SOOS_002,Urban Traffic,Southend-on-Sea,Defra,diffusion tube,2023,24.0,584451.0,188222.0,roadside
+UUNN_UKA00784,UUNN_SOOS_003,Urban Traffic,Southend-on-Sea,Defra,diffusion tube,2023,23.0,585389.0,188291.0,roadside
+UUNN_UKA00784,UUNN_SOOS_003,Urban Traffic,Southend-on-Sea,Defra,diffusion tube,2024,21.0,585389.0,188291.0,roadside
+UUNN_UKA00786,UUNN_SOOS_005,Urban Traffic,Southend-on-Sea,Defra,diffusion tube,2023,19.0,586097.0,187950.0,roadside
+UUNN_UKA00786,UUNN_SOOS_005,Urban Traffic,Southend-on-Sea,Defra,diffusion tube,2024,17.0,586097.0,187950.0,roadside
+UUNN_UKA00787,UUNN_SOOS_006,Urban Traffic,Southend-on-Sea,Defra,diffusion tube,2023,28.0,587181.0,187732.0,roadside
+UUNN_UKA00787,UUNN_SOOS_006,Urban Traffic,Southend-on-Sea,Defra,diffusion tube,2024,25.0,587181.0,187732.0,roadside
+UUNN_UKA00789,UUNN_STOC_001,Urban Traffic,Stockport,Defra,diffusion tube,2023,23.0,388109.0,390398.0,roadside
+UUNN_UKA00789,UUNN_STOC_001,Urban Traffic,Stockport,Defra,diffusion tube,2024,23.0,388109.0,390398.0,roadside
+UUNN_UKA00790,UUNN_STOC_002,Urban Traffic,Stockport,Defra,diffusion tube,2023,15.0,390792.0,388085.0,roadside
+UUNN_UKA00790,UUNN_STOC_002,Urban Traffic,Stockport,Defra,diffusion tube,2024,16.0,390792.0,388085.0,roadside
+UUNN_UKA00796,UUNN_STOC_008,Urban Traffic,Stockport,Defra,diffusion tube,2023,29.0,389300.0,390286.0,roadside
+UUNN_UKA00796,UUNN_STOC_008,Urban Traffic,Stockport,Defra,diffusion tube,2024,27.0,389300.0,390286.0,roadside
+UUNN_UKA00797,UUNN_STOC_009,Urban Traffic,Stockport,Defra,diffusion tube,2023,36.0,389069.0,390428.0,roadside
+UUNN_UKA00797,UUNN_STOC_009,Urban Traffic,Stockport,Defra,diffusion tube,2024,34.0,389069.0,390428.0,roadside
+UUNN_UKA00798,UUNN_STOC_010,Urban Traffic,Stockport,Defra,diffusion tube,2023,19.0,390032.0,391298.0,roadside
+UUNN_UKA00798,UUNN_STOC_010,Urban Traffic,Stockport,Defra,diffusion tube,2024,19.0,390032.0,391298.0,roadside
+UUNN_UKA00799,UUNN_STOC_011,Urban Traffic,Stockport,Defra,diffusion tube,2023,30.0,390357.0,391111.0,roadside
+UUNN_UKA00799,UUNN_STOC_011,Urban Traffic,Stockport,Defra,diffusion tube,2024,29.0,390357.0,391111.0,roadside
+UUNN_UKA00800,UUNN_TAME_001,Urban Traffic,Tameside,Defra,diffusion tube,2023,28.0,391614.0,395554.0,roadside
+UUNN_UKA00800,UUNN_TAME_001,Urban Traffic,Tameside,Defra,diffusion tube,2024,25.0,391614.0,395554.0,roadside
+UUNN_UKA00801,UUNN_TAME_002,Urban Traffic,Tameside,Defra,diffusion tube,2023,26.0,390328.0,395636.0,roadside
+UUNN_UKA00801,UUNN_TAME_002,Urban Traffic,Tameside,Defra,diffusion tube,2024,24.0,390328.0,395636.0,roadside
+UUNN_UKA00804,UUNN_TAME_005,Urban Traffic,Tameside,Defra,diffusion tube,2023,33.0,392958.0,398474.0,roadside
+UUNN_UKA00804,UUNN_TAME_005,Urban Traffic,Tameside,Defra,diffusion tube,2024,30.0,392958.0,398474.0,roadside
+UUNN_UKA00805,UUNN_TAME_006,Urban Traffic,Tameside,Defra,diffusion tube,2023,27.0,393509.0,398737.0,roadside
+UUNN_UKA00805,UUNN_TAME_006,Urban Traffic,Tameside,Defra,diffusion tube,2024,25.0,393509.0,398737.0,roadside
+UUNN_UKA00807,UUNN_TAME_008,Urban Traffic,Tameside,Defra,diffusion tube,2023,29.0,391366.0,395508.0,roadside
+UUNN_UKA00807,UUNN_TAME_008,Urban Traffic,Tameside,Defra,diffusion tube,2024,27.0,391366.0,395508.0,roadside
+UUNN_UKA00809,UUNN_TRAF_001,Urban Traffic,Trafford,Defra,diffusion tube,2023,25.0,379284.0,394200.0,roadside
+UUNN_UKA00809,UUNN_TRAF_001,Urban Traffic,Trafford,Defra,diffusion tube,2024,24.0,379284.0,394200.0,roadside
+UUNN_UKA00810,UUNN_TRAF_002,Urban Traffic,Trafford,Defra,diffusion tube,2023,18.0,379905.0,394671.0,roadside
+UUNN_UKA00810,UUNN_TRAF_002,Urban Traffic,Trafford,Defra,diffusion tube,2024,18.0,379905.0,394671.0,roadside
+UUNN_UKA00811,UUNN_TRAF_003,Urban Traffic,Trafford,Defra,diffusion tube,2023,24.0,380434.0,395619.0,roadside
+UUNN_UKA00811,UUNN_TRAF_003,Urban Traffic,Trafford,Defra,diffusion tube,2024,23.0,380434.0,395619.0,roadside
+UUNN_UKA00812,UUNN_TRAF_004,Urban Traffic,Trafford,Defra,diffusion tube,2023,35.0,378177.0,396654.0,roadside
+UUNN_UKA00812,UUNN_TRAF_004,Urban Traffic,Trafford,Defra,diffusion tube,2024,33.0,378177.0,396654.0,roadside
+UUNN_UKA00813,UUNN_WIGA_001,Urban Traffic,Wigan,Defra,diffusion tube,2023,30.0,358488.0,405641.0,roadside
+UUNN_UKA00813,UUNN_WIGA_001,Urban Traffic,Wigan,Defra,diffusion tube,2024,27.0,358488.0,405641.0,roadside
+UUNN_UKA00826,UUNN_BCPO_001,Urban Traffic,Bournemouth Christchurch and Poole,Defra,diffusion tube,2023,29.0,411524.0,93555.0,roadside
+UUNN_UKA00826,UUNN_BCPO_001,Urban Traffic,Bournemouth Christchurch and Poole,Defra,diffusion tube,2024,27.0,411524.0,93555.0,roadside
+UUNN_UKA00827,UUNN_BIRM_007,Urban Traffic,Birmingham,Defra,diffusion tube,2023,27.0,406930.0,285465.0,roadside
+UUNN_UKA00827,UUNN_BIRM_007,Urban Traffic,Birmingham,Defra,diffusion tube,2024,26.0,406930.0,285465.0,roadside
+UUNN_UKA00828,UUNN_BOLS_001,Urban Traffic,Bolsover,Defra,diffusion tube,2023,35.0,445575.0,356528.0,roadside
+UUNN_UKA00828,UUNN_BOLS_001,Urban Traffic,Bolsover,Defra,diffusion tube,2024,32.0,445575.0,356528.0,roadside
+UUNN_UKA00829,UUNN_BRAD_001,Urban Traffic,Bradford,Defra,diffusion tube,2023,24.0,417012.0,430264.0,roadside
+UUNN_UKA00829,UUNN_BRAD_001,Urban Traffic,Bradford,Defra,diffusion tube,2024,23.0,417012.0,430264.0,roadside
+UUNN_UKA00830,UUNN_BRAD_002,Urban Traffic,Bradford,Defra,diffusion tube,2023,26.0,416907.0,432851.0,roadside
+UUNN_UKA00830,UUNN_BRAD_002,Urban Traffic,Bradford,Defra,diffusion tube,2024,27.0,416907.0,432851.0,roadside
+UUNN_UKA00831,UUNN_BRAD_003,Urban Traffic,Bradford,Defra,diffusion tube,2023,22.0,416148.0,434774.0,roadside
+UUNN_UKA00831,UUNN_BRAD_003,Urban Traffic,Bradford,Defra,diffusion tube,2024,22.0,416148.0,434774.0,roadside
+UUNN_UKA00833,UUNN_BRAD_005,Urban Traffic,Bradford,Defra,diffusion tube,2024,32.0,416986.0,433305.0,roadside
+UUNN_UKA00834,UUNN_BRAD_006,Urban Traffic,Bradford,Defra,diffusion tube,2023,31.0,416888.0,433496.0,roadside
+UUNN_UKA00834,UUNN_BRAD_006,Urban Traffic,Bradford,Defra,diffusion tube,2024,30.0,416888.0,433496.0,roadside
+UUNN_UKA00835,UUNN_BROX_001,Urban Traffic,Broxbourne,Defra,diffusion tube,2023,32.0,536243.0,200142.0,roadside
+UUNN_UKA00835,UUNN_BROX_001,Urban Traffic,Broxbourne,Defra,diffusion tube,2024,30.0,536243.0,200142.0,roadside
+UUNN_UKA00837,UUNN_BROX_003,Urban Traffic,Broxbourne,Defra,diffusion tube,2023,26.0,536086.0,200634.0,roadside
+UUNN_UKA00838,UUNN_BROX_004,Urban Traffic,Enfield,Defra,diffusion tube,2023,32.0,536034.0,199903.0,roadside
+UUNN_UKA00838,UUNN_BROX_004,Urban Traffic,Enfield,Defra,diffusion tube,2024,29.0,536034.0,199903.0,roadside
+UUNN_UKA00839,UUNN_BROX_005,Urban Traffic,Broxbourne,Defra,diffusion tube,2023,29.0,537185.0,200436.0,roadside
+UUNN_UKA00839,UUNN_BROX_005,Urban Traffic,Broxbourne,Defra,diffusion tube,2024,27.0,537185.0,200436.0,roadside
+UUNN_UKA00840,UUNN_BURY_008,Urban Traffic,Bury,Defra,diffusion tube,2023,30.0,380982.0,404822.0,roadside
+UUNN_UKA00840,UUNN_BURY_008,Urban Traffic,Bury,Defra,diffusion tube,2024,29.0,380982.0,404822.0,roadside
+UUNN_UKA00841,UUNN_DERB_003,Urban Traffic,Derby,Defra,diffusion tube,2023,35.0,435560.0,335636.0,roadside
+UUNN_UKA00841,UUNN_DERB_003,Urban Traffic,Derby,Defra,diffusion tube,2024,33.0,435560.0,335636.0,roadside
+UUNN_UKA00842,UUNN_DERB_004,Urban Traffic,Derby,Defra,diffusion tube,2023,22.0,433011.0,336597.0,roadside
+UUNN_UKA00842,UUNN_DERB_004,Urban Traffic,Derby,Defra,diffusion tube,2024,21.0,433011.0,336597.0,roadside
+UUNN_UKA00843,UUNN_DUDL_001,Urban Traffic,Dudley,Defra,diffusion tube,2023,31.0,389145.0,286923.0,roadside
+UUNN_UKA00843,UUNN_DUDL_001,Urban Traffic,Dudley,Defra,diffusion tube,2024,29.0,389145.0,286923.0,roadside
+UUNN_UKA00849,UUNN_EHER_001,Urban Traffic,East Hertfordshire,Defra,diffusion tube,2023,14.0,532257.0,212527.0,roadside
+UUNN_UKA00849,UUNN_EHER_001,Urban Traffic,East Hertfordshire,Defra,diffusion tube,2024,14.0,532257.0,212527.0,roadside
+UUNN_UKA00854,UUNN_HERT_002,Urban Traffic,Welwyn Hatfield,Defra,diffusion tube,2023,21.0,526076.0,202197.0,roadside
+UUNN_UKA00854,UUNN_HERT_002,Urban Traffic,Welwyn Hatfield,Defra,diffusion tube,2024,19.0,526076.0,202197.0,roadside
+UUNN_UKA00855,UUNN_HERT_003,Urban Traffic,Hertsmere,Defra,diffusion tube,2023,28.0,526119.0,200732.0,roadside
+UUNN_UKA00855,UUNN_HERT_003,Urban Traffic,Hertsmere,Defra,diffusion tube,2024,24.0,526119.0,200732.0,roadside
+UUNN_UKA00856,UUNN_HIGH_001,Urban Traffic,Tameside,Defra,diffusion tube,2023,26.0,400767.0,396347.0,roadside
+UUNN_UKA00856,UUNN_HIGH_001,Urban Traffic,Tameside,Defra,diffusion tube,2024,23.0,400767.0,396347.0,roadside
+UUNN_UKA00857,UUNN_LEED_006,Urban Traffic,Leeds,Defra,diffusion tube,2023,33.0,428754.0,433233.0,roadside
+UUNN_UKA00857,UUNN_LEED_006,Urban Traffic,Leeds,Defra,diffusion tube,2024,30.0,428754.0,433233.0,roadside
+UUNN_UKA00858,UUNN_LEED_007,Urban Traffic,Leeds,Defra,diffusion tube,2023,38.0,428620.0,432828.0,roadside
+UUNN_UKA00858,UUNN_LEED_007,Urban Traffic,Leeds,Defra,diffusion tube,2024,36.0,428620.0,432828.0,roadside
+UUNN_UKA00859,UUNN_LEIC_001,Urban Traffic,Leicester,Defra,diffusion tube,2023,34.0,458495.0,304938.0,roadside
+UUNN_UKA00859,UUNN_LEIC_001,Urban Traffic,Leicester,Defra,diffusion tube,2024,30.0,458495.0,304938.0,roadside
+UUNN_UKA00860,UUNN_LEIC_002,Urban Traffic,Leicester,Defra,diffusion tube,2024,26.0,457981.0,304388.0,roadside
+UUNN_UKA00861,UUNN_LEIC_003,Urban Traffic,Leicester,Defra,diffusion tube,2023,37.0,458790.0,305146.0,roadside
+UUNN_UKA00861,UUNN_LEIC_003,Urban Traffic,Leicester,Defra,diffusion tube,2024,33.0,458790.0,305146.0,roadside
+UUNN_UKA00862,UUNN_LIVE_001,Urban Traffic,Liverpool,Defra,diffusion tube,2023,24.0,335410.0,393206.0,roadside
+UUNN_UKA00862,UUNN_LIVE_001,Urban Traffic,Liverpool,Defra,diffusion tube,2024,23.0,335410.0,393206.0,roadside
+UUNN_UKA00863,UUNN_LIVE_002,Urban Traffic,Liverpool,Defra,diffusion tube,2023,24.0,334286.0,389997.0,roadside
+UUNN_UKA00864,UUNN_LIVE_003,Urban Traffic,Liverpool,Defra,diffusion tube,2023,30.0,335759.0,390906.0,roadside
+UUNN_UKA00864,UUNN_LIVE_003,Urban Traffic,Liverpool,Defra,diffusion tube,2024,30.0,335759.0,390906.0,roadside
+UUNN_UKA00865,UUNN_LIVE_004,Urban Traffic,Liverpool,Defra,diffusion tube,2023,30.0,335397.0,390689.0,roadside
+UUNN_UKA00865,UUNN_LIVE_004,Urban Traffic,Liverpool,Defra,diffusion tube,2024,30.0,335397.0,390689.0,roadside
+UUNN_UKA00866,UUNN_LIVE_005,Urban Traffic,Liverpool,Defra,diffusion tube,2023,28.0,335672.0,390662.0,roadside
+UUNN_UKA00866,UUNN_LIVE_005,Urban Traffic,Liverpool,Defra,diffusion tube,2024,28.0,335672.0,390662.0,roadside
+UUNN_UKA00867,UUNN_LIVE_006,Urban Traffic,Liverpool,Defra,diffusion tube,2023,37.0,335018.0,390364.0,roadside
+UUNN_UKA00867,UUNN_LIVE_006,Urban Traffic,Liverpool,Defra,diffusion tube,2024,36.0,335018.0,390364.0,roadside
+UUNN_UKA00868,UUNN_LIVE_007,Urban Traffic,Liverpool,Defra,diffusion tube,2023,33.0,334786.0,390872.0,roadside
+UUNN_UKA00868,UUNN_LIVE_007,Urban Traffic,Liverpool,Defra,diffusion tube,2024,30.0,334786.0,390872.0,roadside
+UUNN_UKA00869,UUNN_LIVE_008,Urban Traffic,Liverpool,Defra,diffusion tube,2023,36.0,334352.0,390581.0,roadside
+UUNN_UKA00869,UUNN_LIVE_008,Urban Traffic,Liverpool,Defra,diffusion tube,2024,34.0,334352.0,390581.0,roadside
+UUNN_UKA00870,UUNN_LIVE_009,Urban Traffic,Liverpool,Defra,diffusion tube,2023,31.0,335636.0,391004.0,roadside
+UUNN_UKA00870,UUNN_LIVE_009,Urban Traffic,Liverpool,Defra,diffusion tube,2024,29.0,335636.0,391004.0,roadside
+UUNN_UKA00872,UUNN_LIVE_011,Urban Traffic,Liverpool,Defra,diffusion tube,2023,43.0,336329.0,396629.0,roadside
+UUNN_UKA00872,UUNN_LIVE_011,Urban Traffic,Liverpool,Defra,diffusion tube,2024,39.0,336329.0,396629.0,roadside
+UUNN_UKA00873,UUNN_LIVE_012,Urban Traffic,Liverpool,Defra,diffusion tube,2023,30.0,339636.0,391182.0,roadside
+UUNN_UKA00873,UUNN_LIVE_012,Urban Traffic,Liverpool,Defra,diffusion tube,2024,29.0,339636.0,391182.0,roadside
+UUNN_UKA00874,UUNN_LIVE_013,Urban Traffic,Liverpool,Defra,diffusion tube,2023,40.0,337219.0,391017.0,roadside
+UUNN_UKA00874,UUNN_LIVE_013,Urban Traffic,Liverpool,Defra,diffusion tube,2024,40.0,337219.0,391017.0,roadside
+UUNN_UKA00875,UUNN_LIVE_014,Urban Traffic,Liverpool,Defra,diffusion tube,2023,36.0,335169.0,390039.0,roadside
+UUNN_UKA00875,UUNN_LIVE_014,Urban Traffic,Liverpool,Defra,diffusion tube,2024,35.0,335169.0,390039.0,roadside
+UUNN_UKA00876,UUNN_LIVE_015,Urban Traffic,Liverpool,Defra,diffusion tube,2023,33.0,340439.0,390329.0,roadside
+UUNN_UKA00876,UUNN_LIVE_015,Urban Traffic,Liverpool,Defra,diffusion tube,2024,29.0,340439.0,390329.0,roadside
+UUNN_UKA00877,UUNN_LIVE_016,Urban Traffic,Liverpool,Defra,diffusion tube,2023,32.0,336437.0,394674.0,roadside
+UUNN_UKA00877,UUNN_LIVE_016,Urban Traffic,Liverpool,Defra,diffusion tube,2024,29.0,336437.0,394674.0,roadside
+UUNN_UKA00878,UUNN_LIVE_017,Urban Traffic,Liverpool,Defra,diffusion tube,2023,23.0,336450.0,390958.0,roadside
+UUNN_UKA00878,UUNN_LIVE_017,Urban Traffic,Liverpool,Defra,diffusion tube,2024,23.0,336450.0,390958.0,roadside
+UUNN_UKA00879,UUNN_LIVE_018,Urban Traffic,Liverpool,Defra,diffusion tube,2023,26.0,338491.0,390776.0,roadside
+UUNN_UKA00879,UUNN_LIVE_018,Urban Traffic,Liverpool,Defra,diffusion tube,2024,25.0,338491.0,390776.0,roadside
+UUNN_UKA00880,UUNN_LIVE_019,Urban Traffic,Liverpool,Defra,diffusion tube,2024,26.0,335781.0,390632.0,roadside
+UUNN_UKA00882,UUNN_LIVE_021,Urban Traffic,Liverpool,Defra,diffusion tube,2023,33.0,334210.0,390255.0,roadside
+UUNN_UKA00882,UUNN_LIVE_021,Urban Traffic,Liverpool,Defra,diffusion tube,2024,33.0,334210.0,390255.0,roadside
+UUNN_UKA00883,UUNN_MAID_001,Urban Traffic,Maidstone,Defra,diffusion tube,2023,18.0,574770.0,156590.0,roadside
+UUNN_UKA00884,UUNN_MANC_024,Urban Traffic,Manchester,Defra,diffusion tube,2023,29.0,383719.0,398442.0,roadside
+UUNN_UKA00884,UUNN_MANC_024,Urban Traffic,Manchester,Defra,diffusion tube,2024,26.0,383719.0,398442.0,roadside
+UUNN_UKA00885,UUNN_MANC_025,Urban Traffic,Manchester,Defra,diffusion tube,2024,32.0,383987.0,399202.0,roadside
+UUNN_UKA00887,UUNN_MANC_027,Urban Traffic,Manchester,Defra,diffusion tube,2023,45.0,384067.0,398795.0,roadside
+UUNN_UKA00887,UUNN_MANC_027,Urban Traffic,Manchester,Defra,diffusion tube,2024,39.0,384067.0,398795.0,roadside
+UUNN_UKA00888,UUNN_MANC_028,Urban Traffic,Manchester,Defra,diffusion tube,2023,40.0,384401.0,398817.0,roadside
+UUNN_UKA00888,UUNN_MANC_028,Urban Traffic,Manchester,Defra,diffusion tube,2024,38.0,384401.0,398817.0,roadside
+UUNN_UKA00889,UUNN_MANC_029,Urban Traffic,Manchester,Defra,diffusion tube,2023,54.0,384503.0,398352.0,roadside
+UUNN_UKA00889,UUNN_MANC_029,Urban Traffic,Manchester,Defra,diffusion tube,2024,50.0,384503.0,398352.0,roadside
+UUNN_UKA00890,UUNN_MANC_030,Urban Traffic,Manchester,Defra,diffusion tube,2023,31.0,383689.0,399082.0,roadside
+UUNN_UKA00890,UUNN_MANC_030,Urban Traffic,Manchester,Defra,diffusion tube,2024,29.0,383689.0,399082.0,roadside
+UUNN_UKA00891,UUNN_NEWC_003,Urban Traffic,Newcastle upon Tyne,Defra,diffusion tube,2023,29.0,419234.0,565799.0,roadside
+UUNN_UKA00891,UUNN_NEWC_003,Urban Traffic,Newcastle upon Tyne,Defra,diffusion tube,2024,26.0,419234.0,565799.0,roadside
+UUNN_UKA00892,UUNN_NOTT_002,Urban Traffic,Nottingham,Defra,diffusion tube,2023,29.0,454750.0,338575.0,roadside
+UUNN_UKA00892,UUNN_NOTT_002,Urban Traffic,Nottingham,Defra,diffusion tube,2024,27.0,454750.0,338575.0,roadside
+UUNN_UKA00893,UUNN_NOTT_003,Urban Traffic,Nottingham,Defra,diffusion tube,2023,25.0,453717.0,338665.0,roadside
+UUNN_UKA00893,UUNN_NOTT_003,Urban Traffic,Nottingham,Defra,diffusion tube,2024,23.0,453717.0,338665.0,roadside
+UUNN_UKA00894,UUNN_NOTT_004,Urban Traffic,Nottingham,Defra,diffusion tube,2023,27.0,455804.0,337607.0,roadside
+UUNN_UKA00894,UUNN_NOTT_004,Urban Traffic,Nottingham,Defra,diffusion tube,2024,25.0,455804.0,337607.0,roadside
+UUNN_UKA00895,UUNN_OLDH_004,Urban Traffic,Oldham,Defra,diffusion tube,2023,26.0,389231.0,403020.0,roadside
+UUNN_UKA00895,UUNN_OLDH_004,Urban Traffic,Oldham,Defra,diffusion tube,2024,24.0,389231.0,403020.0,roadside
+UUNN_UKA00896,UUNN_OLDH_005,Urban Traffic,Oldham,Defra,diffusion tube,2023,29.0,390512.0,402500.0,roadside
+UUNN_UKA00896,UUNN_OLDH_005,Urban Traffic,Oldham,Defra,diffusion tube,2024,26.0,390512.0,402500.0,roadside
+UUNN_UKA00897,UUNN_OXFO_001,Urban Traffic,Oxford,Defra,diffusion tube,2023,15.0,452891.0,206267.0,roadside
+UUNN_UKA00897,UUNN_OXFO_001,Urban Traffic,Oxford,Defra,diffusion tube,2024,12.0,452891.0,206267.0,roadside
+UUNN_UKA00898,UUNN_PLYM_001,Urban Traffic,Plymouth,Defra,diffusion tube,2023,20.0,251476.0,56878.0,roadside
+UUNN_UKA00898,UUNN_PLYM_001,Urban Traffic,Plymouth,Defra,diffusion tube,2024,19.0,251476.0,56878.0,roadside
+UUNN_UKA00900,UUNN_PORT_002,Urban Traffic,Portsmouth,Defra,diffusion tube,2024,32.0,463907.0,100513.0,roadside
+UUNN_UKA00903,UUNN_READ_003,Urban Traffic,Reading,Defra,diffusion tube,2023,27.0,470856.0,173501.0,roadside
+UUNN_UKA00903,UUNN_READ_003,Urban Traffic,Reading,Defra,diffusion tube,2024,27.0,470856.0,173501.0,roadside
+UUNN_UKA00905,UUNN_SALF_013,Urban Traffic,Salford,Defra,diffusion tube,2023,26.0,383754.0,398720.0,roadside
+UUNN_UKA00905,UUNN_SALF_013,Urban Traffic,Salford,Defra,diffusion tube,2024,25.0,383754.0,398720.0,roadside
+UUNN_UKA00906,UUNN_SALF_014,Urban Traffic,Salford,Defra,diffusion tube,2023,35.0,382980.0,398451.0,roadside
+UUNN_UKA00906,UUNN_SALF_014,Urban Traffic,Salford,Defra,diffusion tube,2024,33.0,382980.0,398451.0,roadside
+UUNN_UKA00908,UUNN_SGLO_001,Urban Traffic,South Gloucestershire,Defra,diffusion tube,2023,25.0,364062.0,178429.0,roadside
+UUNN_UKA00908,UUNN_SGLO_001,Urban Traffic,South Gloucestershire,Defra,diffusion tube,2024,23.0,364062.0,178429.0,roadside
+UUNN_UKA00909,UUNN_SHEF_012,Urban Traffic,Sheffield,Defra,diffusion tube,2023,34.0,435551.0,386631.0,roadside
+UUNN_UKA00909,UUNN_SHEF_012,Urban Traffic,Sheffield,Defra,diffusion tube,2024,32.0,435551.0,386631.0,roadside
+UUNN_UKA00910,UUNN_SHEF_013,Urban Traffic,Sheffield,Defra,diffusion tube,2023,40.0,435800.0,386635.0,roadside
+UUNN_UKA00910,UUNN_SHEF_013,Urban Traffic,Sheffield,Defra,diffusion tube,2024,37.0,435800.0,386635.0,roadside
+UUNN_UKA00911,UUNN_SHEF_014,Urban Traffic,Sheffield,Defra,diffusion tube,2023,29.0,435571.0,386484.0,roadside
+UUNN_UKA00911,UUNN_SHEF_014,Urban Traffic,Sheffield,Defra,diffusion tube,2024,26.0,435571.0,386484.0,roadside
+UUNN_UKA00912,UUNN_SHEF_015,Urban Traffic,Sheffield,Defra,diffusion tube,2023,33.0,435645.0,388191.0,roadside
+UUNN_UKA00912,UUNN_SHEF_015,Urban Traffic,Sheffield,Defra,diffusion tube,2024,30.0,435645.0,388191.0,roadside
+UUNN_UKA00913,UUNN_SHEF_010,Urban Traffic,Sheffield,Defra,diffusion tube,2023,36.0,435745.0,386707.0,roadside
+UUNN_UKA00913,UUNN_SHEF_010,Urban Traffic,Sheffield,Defra,diffusion tube,2024,32.0,435745.0,386707.0,roadside
+UUNN_UKA00914,UUNN_SHEF_011,Urban Traffic,Sheffield,Defra,diffusion tube,2023,24.0,435513.0,386540.0,roadside
+UUNN_UKA00914,UUNN_SHEF_011,Urban Traffic,Sheffield,Defra,diffusion tube,2024,22.0,435513.0,386540.0,roadside
+UUNN_UKA00915,UUNN_STOC_012,Urban Traffic,Stockport,Defra,diffusion tube,2023,27.0,388711.0,390434.0,roadside
+UUNN_UKA00915,UUNN_STOC_012,Urban Traffic,Stockport,Defra,diffusion tube,2024,26.0,388711.0,390434.0,roadside
+UUNN_UKA00916,UUNN_STOK_002,Urban Traffic,Stoke-on-Trent,Defra,diffusion tube,2023,27.0,386517.0,346982.0,roadside
+UUNN_UKA00916,UUNN_STOK_002,Urban Traffic,Stoke-on-Trent,Defra,diffusion tube,2024,25.0,386517.0,346982.0,roadside
+UUNN_UKA00919,UUNN_STOK_005,Urban Traffic,Stoke-on-Trent,Defra,diffusion tube,2023,24.0,388662.0,346755.0,roadside
+UUNN_UKA00919,UUNN_STOK_005,Urban Traffic,Stoke-on-Trent,Defra,diffusion tube,2024,23.0,388662.0,346755.0,roadside
+UUNN_UKA00920,UUNN_STOK_006,Urban Traffic,Stoke-on-Trent,Defra,diffusion tube,2023,34.0,389215.0,345050.0,roadside
+UUNN_UKA00920,UUNN_STOK_006,Urban Traffic,Stoke-on-Trent,Defra,diffusion tube,2024,31.0,389215.0,345050.0,roadside
+UUNN_UKA00921,UUNN_STOK_007,Urban Traffic,Stoke-on-Trent,Defra,diffusion tube,2023,22.0,389584.0,344350.0,roadside
+UUNN_UKA00921,UUNN_STOK_007,Urban Traffic,Stoke-on-Trent,Defra,diffusion tube,2024,21.0,389584.0,344350.0,roadside
+UUNN_UKA00922,UUNN_STOK_008,Urban Traffic,Stoke-on-Trent,Defra,diffusion tube,2023,27.0,388039.0,345277.0,roadside
+UUNN_UKA00922,UUNN_STOK_008,Urban Traffic,Stoke-on-Trent,Defra,diffusion tube,2024,26.0,388039.0,345277.0,roadside
+UUNN_UKA00923,UUNN_STOK_011,Urban Traffic,Stoke-on-Trent,Defra,diffusion tube,2023,19.0,389073.0,347563.0,roadside
+UUNN_UKA00923,UUNN_STOK_011,Urban Traffic,Stoke-on-Trent,Defra,diffusion tube,2024,19.0,389073.0,347563.0,roadside
+UUNN_UKA00927,UUNN_STOK_015,Urban Traffic,Stoke-on-Trent,Defra,diffusion tube,2023,20.0,389245.0,347629.0,roadside
+UUNN_UKA00927,UUNN_STOK_015,Urban Traffic,Stoke-on-Trent,Defra,diffusion tube,2024,19.0,389245.0,347629.0,roadside
+UUNN_UKA00928,UUNN_STOK_016,Urban Traffic,Newcastle-under-Lyme,Defra,diffusion tube,2023,27.0,385923.0,346582.0,roadside
+UUNN_UKA00928,UUNN_STOK_016,Urban Traffic,Newcastle-under-Lyme,Defra,diffusion tube,2024,25.0,385923.0,346582.0,roadside
+UUNN_UKA00929,UUNN_VOWH_001,Urban Traffic,Vale of White Horse,Defra,diffusion tube,2023,45.0,449019.0,205705.0,roadside
+UUNN_UKA00929,UUNN_VOWH_001,Urban Traffic,Vale of White Horse,Defra,diffusion tube,2024,40.0,449019.0,205705.0,roadside
+UUNN_UKA00930,UUNN_WELW_001,Urban Traffic,Welwyn Hatfield,Defra,diffusion tube,2023,25.0,521309.0,208214.0,roadside
+UUNN_UKA00930,UUNN_WELW_001,Urban Traffic,Welwyn Hatfield,Defra,diffusion tube,2024,22.0,521309.0,208214.0,roadside
+UUNN_UKA00964,UUNN_BROX_006,Urban Traffic,Broxbourne,Defra,diffusion tube,2023,26.0,535347.0,202657.0,roadside
+UUNN_UKA00964,UUNN_BROX_006,Urban Traffic,Broxbourne,Defra,diffusion tube,2024,23.0,535347.0,202657.0,roadside
+UUNN_UKA00965,UUNN_LEED_008,Urban Traffic,Leeds,Defra,diffusion tube,2023,30.0,428792.0,433320.0,roadside
+UUNN_UKA00966,UUNN_MANC_031,Urban Traffic,Manchester,Defra,diffusion tube,2023,34.0,382329.0,389165.0,roadside
+UUNN_UKA00966,UUNN_MANC_031,Urban Traffic,Manchester,Defra,diffusion tube,2024,32.0,382329.0,389165.0,roadside
+UUNN_UKA00967,UUNN_SALF_015,Urban Traffic,Salford,Defra,diffusion tube,2024,26.0,382745.0,398531.0,roadside
+UUNN_UKA00968,UUNN_STOK_017,Urban Traffic,Stoke-on-Trent,Defra,diffusion tube,2023,28.0,391549.0,342819.0,roadside
+UUNN_UKA00968,UUNN_STOK_017,Urban Traffic,Stoke-on-Trent,Defra,diffusion tube,2024,26.0,391549.0,342819.0,roadside
+UUNN_UKA00976,UUNN_BASI_002,Urban Traffic,Basildon,Defra,diffusion tube,2023,39.0,568266.0,190028.0,roadside
+UUNN_UKA00976,UUNN_BASI_002,Urban Traffic,Basildon,Defra,diffusion tube,2024,33.0,568266.0,190028.0,roadside
+UUNN_UKA00977,UUNN_BASI_003,Urban Traffic,Basildon,Defra,diffusion tube,2023,27.0,569258.0,190127.0,roadside
+UUNN_UKA00977,UUNN_BASI_003,Urban Traffic,Basildon,Defra,diffusion tube,2024,24.0,569258.0,190127.0,roadside
+UUNN_UKA00978,UUNN_BASI_005,Urban Traffic,Basildon,Defra,diffusion tube,2023,22.0,573152.0,190087.0,roadside
+UUNN_UKA00978,UUNN_BASI_005,Urban Traffic,Basildon,Defra,diffusion tube,2024,20.0,573152.0,190087.0,roadside
+UUNN_UKA00979,UUNN_BASI_007,Urban Traffic,Basildon,Defra,diffusion tube,2023,24.0,573061.0,188445.0,roadside
+UUNN_UKA00979,UUNN_BASI_007,Urban Traffic,Basildon,Defra,diffusion tube,2024,22.0,573061.0,188445.0,roadside
+UUNN_UKA00980,UUNN_BASI_008,Urban Traffic,Basildon,Defra,diffusion tube,2024,16.0,568740.0,190306.0,roadside
+UUNN_UKA00981,UUNN_BASI_009,Urban Traffic,Basildon,Defra,diffusion tube,2023,25.0,577179.0,189927.0,roadside
+UUNN_UKA00981,UUNN_BASI_009,Urban Traffic,Basildon,Defra,diffusion tube,2024,22.0,577179.0,189927.0,roadside
+UUNN_UKA00982,UUNN_BIRM_008,Urban Traffic,Birmingham,Defra,diffusion tube,2023,39.0,407161.0,287599.0,roadside
+UUNN_UKA00982,UUNN_BIRM_008,Urban Traffic,Birmingham,Defra,diffusion tube,2024,36.0,407161.0,287599.0,roadside
+UUNN_UKA00983,UUNN_BIRM_009,Urban Traffic,Birmingham,Defra,diffusion tube,2023,33.0,407783.0,288091.0,roadside
+UUNN_UKA00983,UUNN_BIRM_009,Urban Traffic,Birmingham,Defra,diffusion tube,2024,31.0,407783.0,288091.0,roadside
+UUNN_UKA00984,UUNN_BIRM_010,Urban Traffic,Birmingham,Defra,diffusion tube,2023,35.0,406193.0,285823.0,roadside
+UUNN_UKA00984,UUNN_BIRM_010,Urban Traffic,Birmingham,Defra,diffusion tube,2024,33.0,406193.0,285823.0,roadside
+UUNN_UKA00985,UUNN_BIRM_012,Urban Traffic,Birmingham,Defra,diffusion tube,2023,24.0,407535.0,287924.0,roadside
+UUNN_UKA00985,UUNN_BIRM_012,Urban Traffic,Birmingham,Defra,diffusion tube,2024,23.0,407535.0,287924.0,roadside
+UUNN_UKA00986,UUNN_BIRM_013,Urban Traffic,Birmingham,Defra,diffusion tube,2023,20.0,408492.0,289364.0,roadside
+UUNN_UKA00986,UUNN_BIRM_013,Urban Traffic,Birmingham,Defra,diffusion tube,2024,19.0,408492.0,289364.0,roadside
+UUNN_UKA00987,UUNN_BIRM_014,Urban Traffic,Birmingham,Defra,diffusion tube,2023,25.0,407602.0,288083.0,roadside
+UUNN_UKA00988,UUNN_BIRM_016,Urban Traffic,Birmingham,Defra,diffusion tube,2023,30.0,407485.0,288262.0,roadside
+UUNN_UKA00988,UUNN_BIRM_016,Urban Traffic,Birmingham,Defra,diffusion tube,2024,28.0,407485.0,288262.0,roadside
+UUNN_UKA00989,UUNN_BRAD_007,Urban Traffic,Bradford,Defra,diffusion tube,2023,35.0,415711.0,434609.0,roadside
+UUNN_UKA00990,UUNN_BRAD_008,Urban Traffic,Bradford,Defra,diffusion tube,2023,41.0,406507.0,441307.0,roadside
+UUNN_UKA00990,UUNN_BRAD_008,Urban Traffic,Bradford,Defra,diffusion tube,2024,39.0,406507.0,441307.0,roadside
+UUNN_UKA00991,UUNN_BRAD_009,Urban Traffic,Bradford,Defra,diffusion tube,2023,36.0,415937.0,433352.0,roadside
+UUNN_UKA00992,UUNN_BRAD_010,Urban Traffic,Bradford,Defra,diffusion tube,2023,34.0,413222.0,437714.0,roadside
+UUNN_UKA00992,UUNN_BRAD_010,Urban Traffic,Bradford,Defra,diffusion tube,2024,32.0,413222.0,437714.0,roadside
+UUNN_UKA00993,UUNN_BRAD_011,Urban Traffic,Bradford,Defra,diffusion tube,2023,32.0,415923.0,431086.0,roadside
+UUNN_UKA00993,UUNN_BRAD_011,Urban Traffic,Bradford,Defra,diffusion tube,2024,30.0,415923.0,431086.0,roadside
+UUNN_UKA00994,UUNN_BRIS_010,Urban Traffic,Bristol City of,Defra,diffusion tube,2023,31.0,359659.0,173688.0,roadside
+UUNN_UKA00994,UUNN_BRIS_010,Urban Traffic,Bristol City of,Defra,diffusion tube,2024,30.0,359659.0,173688.0,roadside
+UUNN_UKA00995,UUNN_BRIS_011,Urban Traffic,Bristol City of,Defra,diffusion tube,2023,38.0,357772.0,170500.0,roadside
+UUNN_UKA00995,UUNN_BRIS_011,Urban Traffic,Bristol City of,Defra,diffusion tube,2024,35.0,357772.0,170500.0,roadside
+UUNN_UKA00996,UUNN_BRIS_013,Urban Traffic,Bristol City of,Defra,diffusion tube,2023,17.0,357575.0,174435.0,roadside
+UUNN_UKA00996,UUNN_BRIS_013,Urban Traffic,Bristol City of,Defra,diffusion tube,2024,17.0,357575.0,174435.0,roadside
+UUNN_UKA00997,UUNN_BRIS_014,Urban Traffic,Bristol City of,Defra,diffusion tube,2023,34.0,359655.0,173144.0,roadside
+UUNN_UKA00997,UUNN_BRIS_014,Urban Traffic,Bristol City of,Defra,diffusion tube,2024,33.0,359655.0,173144.0,roadside
+UUNN_UKA00998,UUNN_BRIS_015,Urban Traffic,Bristol City of,Defra,diffusion tube,2023,25.0,358422.0,172622.0,roadside
+UUNN_UKA00998,UUNN_BRIS_015,Urban Traffic,Bristol City of,Defra,diffusion tube,2024,22.0,358422.0,172622.0,roadside
+UUNN_UKA00999,UUNN_BRIS_016,Urban Traffic,Bristol City of,Defra,diffusion tube,2023,21.0,362097.0,170593.0,roadside
+UUNN_UKA00999,UUNN_BRIS_016,Urban Traffic,Bristol City of,Defra,diffusion tube,2024,20.0,362097.0,170593.0,roadside
+UUNN_UKA01000,UUNN_BRIS_017,Urban Traffic,Bristol City of,Defra,diffusion tube,2023,30.0,358723.0,171704.0,roadside
+UUNN_UKA01000,UUNN_BRIS_017,Urban Traffic,Bristol City of,Defra,diffusion tube,2024,29.0,358723.0,171704.0,roadside
+UUNN_UKA01001,UUNN_CVTR_009,Urban Traffic,Coventry,Defra,diffusion tube,2024,41.0,432712.0,279227.0,roadside
+UUNN_UKA01002,UUNN_DERB_005,Urban Traffic,Derby,Defra,diffusion tube,2024,32.0,436670.0,336626.0,roadside
+UUNN_UKA01003,UUNN_FARE_001,Urban Traffic,Fareham,Defra,diffusion tube,2023,32.0,458447.0,106104.0,roadside
+UUNN_UKA01003,UUNN_FARE_001,Urban Traffic,Fareham,Defra,diffusion tube,2024,27.0,458447.0,106104.0,roadside
+UUNN_UKA01004,UUNN_FARE_002,Urban Traffic,Fareham,Defra,diffusion tube,2023,24.0,459551.0,106076.0,roadside
+UUNN_UKA01004,UUNN_FARE_002,Urban Traffic,Fareham,Defra,diffusion tube,2024,21.0,459551.0,106076.0,roadside
+UUNN_UKA01005,UUNN_LIVE_022,Urban Traffic,Liverpool,Defra,diffusion tube,2023,21.0,338899.0,392833.0,roadside
+UUNN_UKA01005,UUNN_LIVE_022,Urban Traffic,Liverpool,Defra,diffusion tube,2024,20.0,338899.0,392833.0,roadside
+UUNN_UKA01006,UUNN_LIVE_023,Urban Traffic,Liverpool,Defra,diffusion tube,2023,22.0,339215.0,390911.0,roadside
+UUNN_UKA01006,UUNN_LIVE_023,Urban Traffic,Liverpool,Defra,diffusion tube,2024,21.0,339215.0,390911.0,roadside
+UUNN_UKA01007,UUNN_NEWC_004,Urban Traffic,Newcastle upon Tyne,Defra,diffusion tube,2023,36.0,424987.0,564075.0,roadside
+UUNN_UKA01007,UUNN_NEWC_004,Urban Traffic,Newcastle upon Tyne,Defra,diffusion tube,2024,32.0,424987.0,564075.0,roadside
+UUNN_UKA01008,UUNN_NEWC_006,Urban Traffic,Newcastle upon Tyne,Defra,diffusion tube,2023,26.0,427345.0,566621.0,roadside
+UUNN_UKA01008,UUNN_NEWC_006,Urban Traffic,Newcastle upon Tyne,Defra,diffusion tube,2024,24.0,427345.0,566621.0,roadside
+UUNN_UKA01009,UUNN_NEWC_007,Urban Traffic,Newcastle upon Tyne,Defra,diffusion tube,2023,26.0,424608.0,563919.0,roadside
+UUNN_UKA01009,UUNN_NEWC_007,Urban Traffic,Newcastle upon Tyne,Defra,diffusion tube,2024,25.0,424608.0,563919.0,roadside
+UUNN_UKA01010,UUNN_NOTT_005,Urban Traffic,Nottingham,Defra,diffusion tube,2023,37.0,457563.0,339133.0,roadside
+UUNN_UKA01010,UUNN_NOTT_005,Urban Traffic,Nottingham,Defra,diffusion tube,2024,34.0,457563.0,339133.0,roadside
+UUNN_UKA01011,UUNN_NOTT_007,Urban Traffic,Nottingham,Defra,diffusion tube,2023,18.0,457107.0,342195.0,roadside
+UUNN_UKA01011,UUNN_NOTT_007,Urban Traffic,Nottingham,Defra,diffusion tube,2024,17.0,457107.0,342195.0,roadside
+UUNN_UKA01012,UUNN_NOTT_008,Urban Traffic,Nottingham,Defra,diffusion tube,2023,19.0,455643.0,340132.0,roadside
+UUNN_UKA01012,UUNN_NOTT_008,Urban Traffic,Nottingham,Defra,diffusion tube,2024,18.0,455643.0,340132.0,roadside
+UUNN_UKA01013,UUNN_NOTT_009,Urban Traffic,Nottingham,Defra,diffusion tube,2023,35.0,456539.0,340121.0,roadside
+UUNN_UKA01013,UUNN_NOTT_009,Urban Traffic,Nottingham,Defra,diffusion tube,2024,33.0,456539.0,340121.0,roadside
+UUNN_UKA01014,UUNN_NOTT_010,Urban Traffic,Nottingham,Defra,diffusion tube,2023,33.0,455528.0,342834.0,roadside
+UUNN_UKA01014,UUNN_NOTT_010,Urban Traffic,Nottingham,Defra,diffusion tube,2024,31.0,455528.0,342834.0,roadside
+UUNN_UKA01015,UUNN_NOTT_011,Urban Traffic,Nottingham,Defra,diffusion tube,2023,34.0,458248.0,339559.0,roadside
+UUNN_UKA01015,UUNN_NOTT_011,Urban Traffic,Nottingham,Defra,diffusion tube,2024,25.0,458248.0,339559.0,roadside
+UUNN_UKA01016,UUNN_PORT_003,Urban Traffic,Portsmouth,Defra,diffusion tube,2023,20.0,464202.0,100907.0,roadside
+UUNN_UKA01016,UUNN_PORT_003,Urban Traffic,Portsmouth,Defra,diffusion tube,2024,19.0,464202.0,100907.0,roadside
+UUNN_UKA01017,UUNN_PORT_004,Urban Traffic,Portsmouth,Defra,diffusion tube,2023,30.0,465066.0,101509.0,roadside
+UUNN_UKA01017,UUNN_PORT_004,Urban Traffic,Portsmouth,Defra,diffusion tube,2024,27.0,465066.0,101509.0,roadside
+UUNN_UKA01018,UUNN_PORT_005,Urban Traffic,Portsmouth,Defra,diffusion tube,2023,31.0,465692.0,103857.0,roadside
+UUNN_UKA01018,UUNN_PORT_005,Urban Traffic,Portsmouth,Defra,diffusion tube,2024,29.0,465692.0,103857.0,roadside
+UUNN_UKA01019,UUNN_PORT_006,Urban Traffic,Portsmouth,Defra,diffusion tube,2023,31.0,464525.0,101746.0,roadside
+UUNN_UKA01019,UUNN_PORT_006,Urban Traffic,Portsmouth,Defra,diffusion tube,2024,30.0,464525.0,101746.0,roadside
+UUNN_UKA01020,UUNN_PORT_007,Urban Traffic,Portsmouth,Defra,diffusion tube,2023,28.0,464721.0,101951.0,roadside
+UUNN_UKA01020,UUNN_PORT_007,Urban Traffic,Portsmouth,Defra,diffusion tube,2024,26.0,464721.0,101951.0,roadside
+UUNN_UKA01021,UUNN_PORT_009,Urban Traffic,Portsmouth,Defra,diffusion tube,2023,18.0,463482.0,99522.0,roadside
+UUNN_UKA01021,UUNN_PORT_009,Urban Traffic,Portsmouth,Defra,diffusion tube,2024,17.0,463482.0,99522.0,roadside
+UUNN_UKA01022,UUNN_SHEF_016,Urban Traffic,Sheffield,Defra,diffusion tube,2023,31.0,435612.0,387117.0,roadside
+UUNN_UKA01022,UUNN_SHEF_016,Urban Traffic,Sheffield,Defra,diffusion tube,2024,29.0,435612.0,387117.0,roadside
+UUNN_UKA01023,UUNN_SOUT_003,Urban Traffic,Southampton,Defra,diffusion tube,2023,36.0,439759.0,112735.0,roadside
+UUNN_UKA01023,UUNN_SOUT_003,Urban Traffic,Southampton,Defra,diffusion tube,2024,32.0,439759.0,112735.0,roadside
+UUNN_UKA01024,UUNN_SOUT_006,Urban Traffic,Southampton,Defra,diffusion tube,2023,26.0,441880.0,116654.0,roadside
+UUNN_UKA01024,UUNN_SOUT_006,Urban Traffic,Southampton,Defra,diffusion tube,2024,24.0,441880.0,116654.0,roadside
+UUNN_UKA01040,UUNN_LIVE_024,Urban Traffic,Liverpool,Defra,diffusion tube,2024,43.0,334986.0,390922.0,roadside
+UUNN_UKA01043,UUNN_GLON_001,Urban Traffic,Kingston upon Thames,Defra,diffusion tube,2024,30.0,518562.0,169519.0,roadside
+UUNN_UKA01044,UUNN_GLON_002,Urban Traffic,Sutton,Defra,diffusion tube,2024,20.0,528990.0,163462.0,roadside
+UUNN_UKA01045,UUNN_GLON_003,Urban Traffic,Wandsworth,Defra,diffusion tube,2024,30.0,524056.0,175355.0,roadside
+WAL4,Walsall Woodlands,Urban Background,Walsall,Defra,analyser,2023,12.0,398040.0,300873.0,background
+WAL4,Walsall Woodlands,Urban Background,Walsall,Defra,analyser,2024,11.0,398040.0,300873.0,background
+WAR,Warrington,Urban Background,Warrington,Defra,analyser,2023,13.0,359156.0,388220.0,background
+WBKP,West Bromwich Kenrick Park,Urban Background,Sandwell,Defra,analyser,2023,18.0,401042.0,290050.0,background
+WBKP,West Bromwich Kenrick Park,Urban Background,Sandwell,Defra,analyser,2024,16.0,401042.0,290050.0,background
+WFEN,Wicken Fen,Rural Background,East Cambridgeshire,Defra,analyser,2023,5.0,556316.0,269179.0,background
+WFEN,Wicken Fen,Rural Background,East Cambridgeshire,Defra,analyser,2024,5.0,556316.0,269179.0,background
+WIG5,Wigan Centre,Urban Background,Wigan,Defra,analyser,2023,15.0,357816.0,406024.0,background
+WIG5,Wigan Centre,Urban Background,Wigan,Defra,analyser,2024,13.0,357816.0,406024.0,background
+WSMR,Widnes Milton Road,Urban Traffic,Halton,Defra,analyser,2023,27.0,351409.0,385641.0,roadside
+WSMR,Widnes Milton Road,Urban Traffic,Halton,Defra,analyser,2024,25.0,351409.0,385641.0,roadside
+WTHG,Worthing A27 Roadside,Urban Traffic,Worthing,Defra,analyser,2023,23.0,514185.0,104963.0,roadside
+WTHG,Worthing A27 Roadside,Urban Traffic,Worthing,Defra,analyser,2024,22.0,514185.0,104963.0,roadside
+YK10,York Bootham,Urban Background,York,Defra,analyser,2023,12.0,460024.0,452768.0,background
+YK10,York Bootham,Urban Background,York,Defra,analyser,2024,11.0,460024.0,452768.0,background
+YK11,York Fishergate,Urban Traffic,York,Defra,analyser,2023,17.0,460745.0,451039.0,roadside
+YK11,York Fishergate,Urban Traffic,York,Defra,analyser,2024,18.0,460745.0,451039.0,roadside
+YW,Yarner Wood,Rural Background,Teignbridge,Defra,analyser,2023,3.0,278611.0,78948.0,background
+YW,Yarner Wood,Rural Background,Teignbridge,Defra,analyser,2024,2.0,278611.0,78948.0,background

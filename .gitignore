@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+dist/
+.venv/
+.DS_Store
+
+# used to test the model, not ours to republish; scripts/build_data.py writes it
+not_published/

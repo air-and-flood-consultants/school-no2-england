@@ -3,7 +3,8 @@
     python scripts/fetch_traffic.py --raw <folder>
 
 Writes traffic/aadf.zip (Department for Transport, average vehicles a day at each count point), os/oproad_essh_gb.zip (OS Open Roads,
-about 590 MB) and the council-run monitor summaries that the test uses. Files that are already there are left alone.
+about 590 MB) and the council-run monitor summaries that the test uses. Files that are already there are left alone. Give the folder's
+full path: a relative one starts from wherever the program is run.
 """
 
 import argparse

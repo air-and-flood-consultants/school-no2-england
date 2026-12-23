@@ -25,7 +25,7 @@ from sklearn.ensemble import RandomForestRegressor
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
-from school_no2 import tables  # noqa: E402
+from school_no2 import tables, tool  # noqa: E402
 from school_no2.model import RoadModel  # noqa: E402
 from school_no2.roads import KINDS, SCALES, nearest, road_weight  # noqa: E402
 
@@ -213,6 +213,9 @@ def main():
         ]
 
     percy = w[np.hypot(w.e - 424776, w.n - 564865) < 50]  # the README already names this one; no other council reading is written out
+    schools = tool.roads_beside(tables.schools()[["e", "n"]].to_numpy(float))
+    of_schools = {h: sum(1 for v in schools if v and v["traffic"]["how"] == h) for h in HOW}
+    of_schools["no main road within 1 km"] = sum(v is None for v in schools)
     final = RoadModel().fit(options["with_traffic_added"][fit_on], b[fit_on], y[fit_on], back[fit_on])
     result = {
         "rule": "replace the model only if the 95% range of the change at Defra's roadside monitors is all below zero and the error at its background monitors rises by less than 0.05",
@@ -225,6 +228,7 @@ def main():
         "average_miss_by_traffic_on_nearest_main_road": split,
         "typical_error_by_kind_of_count": by_label,
         "change_with_other_settings": other_ways,
+        "schools_by_kind_of_count": of_schools,
         "percy_street_newcastle": streets(percy),
         "most_underestimated_streets": streets(w[(w.network == "Defra") & (w.setting == "roadside")].head(12)),
     }

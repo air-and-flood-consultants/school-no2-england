@@ -51,6 +51,7 @@ const q=hit[hit.length-1];said.textContent=hit.length>1?hit.length+' match. Show
 map.setView([q[1],q[0]],15);L.popup().setLatLng([q[1],q[0]]).setContent(say(q)).openOn(map)}});
 """
     town, spot = m["unseen_towns_2024"], m["unseen_spots_2024"]
+    t = json.loads((ROOT / "results/traffic.json").read_text())["unseen_towns_2024"]["defra_roadside"]
     show = [
         ("Defra's background map", "defra_background_map", True),
         ("Defra's background and roadside maps together", "defra_background_and_roadside_maps", True),
@@ -68,7 +69,7 @@ map.setView([q[1],q[0]],15);L.popup().setLatLng([q[1],q[0]]).setContent(say(q)).
     page = render(
         title="How much nitrogen dioxide is there at England's schools?",
         lede=f"Estimated yearly average for 2024 at {e['schools']:,} schools and colleges. The World Health Organization guideline is 10 µg/m³ and the "
-        "legal limit in England is 40. These are estimates with a range, not measurements."
+        "legal limit in England is 40. These are estimates with a range, not measurements. Tap a school for its range and the traffic on its nearest main road."
         '</p><p class="lede"><label>Find a school: <input id="find" type="search" placeholder="Name, or name and council" '
         'style="font:inherit;padding:6px 10px;border:1px solid var(--line);border-radius:6px;width:min(340px,100%)"></label> <span id="found"></span>',
         tiles=[
@@ -82,13 +83,16 @@ map.setView([q[1],q[0]],15);L.popup().setLatLng([q[1],q[0]]).setContent(say(q)).
         body="<h2>How far out is each method beside a road?</h2><p class=\"lede\">Typical error in µg/m³ at Defra's roadside monitors, in towns left out of "
         "the fit. Shorter is better.</p>"
         + bars([(n, town[k]["defra_roadside"]["typical_error"], base) for n, k, base in show], top=12, fmt="{:.1f}")
-        + "<h2>And away from roads?</h2><p class=\"lede\">The same at Defra's background monitors, which are more like most schools.</p>"
+        + f"<p class=\"lede\" style=\"margin-top:12px\">We also tried adding the number of vehicles on each road. It did not help: the error beside roads was "
+        f"{t['with_traffic_added']['typical_error']:.2f} with counts and {t['this_model']['typical_error']:.2f} without. So the counts you see for each school are for "
+        "information and are not part of its estimate.</p>"
+        "<h2>And away from roads?</h2><p class=\"lede\">The same at Defra's background monitors, which are more like most schools.</p>"
         + bars([(n, town[k]["defra_background"]["typical_error"], base) for n, k, base in show], top=12, fmt="{:.1f}")
         + "<h2>By council</h2>"
         + table(["Council", "Schools", "Average NO2", "Above 10", "Above 20", "Highest"], rows),
-        footer="Indicative screening from open data, not a measurement and not an air quality assessment. The model does not know how busy or narrow a road is, and "
+        footer="Indicative screening from open data, not a measurement and not an air quality assessment. The model does not use traffic counts or know how narrow a street is, and "
         "beside the worst streets the real figure can be up to twice as high. &copy; Crown 2026 copyright Defra via uk-air.defra.gov.uk, licenced under the Open Government Licence (OGL). Contains Department "
-        "for Education data under the Open Government Licence v3.0 and OS data &copy; Crown copyright and database right 2026. Built by Air &amp; Flood "
+        "for Education and Department for Transport data under the Open Government Licence v3.0 and OS data &copy; Crown copyright and database right 2026. Built by Air &amp; Flood "
         "Consultants. Code: Apache 2.0.",
         centre=(52.9, -1.6),
         zoom=6,

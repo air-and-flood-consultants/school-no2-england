@@ -117,3 +117,42 @@ schools, and 114 that have no position in the register. A school counts as above
 
 Sentinel-5P measures NO2 in the whole column of air, once a day at about 1 pm, in pixels a few kilometres wide. We averaged every clear
 overpass of 2023 and 2024 (about 200 a year at a typical place, quality value above 0.75). It gave no clear gain: see the tables above.
+
+## 7. Traffic counts: tested, not used
+
+**The question.** A quiet A road counts like a packed one in our road measures. Does the number of vehicles put that right?
+
+**The counts.** The Department for Transport publishes average vehicles a day at count points. We use all motor vehicles, both directions, 2023
+counts for 2023 monitors and 2024 counts for 2024 monitors. Each main road line in OS Open Roads takes the nearest count point with the
+same road number, within 10 km. One side of a dual carriageway, or a slip road, takes half. A count is called borrowed when the count point
+is further away, in a straight line, than its own stretch of road is long (500 m for B roads, where no length is given). Such a point must be on another stretch. A nearer
+one is probably on the same stretch, but not surely. Lines without a count take the middle value for their kind of road, in the test only.
+
+**The rule, fixed before the test.** Counts go into the model only if the 95% range of the change in error at Defra's roadside monitors is all below
+zero, and the error at its background monitors does not rise by 0.05 or more. The range comes from drawing the 71 towns again 10,000 times.
+
+**The result.** Typical error in unseen towns, 2024:
+
+| Method | Defra roadside (307) | Change (95% range) | Defra background (65) | Change (95% range) |
+|---|---|---|---|---|
+| This model | 4.88 | | 1.73 | |
+| With traffic added | 4.90 | +0.02 (-0.01 to +0.05) | 1.72 | -0.01 (-0.03 to 0.00) |
+| Traffic instead of road length | 6.03 | +1.15 (+0.33 to +1.59) | 1.76 | +0.03 (-0.33 to +0.31) |
+| Square root of traffic instead of road length | 5.22 | +0.34 (-0.08 to +0.57) | 1.75 | +0.02 (-0.19 to +0.21) |
+| Best of these four, chosen inside the training towns | 4.88 | 0.00 (-0.01 to +0.01) | 1.73 | 0.00 (0.00 to +0.01) |
+
+"With traffic added" was the main candidate. It keeps the present measures and adds the same three with each metre multiplied by vehicles a day.
+It fails the rule, so the model, the school estimates and their ranges are unchanged.
+
+- **Other settings give the same answer.** We tried whole counts on each carriageway, no scaling in clean places, no borrowed counts, and towns
+  6 km or 20 km apart. The change beside roads was between 0.00 and +0.05 each time, never a gain.
+- **Council-run monitors agree.** All 77: 5.60 without and 5.63 with (change -0.03 to +0.12). The square root version did better there, 5.37, but its range
+  runs from -0.82 to +0.54.
+- **A Random Forest gains nothing either.** Beside roads it goes from 4.61 to 4.70 (change -0.10 to +0.28). This is the average of two smaller forests, so it
+  differs a little from the table in section 3.
+- **What the model misses is hardly linked to traffic.** The rank correlation between its error at roadside monitors and the vehicles on the nearest main road
+  is -0.04. One likely reason is that Defra's roadside map, which the model already uses, has traffic in it. We did not test that.
+- **Better counts would not obviously help.** At the 73 roadside monitors beside a road counted in 2024, the error is 4.33 without and 4.40 with.
+- **Percy Street, Newcastle** measured 41 and stays at 28. It has no count on its road number within 10 km.
+
+We did not go on to lorries and buses, because total vehicles gave nothing to build on. The full figures are in `results/traffic.json`.

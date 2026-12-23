@@ -366,6 +366,13 @@
       "defra_background": -0.006
     }
   },
+  "schools_by_kind_of_count": {
+    "measured": 3775,
+    "estimated": 10309,
+    "borrowed": 2497,
+    "none": 5946,
+    "no main road within 1 km": 2138
+  },
   "percy_street_newcastle": [
     {
       "name": "Newcastle Percy Street",
